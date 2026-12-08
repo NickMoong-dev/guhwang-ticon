@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T14:45:25.670Z",
+  "generatedAt": "2026-12-08T15:18:44.439Z",
   "size": "512x512",
   "totalItems": 300,
-  "totalGifBytes": 325348991,
-  "totalPngBytes": 35428926,
+  "totalGifBytes": 503518513,
+  "totalPngBytes": 51981332,
   "items": [
     {
       "id": "T001",
@@ -13,9 +13,9 @@
       "charEmoji": "🥔",
       "caption": "안녕하신감!",
       "gifFile": "gif/gamja/01_T001_gamja.gif",
-      "gifBytes": 1072748,
+      "gifBytes": 1643629,
       "pngFile": "png/gamja/01_T001_gamja.png",
-      "pngBytes": 107179
+      "pngBytes": 159893
     },
     {
       "id": "T002",
@@ -25,9 +25,9 @@
       "charEmoji": "🥔",
       "caption": "오키도키~",
       "gifFile": "gif/gamja/02_T002_gamja.gif",
-      "gifBytes": 1097283,
+      "gifBytes": 1634361,
       "pngFile": "png/gamja/02_T002_gamja.png",
-      "pngBytes": 111752
+      "pngBytes": 151374
     },
     {
       "id": "T003",
@@ -37,9 +37,9 @@
       "charEmoji": "🥔",
       "caption": "에? 진짜?",
       "gifFile": "gif/gamja/03_T003_gamja.gif",
-      "gifBytes": 1003580,
+      "gifBytes": 1539408,
       "pngFile": "png/gamja/03_T003_gamja.png",
-      "pngBytes": 110729
+      "pngBytes": 162096
     },
     {
       "id": "T004",
@@ -49,9 +49,9 @@
       "charEmoji": "🥔",
       "caption": "감사합니당",
       "gifFile": "gif/gamja/04_T004_gamja.gif",
-      "gifBytes": 1018294,
+      "gifBytes": 1550916,
       "pngFile": "png/gamja/04_T004_gamja.png",
-      "pngBytes": 114264
+      "pngBytes": 161670
     },
     {
       "id": "T005",
@@ -61,9 +61,9 @@
       "charEmoji": "🥔",
       "caption": "잘 자요~",
       "gifFile": "gif/gamja/05_T005_gamja.gif",
-      "gifBytes": 1067780,
+      "gifBytes": 1584742,
       "pngFile": "png/gamja/05_T005_gamja.png",
-      "pngBytes": 114949
+      "pngBytes": 162114
     },
     {
       "id": "T006",
@@ -73,9 +73,9 @@
       "charEmoji": "🍠",
       "caption": "하이루~!",
       "gifFile": "gif/goguma/01_T006_goguma.gif",
-      "gifBytes": 890790,
+      "gifBytes": 1326894,
       "pngFile": "png/goguma/01_T006_goguma.png",
-      "pngBytes": 115399
+      "pngBytes": 161415
     },
     {
       "id": "T007",
@@ -85,9 +85,9 @@
       "charEmoji": "🍠",
       "caption": "완전 인정!",
       "gifFile": "gif/goguma/02_T007_goguma.gif",
-      "gifBytes": 911203,
+      "gifBytes": 1356774,
       "pngFile": "png/goguma/02_T007_goguma.png",
-      "pngBytes": 97963
+      "pngBytes": 141853
     },
     {
       "id": "T008",
@@ -97,9 +97,9 @@
       "charEmoji": "🍠",
       "caption": "잠만 기다려",
       "gifFile": "gif/goguma/03_T008_goguma.gif",
-      "gifBytes": 826723,
+      "gifBytes": 1360183,
       "pngFile": "png/goguma/03_T008_goguma.png",
-      "pngBytes": 96652
+      "pngBytes": 140448
     },
     {
       "id": "T009",
@@ -109,9 +109,9 @@
       "charEmoji": "🍠",
       "caption": "내가 해냄!",
       "gifFile": "gif/goguma/04_T009_goguma.gif",
-      "gifBytes": 942093,
+      "gifBytes": 1450869,
       "pngFile": "png/goguma/04_T009_goguma.png",
-      "pngBytes": 106064
+      "pngBytes": 152805
     },
     {
       "id": "T010",
@@ -121,9 +121,9 @@
       "charEmoji": "🍠",
       "caption": "고구마 100개",
       "gifFile": "gif/goguma/05_T010_goguma.gif",
-      "gifBytes": 954026,
+      "gifBytes": 1490399,
       "pngFile": "png/goguma/05_T010_goguma.png",
-      "pngBytes": 101907
+      "pngBytes": 150904
     },
     {
       "id": "T011",
@@ -133,9 +133,9 @@
       "charEmoji": "🌱",
       "caption": "응애 나 감자",
       "gifFile": "gif/algamja/01_T011_algamja.gif",
-      "gifBytes": 1225227,
+      "gifBytes": 1953188,
       "pngFile": "png/algamja/01_T011_algamja.png",
-      "pngBytes": 118708
+      "pngBytes": 171473
     },
     {
       "id": "T012",
@@ -145,9 +145,9 @@
       "charEmoji": "🌱",
       "caption": "까꿍!",
       "gifFile": "gif/algamja/02_T012_algamja.gif",
-      "gifBytes": 873510,
+      "gifBytes": 1511764,
       "pngFile": "png/algamja/02_T012_algamja.png",
-      "pngBytes": 96298
+      "pngBytes": 149550
     },
     {
       "id": "T013",
@@ -157,9 +157,9 @@
       "charEmoji": "🌱",
       "caption": "조아조아!",
       "gifFile": "gif/algamja/03_T013_algamja.gif",
-      "gifBytes": 1103550,
+      "gifBytes": 1633568,
       "pngFile": "png/algamja/03_T013_algamja.png",
-      "pngBytes": 119928
+      "pngBytes": 165732
     },
     {
       "id": "T014",
@@ -169,9 +169,9 @@
       "charEmoji": "🌱",
       "caption": "꾸벅...",
       "gifFile": "gif/algamja/04_T014_algamja.gif",
-      "gifBytes": 1091553,
+      "gifBytes": 1562415,
       "pngFile": "png/algamja/04_T014_algamja.png",
-      "pngBytes": 110708
+      "pngBytes": 152440
     },
     {
       "id": "T015",
@@ -181,9 +181,9 @@
       "charEmoji": "🌱",
       "caption": "물음표 백개",
       "gifFile": "gif/algamja/05_T015_algamja.gif",
-      "gifBytes": 981648,
+      "gifBytes": 1539861,
       "pngFile": "png/algamja/05_T015_algamja.png",
-      "pngBytes": 103546
+      "pngBytes": 148245
     },
     {
       "id": "T016",
@@ -193,9 +193,9 @@
       "charEmoji": "🌽",
       "caption": "톡톡 등판!",
       "gifFile": "gif/corn/01_T016_corn.gif",
-      "gifBytes": 1035975,
+      "gifBytes": 1546148,
       "pngFile": "png/corn/01_T016_corn.png",
-      "pngBytes": 117384
+      "pngBytes": 168014
     },
     {
       "id": "T017",
@@ -205,9 +205,9 @@
       "charEmoji": "🌽",
       "caption": "ㅋㅋㄹㅃㅃ",
       "gifFile": "gif/corn/02_T017_corn.gif",
-      "gifBytes": 966475,
+      "gifBytes": 1386428,
       "pngFile": "png/corn/02_T017_corn.png",
-      "pngBytes": 115315
+      "pngBytes": 159388
     },
     {
       "id": "T018",
@@ -217,9 +217,9 @@
       "charEmoji": "🌽",
       "caption": "레전드네ㄷㄷ",
       "gifFile": "gif/corn/03_T018_corn.gif",
-      "gifBytes": 1035524,
+      "gifBytes": 1594638,
       "pngFile": "png/corn/03_T018_corn.png",
-      "pngBytes": 117211
+      "pngBytes": 166551
     },
     {
       "id": "T019",
@@ -229,9 +229,9 @@
       "charEmoji": "🌽",
       "caption": "바빠요 바빠",
       "gifFile": "gif/corn/04_T019_corn.gif",
-      "gifBytes": 1086204,
+      "gifBytes": 1692134,
       "pngFile": "png/corn/04_T019_corn.png",
-      "pngBytes": 124965
+      "pngBytes": 177854
     },
     {
       "id": "T020",
@@ -241,9 +241,9 @@
       "charEmoji": "🌽",
       "caption": "구경 중...",
       "gifFile": "gif/corn/05_T020_corn.gif",
-      "gifBytes": 983763,
+      "gifBytes": 1472956,
       "pngFile": "png/corn/05_T020_corn.png",
-      "pngBytes": 111124
+      "pngBytes": 159932
     },
     {
       "id": "T021",
@@ -253,9 +253,9 @@
       "charEmoji": "🌰",
       "caption": "오. 알겠음.",
       "gifFile": "gif/chestnut/01_T021_chestnut.gif",
-      "gifBytes": 1196421,
+      "gifBytes": 1796081,
       "pngFile": "png/chestnut/01_T021_chestnut.png",
-      "pngBytes": 116194
+      "pngBytes": 167914
     },
     {
       "id": "T022",
@@ -265,9 +265,9 @@
       "charEmoji": "🌰",
       "caption": "이해 완료",
       "gifFile": "gif/chestnut/02_T022_chestnut.gif",
-      "gifBytes": 1139980,
+      "gifBytes": 1930674,
       "pngFile": "png/chestnut/02_T022_chestnut.png",
-      "pngBytes": 116205
+      "pngBytes": 181464
     },
     {
       "id": "T023",
@@ -277,9 +277,9 @@
       "charEmoji": "🌰",
       "caption": "그건 좀...",
       "gifFile": "gif/chestnut/03_T023_chestnut.gif",
-      "gifBytes": 1154092,
+      "gifBytes": 1758972,
       "pngFile": "png/chestnut/03_T023_chestnut.png",
-      "pngBytes": 108656
+      "pngBytes": 154333
     },
     {
       "id": "T024",
@@ -289,9 +289,9 @@
       "charEmoji": "🌰",
       "caption": "별일 없지?",
       "gifFile": "gif/chestnut/04_T024_chestnut.gif",
-      "gifBytes": 1224319,
+      "gifBytes": 1972907,
       "pngFile": "png/chestnut/04_T024_chestnut.png",
-      "pngBytes": 117334
+      "pngBytes": 176724
     },
     {
       "id": "T025",
@@ -301,9 +301,9 @@
       "charEmoji": "🌰",
       "caption": "미안허이",
       "gifFile": "gif/chestnut/05_T025_chestnut.gif",
-      "gifBytes": 1252639,
+      "gifBytes": 1809550,
       "pngFile": "png/chestnut/05_T025_chestnut.png",
-      "pngBytes": 119593
+      "pngBytes": 163901
     },
     {
       "id": "T026",
@@ -313,9 +313,9 @@
       "charEmoji": "🎃",
       "caption": "다 잘될 거야",
       "gifFile": "gif/pumpkin/01_T026_pumpkin.gif",
-      "gifBytes": 1298451,
+      "gifBytes": 1969955,
       "pngFile": "png/pumpkin/01_T026_pumpkin.png",
-      "pngBytes": 117190
+      "pngBytes": 168328
     },
     {
       "id": "T027",
@@ -325,9 +325,9 @@
       "charEmoji": "🎃",
       "caption": "안 돼. 돌아가.",
       "gifFile": "gif/pumpkin/02_T027_pumpkin.gif",
-      "gifBytes": 1230263,
+      "gifBytes": 2072203,
       "pngFile": "png/pumpkin/02_T027_pumpkin.png",
-      "pngBytes": 123743
+      "pngBytes": 193546
     },
     {
       "id": "T028",
@@ -337,9 +337,9 @@
       "charEmoji": "🎃",
       "caption": "천천히 가자",
       "gifFile": "gif/pumpkin/03_T028_pumpkin.gif",
-      "gifBytes": 1176926,
+      "gifBytes": 1827141,
       "pngFile": "png/pumpkin/03_T028_pumpkin.png",
-      "pngBytes": 124582
+      "pngBytes": 180275
     },
     {
       "id": "T029",
@@ -349,9 +349,9 @@
       "charEmoji": "🎃",
       "caption": "잘 가시게~",
       "gifFile": "gif/pumpkin/04_T029_pumpkin.gif",
-      "gifBytes": 1272357,
+      "gifBytes": 1875177,
       "pngFile": "png/pumpkin/04_T029_pumpkin.png",
-      "pngBytes": 128733
+      "pngBytes": 184560
     },
     {
       "id": "T030",
@@ -361,9 +361,9 @@
       "charEmoji": "🎃",
       "caption": "오늘도 화이팅",
       "gifFile": "gif/pumpkin/05_T030_pumpkin.gif",
-      "gifBytes": 1270905,
+      "gifBytes": 1929702,
       "pngFile": "png/pumpkin/05_T030_pumpkin.png",
-      "pngBytes": 127437
+      "pngBytes": 184712
     },
     {
       "id": "T031",
@@ -373,9 +373,9 @@
       "charEmoji": "🥔",
       "caption": "출근... 실화?",
       "gifFile": "gif/gamja/06_T031_gamja.gif",
-      "gifBytes": 1079011,
+      "gifBytes": 1659482,
       "pngFile": "png/gamja/06_T031_gamja.png",
-      "pngBytes": 113411
+      "pngBytes": 168263
     },
     {
       "id": "T032",
@@ -385,9 +385,9 @@
       "charEmoji": "🥔",
       "caption": "칼퇴 기원",
       "gifFile": "gif/gamja/07_T032_gamja.gif",
-      "gifBytes": 1246278,
+      "gifBytes": 1788964,
       "pngFile": "png/gamja/07_T032_gamja.png",
-      "pngBytes": 129202
+      "pngBytes": 180000
     },
     {
       "id": "T033",
@@ -397,9 +397,9 @@
       "charEmoji": "🥔",
       "caption": "노예 모드 ON",
       "gifFile": "gif/gamja/08_T033_gamja.gif",
-      "gifBytes": 1136815,
+      "gifBytes": 1718307,
       "pngFile": "png/gamja/08_T033_gamja.png",
-      "pngBytes": 113455
+      "pngBytes": 162653
     },
     {
       "id": "T034",
@@ -409,9 +409,9 @@
       "charEmoji": "🥔",
       "caption": "점심 뭐 먹지",
       "gifFile": "gif/gamja/09_T034_gamja.gif",
-      "gifBytes": 1166814,
+      "gifBytes": 1791348,
       "pngFile": "png/gamja/09_T034_gamja.png",
-      "pngBytes": 122732
+      "pngBytes": 177138
     },
     {
       "id": "T035",
@@ -421,9 +421,9 @@
       "charEmoji": "🥔",
       "caption": "퇴근이다!!",
       "gifFile": "gif/gamja/10_T035_gamja.gif",
-      "gifBytes": 1046291,
+      "gifBytes": 1532948,
       "pngFile": "png/gamja/10_T035_gamja.png",
-      "pngBytes": 125199
+      "pngBytes": 176006
     },
     {
       "id": "T036",
@@ -433,9 +433,9 @@
       "charEmoji": "🍠",
       "caption": "오늘도 야근",
       "gifFile": "gif/goguma/06_T036_goguma.gif",
-      "gifBytes": 908124,
+      "gifBytes": 1337337,
       "pngFile": "png/goguma/06_T036_goguma.png",
-      "pngBytes": 95271
+      "pngBytes": 137734
     },
     {
       "id": "T037",
@@ -445,9 +445,9 @@
       "charEmoji": "🍠",
       "caption": "아아 수혈 시급",
       "gifFile": "gif/goguma/07_T037_goguma.gif",
-      "gifBytes": 958123,
+      "gifBytes": 1494958,
       "pngFile": "png/goguma/07_T037_goguma.png",
-      "pngBytes": 110597
+      "pngBytes": 166436
     },
     {
       "id": "T038",
@@ -457,9 +457,9 @@
       "charEmoji": "🍠",
       "caption": "회의 또 해?",
       "gifFile": "gif/goguma/08_T038_goguma.gif",
-      "gifBytes": 955355,
+      "gifBytes": 1442578,
       "pngFile": "png/goguma/08_T038_goguma.png",
-      "pngBytes": 105837
+      "pngBytes": 155007
     },
     {
       "id": "T039",
@@ -469,9 +469,9 @@
       "charEmoji": "🍠",
       "caption": "월요병 도짐",
       "gifFile": "gif/goguma/09_T039_goguma.gif",
-      "gifBytes": 962790,
+      "gifBytes": 1886316,
       "pngFile": "png/goguma/09_T039_goguma.png",
-      "pngBytes": 110140
+      "pngBytes": 197241
     },
     {
       "id": "T040",
@@ -481,9 +481,9 @@
       "charEmoji": "🍠",
       "caption": "연차 쓰고 싶다",
       "gifFile": "gif/goguma/10_T040_goguma.gif",
-      "gifBytes": 903436,
+      "gifBytes": 1312906,
       "pngFile": "png/goguma/10_T040_goguma.png",
-      "pngBytes": 100487
+      "pngBytes": 147896
     },
     {
       "id": "T041",
@@ -493,9 +493,9 @@
       "charEmoji": "🌱",
       "caption": "일하기 시러잉",
       "gifFile": "gif/algamja/06_T041_algamja.gif",
-      "gifBytes": 984296,
+      "gifBytes": 2058555,
       "pngFile": "png/algamja/06_T041_algamja.png",
-      "pngBytes": 105239
+      "pngBytes": 191055
     },
     {
       "id": "T042",
@@ -505,9 +505,9 @@
       "charEmoji": "🌱",
       "caption": "시키는 대로 함",
       "gifFile": "gif/algamja/07_T042_algamja.gif",
-      "gifBytes": 1161133,
+      "gifBytes": 1824351,
       "pngFile": "png/algamja/07_T042_algamja.png",
-      "pngBytes": 111629
+      "pngBytes": 162890
     },
     {
       "id": "T043",
@@ -517,9 +517,9 @@
       "charEmoji": "🌱",
       "caption": "사수님 살려줘",
       "gifFile": "gif/algamja/08_T043_algamja.gif",
-      "gifBytes": 1156939,
+      "gifBytes": 1776204,
       "pngFile": "png/algamja/08_T043_algamja.png",
-      "pngBytes": 117489
+      "pngBytes": 172273
     },
     {
       "id": "T044",
@@ -529,9 +529,9 @@
       "charEmoji": "🌱",
       "caption": "조퇴 마렵다",
       "gifFile": "gif/algamja/09_T044_algamja.gif",
-      "gifBytes": 1132435,
+      "gifBytes": 1911082,
       "pngFile": "png/algamja/09_T044_algamja.png",
-      "pngBytes": 108631
+      "pngBytes": 164269
     },
     {
       "id": "T045",
@@ -541,9 +541,9 @@
       "charEmoji": "🌱",
       "caption": "내일 휴일이지?",
       "gifFile": "gif/algamja/10_T045_algamja.gif",
-      "gifBytes": 1005337,
+      "gifBytes": 1573727,
       "pngFile": "png/algamja/10_T045_algamja.png",
-      "pngBytes": 133483
+      "pngBytes": 196987
     },
     {
       "id": "T046",
@@ -553,9 +553,9 @@
       "charEmoji": "🌽",
       "caption": "금요일이다!!",
       "gifFile": "gif/corn/06_T046_corn.gif",
-      "gifBytes": 866688,
+      "gifBytes": 1307418,
       "pngFile": "png/corn/06_T046_corn.png",
-      "pngBytes": 114876
+      "pngBytes": 166073
     },
     {
       "id": "T047",
@@ -565,9 +565,9 @@
       "charEmoji": "🌽",
       "caption": "수정 또 수정?",
       "gifFile": "gif/corn/07_T047_corn.gif",
-      "gifBytes": 1122073,
+      "gifBytes": 1647561,
       "pngFile": "png/corn/07_T047_corn.png",
-      "pngBytes": 130229
+      "pngBytes": 191518
     },
     {
       "id": "T048",
@@ -577,9 +577,9 @@
       "charEmoji": "🌽",
       "caption": "메일 확인요~",
       "gifFile": "gif/corn/08_T048_corn.gif",
-      "gifBytes": 1216500,
+      "gifBytes": 1774942,
       "pngFile": "png/corn/08_T048_corn.png",
-      "pngBytes": 132061
+      "pngBytes": 189894
     },
     {
       "id": "T049",
@@ -589,9 +589,9 @@
       "charEmoji": "🌽",
       "caption": "회식... 도망쳐",
       "gifFile": "gif/corn/09_T049_corn.gif",
-      "gifBytes": 1066054,
+      "gifBytes": 1673064,
       "pngFile": "png/corn/09_T049_corn.png",
-      "pngBytes": 121959
+      "pngBytes": 186219
     },
     {
       "id": "T050",
@@ -601,9 +601,9 @@
       "charEmoji": "🌽",
       "caption": "인수인계 완료",
       "gifFile": "gif/corn/10_T050_corn.gif",
-      "gifBytes": 1134967,
+      "gifBytes": 1736959,
       "pngFile": "png/corn/10_T050_corn.png",
-      "pngBytes": 124515
+      "pngBytes": 179053
     },
     {
       "id": "T051",
@@ -613,9 +613,9 @@
       "charEmoji": "🌰",
       "caption": "네... 확인했슴다",
       "gifFile": "gif/chestnut/06_T051_chestnut.gif",
-      "gifBytes": 1224062,
+      "gifBytes": 1888660,
       "pngFile": "png/chestnut/06_T051_chestnut.png",
-      "pngBytes": 113457
+      "pngBytes": 170546
     },
     {
       "id": "T052",
@@ -625,9 +625,9 @@
       "charEmoji": "🌰",
       "caption": "퇴사 마렵다",
       "gifFile": "gif/chestnut/07_T052_chestnut.gif",
-      "gifBytes": 1258636,
+      "gifBytes": 1868578,
       "pngFile": "png/chestnut/07_T052_chestnut.png",
-      "pngBytes": 127671
+      "pngBytes": 184136
     },
     {
       "id": "T053",
@@ -637,9 +637,9 @@
       "charEmoji": "🌰",
       "caption": "일정 빡빡함",
       "gifFile": "gif/chestnut/08_T053_chestnut.gif",
-      "gifBytes": 1301056,
+      "gifBytes": 2082416,
       "pngFile": "png/chestnut/08_T053_chestnut.png",
-      "pngBytes": 135736
+      "pngBytes": 203860
     },
     {
       "id": "T054",
@@ -649,9 +649,9 @@
       "charEmoji": "🌰",
       "caption": "내 업무 아닌데",
       "gifFile": "gif/chestnut/09_T054_chestnut.gif",
-      "gifBytes": 1272889,
+      "gifBytes": 1894670,
       "pngFile": "png/chestnut/09_T054_chestnut.png",
-      "pngBytes": 120554
+      "pngBytes": 174876
     },
     {
       "id": "T055",
@@ -661,9 +661,9 @@
       "charEmoji": "🌰",
       "caption": "재택 최고야",
       "gifFile": "gif/chestnut/10_T055_chestnut.gif",
-      "gifBytes": 1202561,
+      "gifBytes": 1953950,
       "pngFile": "png/chestnut/10_T055_chestnut.png",
-      "pngBytes": 127023
+      "pngBytes": 189667
     },
     {
       "id": "T056",
@@ -673,9 +673,9 @@
       "charEmoji": "🎃",
       "caption": "오늘도 수고!",
       "gifFile": "gif/pumpkin/06_T056_pumpkin.gif",
-      "gifBytes": 1245294,
+      "gifBytes": 1929098,
       "pngFile": "png/pumpkin/06_T056_pumpkin.png",
-      "pngBytes": 116007
+      "pngBytes": 166501
     },
     {
       "id": "T057",
@@ -685,9 +685,9 @@
       "charEmoji": "🎃",
       "caption": "숨 좀 쉬자",
       "gifFile": "gif/pumpkin/07_T057_pumpkin.gif",
-      "gifBytes": 1128422,
+      "gifBytes": 1780830,
       "pngFile": "png/pumpkin/07_T057_pumpkin.png",
-      "pngBytes": 120177
+      "pngBytes": 179849
     },
     {
       "id": "T058",
@@ -697,9 +697,9 @@
       "charEmoji": "🎃",
       "caption": "월급날까지 D-?",
       "gifFile": "gif/pumpkin/08_T058_pumpkin.gif",
-      "gifBytes": 1343822,
+      "gifBytes": 2228767,
       "pngFile": "png/pumpkin/08_T058_pumpkin.png",
-      "pngBytes": 134648
+      "pngBytes": 212244
     },
     {
       "id": "T059",
@@ -709,9 +709,9 @@
       "charEmoji": "🎃",
       "caption": "집에 가고파",
       "gifFile": "gif/pumpkin/09_T059_pumpkin.gif",
-      "gifBytes": 1113990,
+      "gifBytes": 1649111,
       "pngFile": "png/pumpkin/09_T059_pumpkin.png",
-      "pngBytes": 115716
+      "pngBytes": 165486
     },
     {
       "id": "T060",
@@ -721,9 +721,9 @@
       "charEmoji": "🎃",
       "caption": "주말 순삭됨",
       "gifFile": "gif/pumpkin/10_T060_pumpkin.gif",
-      "gifBytes": 1140172,
+      "gifBytes": 2076758,
       "pngFile": "png/pumpkin/10_T060_pumpkin.png",
-      "pngBytes": 126926
+      "pngBytes": 210996
     },
     {
       "id": "T061",
@@ -733,9 +733,9 @@
       "charEmoji": "🥔",
       "caption": "보고 싶엉",
       "gifFile": "gif/gamja/11_T061_gamja.gif",
-      "gifBytes": 1041417,
+      "gifBytes": 1431541,
       "pngFile": "png/gamja/11_T061_gamja.png",
-      "pngBytes": 114627
+      "pngBytes": 158866
     },
     {
       "id": "T062",
@@ -745,9 +745,9 @@
       "charEmoji": "🥔",
       "caption": "내 마음 받아줘",
       "gifFile": "gif/gamja/12_T062_gamja.gif",
-      "gifBytes": 981543,
+      "gifBytes": 1481611,
       "pngFile": "png/gamja/12_T062_gamja.png",
-      "pngBytes": 109860
+      "pngBytes": 158853
     },
     {
       "id": "T063",
@@ -757,9 +757,9 @@
       "charEmoji": "🥔",
       "caption": "심쿵했잖아!",
       "gifFile": "gif/gamja/13_T063_gamja.gif",
-      "gifBytes": 1027607,
+      "gifBytes": 1609211,
       "pngFile": "png/gamja/13_T063_gamja.png",
-      "pngBytes": 120648
+      "pngBytes": 176115
     },
     {
       "id": "T064",
@@ -769,9 +769,9 @@
       "charEmoji": "🥔",
       "caption": "우리 찰떡궁합",
       "gifFile": "gif/gamja/14_T064_gamja.gif",
-      "gifBytes": 1060133,
+      "gifBytes": 1627642,
       "pngFile": "png/gamja/14_T064_gamja.png",
-      "pngBytes": 120091
+      "pngBytes": 176194
     },
     {
       "id": "T065",
@@ -781,9 +781,9 @@
       "charEmoji": "🥔",
       "caption": "삐졌음 흥",
       "gifFile": "gif/gamja/15_T065_gamja.gif",
-      "gifBytes": 992841,
+      "gifBytes": 1493118,
       "pngFile": "png/gamja/15_T065_gamja.png",
-      "pngBytes": 107931
+      "pngBytes": 151596
     },
     {
       "id": "T066",
@@ -793,9 +793,9 @@
       "charEmoji": "🍠",
       "caption": "사랑해쪽쪽",
       "gifFile": "gif/goguma/11_T066_goguma.gif",
-      "gifBytes": 917031,
+      "gifBytes": 1323928,
       "pngFile": "png/goguma/11_T066_goguma.png",
-      "pngBytes": 108592
+      "pngBytes": 153188
     },
     {
       "id": "T067",
@@ -805,9 +805,9 @@
       "charEmoji": "🍠",
       "caption": "오늘도 예쁘네",
       "gifFile": "gif/goguma/12_T067_goguma.gif",
-      "gifBytes": 965365,
+      "gifBytes": 1507535,
       "pngFile": "png/goguma/12_T067_goguma.png",
-      "pngBytes": 108945
+      "pngBytes": 157864
     },
     {
       "id": "T068",
@@ -817,9 +817,9 @@
       "charEmoji": "🍠",
       "caption": "답장 기다림...",
       "gifFile": "gif/goguma/13_T068_goguma.gif",
-      "gifBytes": 872410,
+      "gifBytes": 1356582,
       "pngFile": "png/goguma/13_T068_goguma.png",
-      "pngBytes": 97926
+      "pngBytes": 148275
     },
     {
       "id": "T069",
@@ -829,9 +829,9 @@
       "charEmoji": "🍠",
       "caption": "너밖에 없어",
       "gifFile": "gif/goguma/14_T069_goguma.gif",
-      "gifBytes": 901785,
+      "gifBytes": 1335907,
       "pngFile": "png/goguma/14_T069_goguma.png",
-      "pngBytes": 100249
+      "pngBytes": 148356
     },
     {
       "id": "T070",
@@ -841,9 +841,9 @@
       "charEmoji": "🍠",
       "caption": "질투 난단 말야",
       "gifFile": "gif/goguma/15_T070_goguma.gif",
-      "gifBytes": 903343,
+      "gifBytes": 1357998,
       "pngFile": "png/goguma/15_T070_goguma.png",
-      "pngBytes": 97998
+      "pngBytes": 144653
     },
     {
       "id": "T071",
@@ -853,9 +853,9 @@
       "charEmoji": "🌱",
       "caption": "안아줘잉",
       "gifFile": "gif/algamja/11_T071_algamja.gif",
-      "gifBytes": 1060762,
+      "gifBytes": 1492079,
       "pngFile": "png/algamja/11_T071_algamja.png",
-      "pngBytes": 106866
+      "pngBytes": 146005
     },
     {
       "id": "T072",
@@ -865,9 +865,9 @@
       "charEmoji": "🌱",
       "caption": "부끄부끄",
       "gifFile": "gif/algamja/12_T072_algamja.gif",
-      "gifBytes": 959677,
+      "gifBytes": 1392648,
       "pngFile": "png/algamja/12_T072_algamja.png",
-      "pngBytes": 102991
+      "pngBytes": 141890
     },
     {
       "id": "T073",
@@ -877,9 +877,9 @@
       "charEmoji": "🌱",
       "caption": "나 예뻐?",
       "gifFile": "gif/algamja/13_T073_algamja.gif",
-      "gifBytes": 1052098,
+      "gifBytes": 1532552,
       "pngFile": "png/algamja/13_T073_algamja.png",
-      "pngBytes": 111615
+      "pngBytes": 152804
     },
     {
       "id": "T074",
@@ -889,9 +889,9 @@
       "charEmoji": "🌱",
       "caption": "데이트 가자!",
       "gifFile": "gif/algamja/14_T074_algamja.gif",
-      "gifBytes": 1072746,
+      "gifBytes": 1642400,
       "pngFile": "png/algamja/14_T074_algamja.png",
-      "pngBytes": 114473
+      "pngBytes": 164509
     },
     {
       "id": "T075",
@@ -901,9 +901,9 @@
       "charEmoji": "🌱",
       "caption": "서운해 힝",
       "gifFile": "gif/algamja/15_T075_algamja.gif",
-      "gifBytes": 1113337,
+      "gifBytes": 1594447,
       "pngFile": "png/algamja/15_T075_algamja.png",
-      "pngBytes": 110575
+      "pngBytes": 153167
     },
     {
       "id": "T076",
@@ -913,9 +913,9 @@
       "charEmoji": "🌽",
       "caption": "너 내꺼야!",
       "gifFile": "gif/corn/11_T076_corn.gif",
-      "gifBytes": 1026177,
+      "gifBytes": 1578498,
       "pngFile": "png/corn/11_T076_corn.png",
-      "pngBytes": 120696
+      "pngBytes": 171401
     },
     {
       "id": "T077",
@@ -925,9 +925,9 @@
       "charEmoji": "🌽",
       "caption": "오늘 밤 주인공",
       "gifFile": "gif/corn/12_T077_corn.gif",
-      "gifBytes": 976158,
+      "gifBytes": 1498579,
       "pngFile": "png/corn/12_T077_corn.png",
-      "pngBytes": 121928
+      "pngBytes": 179957
     },
     {
       "id": "T078",
@@ -937,9 +937,9 @@
       "charEmoji": "🌽",
       "caption": "썸 탄다 썸!",
       "gifFile": "gif/corn/13_T078_corn.gif",
-      "gifBytes": 1001954,
+      "gifBytes": 1562014,
       "pngFile": "png/corn/13_T078_corn.png",
-      "pngBytes": 124479
+      "pngBytes": 181637
     },
     {
       "id": "T079",
@@ -949,9 +949,9 @@
       "charEmoji": "🌽",
       "caption": "주접 폭발중",
       "gifFile": "gif/corn/14_T079_corn.gif",
-      "gifBytes": 1100080,
+      "gifBytes": 1613426,
       "pngFile": "png/corn/14_T079_corn.png",
-      "pngBytes": 130388
+      "pngBytes": 187116
     },
     {
       "id": "T080",
@@ -961,9 +961,9 @@
       "charEmoji": "🌽",
       "caption": "먼저 자지 마!",
       "gifFile": "gif/corn/15_T080_corn.gif",
-      "gifBytes": 1099478,
+      "gifBytes": 1649450,
       "pngFile": "png/corn/15_T080_corn.png",
-      "pngBytes": 128146
+      "pngBytes": 185962
     },
     {
       "id": "T081",
@@ -973,9 +973,9 @@
       "charEmoji": "🌰",
       "caption": "흥, 주긴 줌",
       "gifFile": "gif/chestnut/11_T081_chestnut.gif",
-      "gifBytes": 1145791,
+      "gifBytes": 1874311,
       "pngFile": "png/chestnut/11_T081_chestnut.png",
-      "pngBytes": 116384
+      "pngBytes": 178818
     },
     {
       "id": "T082",
@@ -985,9 +985,9 @@
       "charEmoji": "🌰",
       "caption": "조심해서 가",
       "gifFile": "gif/chestnut/12_T082_chestnut.gif",
-      "gifBytes": 1072944,
+      "gifBytes": 1778673,
       "pngFile": "png/chestnut/12_T082_chestnut.png",
-      "pngBytes": 116048
+      "pngBytes": 180581
     },
     {
       "id": "T083",
@@ -997,9 +997,9 @@
       "charEmoji": "🌰",
       "caption": "생각나서 삼",
       "gifFile": "gif/chestnut/13_T083_chestnut.gif",
-      "gifBytes": 1190134,
+      "gifBytes": 1792729,
       "pngFile": "png/chestnut/13_T083_chestnut.png",
-      "pngBytes": 126534
+      "pngBytes": 183633
     },
     {
       "id": "T084",
@@ -1009,9 +1009,9 @@
       "charEmoji": "🌰",
       "caption": "나만 믿어",
       "gifFile": "gif/chestnut/14_T084_chestnut.gif",
-      "gifBytes": 1059186,
+      "gifBytes": 1979360,
       "pngFile": "png/chestnut/14_T084_chestnut.png",
-      "pngBytes": 111033
+      "pngBytes": 184162
     },
     {
       "id": "T085",
@@ -1021,9 +1021,9 @@
       "charEmoji": "🌰",
       "caption": "설레지 마라...",
       "gifFile": "gif/chestnut/15_T085_chestnut.gif",
-      "gifBytes": 1173798,
+      "gifBytes": 1797615,
       "pngFile": "png/chestnut/15_T085_chestnut.png",
-      "pngBytes": 121998
+      "pngBytes": 178784
     },
     {
       "id": "T086",
@@ -1033,9 +1033,9 @@
       "charEmoji": "🎃",
       "caption": "언제나 네 편",
       "gifFile": "gif/pumpkin/11_T086_pumpkin.gif",
-      "gifBytes": 1207411,
+      "gifBytes": 1855547,
       "pngFile": "png/pumpkin/11_T086_pumpkin.png",
-      "pngBytes": 127286
+      "pngBytes": 182328
     },
     {
       "id": "T087",
@@ -1045,9 +1045,9 @@
       "charEmoji": "🎃",
       "caption": "푹 빠졌네~",
       "gifFile": "gif/pumpkin/12_T087_pumpkin.gif",
-      "gifBytes": 1160393,
+      "gifBytes": 2009205,
       "pngFile": "png/pumpkin/12_T087_pumpkin.png",
-      "pngBytes": 132162
+      "pngBytes": 215240
     },
     {
       "id": "T088",
@@ -1057,9 +1057,9 @@
       "charEmoji": "🎃",
       "caption": "꽃길만 걷자",
       "gifFile": "gif/pumpkin/13_T088_pumpkin.gif",
-      "gifBytes": 1194505,
+      "gifBytes": 1858970,
       "pngFile": "png/pumpkin/13_T088_pumpkin.png",
-      "pngBytes": 135250
+      "pngBytes": 192292
     },
     {
       "id": "T089",
@@ -1069,9 +1069,9 @@
       "charEmoji": "🎃",
       "caption": "고마워 내사랑",
       "gifFile": "gif/pumpkin/14_T089_pumpkin.gif",
-      "gifBytes": 1196954,
+      "gifBytes": 1852659,
       "pngFile": "png/pumpkin/14_T089_pumpkin.png",
-      "pngBytes": 123336
+      "pngBytes": 178422
     },
     {
       "id": "T090",
@@ -1081,9 +1081,9 @@
       "charEmoji": "🎃",
       "caption": "오늘 꿈에 나와",
       "gifFile": "gif/pumpkin/15_T090_pumpkin.gif",
-      "gifBytes": 1150807,
+      "gifBytes": 1893283,
       "pngFile": "png/pumpkin/15_T090_pumpkin.png",
-      "pngBytes": 129296
+      "pngBytes": 195317
     },
     {
       "id": "T091",
@@ -1093,9 +1093,9 @@
       "charEmoji": "🥔",
       "caption": "토닥토닥...",
       "gifFile": "gif/gamja/16_T091_gamja.gif",
-      "gifBytes": 1006979,
+      "gifBytes": 1464298,
       "pngFile": "png/gamja/16_T091_gamja.png",
-      "pngBytes": 101767
+      "pngBytes": 145918
     },
     {
       "id": "T092",
@@ -1105,9 +1105,9 @@
       "charEmoji": "🥔",
       "caption": "최고야 최고!",
       "gifFile": "gif/gamja/17_T092_gamja.gif",
-      "gifBytes": 1111977,
+      "gifBytes": 1590985,
       "pngFile": "png/gamja/17_T092_gamja.png",
-      "pngBytes": 112143
+      "pngBytes": 163467
     },
     {
       "id": "T093",
@@ -1117,9 +1117,9 @@
       "charEmoji": "🥔",
       "caption": "합격 가즈아!",
       "gifFile": "gif/gamja/18_T093_gamja.gif",
-      "gifBytes": 1109983,
+      "gifBytes": 1696678,
       "pngFile": "png/gamja/18_T093_gamja.png",
-      "pngBytes": 124565
+      "pngBytes": 181709
     },
     {
       "id": "T094",
@@ -1129,9 +1129,9 @@
       "charEmoji": "🥔",
       "caption": "너답게 해!",
       "gifFile": "gif/gamja/19_T094_gamja.gif",
-      "gifBytes": 1126394,
+      "gifBytes": 1724620,
       "pngFile": "png/gamja/19_T094_gamja.png",
-      "pngBytes": 114159
+      "pngBytes": 163944
     },
     {
       "id": "T095",
@@ -1141,9 +1141,9 @@
       "charEmoji": "🥔",
       "caption": "오늘 고생함",
       "gifFile": "gif/gamja/20_T095_gamja.gif",
-      "gifBytes": 1036375,
+      "gifBytes": 1563870,
       "pngFile": "png/gamja/20_T095_gamja.png",
-      "pngBytes": 112014
+      "pngBytes": 159947
     },
     {
       "id": "T096",
@@ -1153,9 +1153,9 @@
       "charEmoji": "🍠",
       "caption": "폼 미쳤다!!",
       "gifFile": "gif/goguma/16_T096_goguma.gif",
-      "gifBytes": 1025548,
+      "gifBytes": 1612429,
       "pngFile": "png/goguma/16_T096_goguma.png",
-      "pngBytes": 121799
+      "pngBytes": 175459
     },
     {
       "id": "T097",
@@ -1165,9 +1165,9 @@
       "charEmoji": "🍠",
       "caption": "울지 마 바보",
       "gifFile": "gif/goguma/17_T097_goguma.gif",
-      "gifBytes": 930978,
+      "gifBytes": 1378809,
       "pngFile": "png/goguma/17_T097_goguma.png",
-      "pngBytes": 104080
+      "pngBytes": 151770
     },
     {
       "id": "T098",
@@ -1177,9 +1177,9 @@
       "charEmoji": "🍠",
       "caption": "네가 1등이야",
       "gifFile": "gif/goguma/18_T098_goguma.gif",
-      "gifBytes": 939098,
+      "gifBytes": 1329512,
       "pngFile": "png/goguma/18_T098_goguma.png",
-      "pngBytes": 103339
+      "pngBytes": 153029
     },
     {
       "id": "T099",
@@ -1189,9 +1189,9 @@
       "charEmoji": "🍠",
       "caption": "기운 내자!",
       "gifFile": "gif/goguma/19_T099_goguma.gif",
-      "gifBytes": 889555,
+      "gifBytes": 1350440,
       "pngFile": "png/goguma/19_T099_goguma.png",
-      "pngBytes": 107691
+      "pngBytes": 153897
     },
     {
       "id": "T100",
@@ -1201,9 +1201,9 @@
       "charEmoji": "🍠",
       "caption": "별거 아냐!",
       "gifFile": "gif/goguma/20_T100_goguma.gif",
-      "gifBytes": 858817,
+      "gifBytes": 1264277,
       "pngFile": "png/goguma/20_T100_goguma.png",
-      "pngBytes": 93639
+      "pngBytes": 134868
     },
     {
       "id": "T101",
@@ -1213,9 +1213,9 @@
       "charEmoji": "🌱",
       "caption": "화이팅구리!",
       "gifFile": "gif/algamja/16_T101_algamja.gif",
-      "gifBytes": 1127266,
+      "gifBytes": 1756892,
       "pngFile": "png/algamja/16_T101_algamja.png",
-      "pngBytes": 118463
+      "pngBytes": 171255
     },
     {
       "id": "T102",
@@ -1225,9 +1225,9 @@
       "charEmoji": "🌱",
       "caption": "박수 짝짝짝",
       "gifFile": "gif/algamja/17_T102_algamja.gif",
-      "gifBytes": 987510,
+      "gifBytes": 1513475,
       "pngFile": "png/algamja/17_T102_algamja.png",
-      "pngBytes": 110041
+      "pngBytes": 159458
     },
     {
       "id": "T103",
@@ -1237,9 +1237,9 @@
       "charEmoji": "🌱",
       "caption": "반창고 호~",
       "gifFile": "gif/algamja/18_T103_algamja.gif",
-      "gifBytes": 988376,
+      "gifBytes": 1533303,
       "pngFile": "png/algamja/18_T103_algamja.png",
-      "pngBytes": 107215
+      "pngBytes": 153569
     },
     {
       "id": "T104",
@@ -1249,9 +1249,9 @@
       "charEmoji": "🌱",
       "caption": "엄청 대단해!",
       "gifFile": "gif/algamja/19_T104_algamja.gif",
-      "gifBytes": 1004809,
+      "gifBytes": 1596113,
       "pngFile": "png/algamja/19_T104_algamja.png",
-      "pngBytes": 107833
+      "pngBytes": 157117
     },
     {
       "id": "T105",
@@ -1261,9 +1261,9 @@
       "charEmoji": "🌱",
       "caption": "행운 뿜뿜!",
       "gifFile": "gif/algamja/20_T105_algamja.gif",
-      "gifBytes": 1055915,
+      "gifBytes": 1626954,
       "pngFile": "png/algamja/20_T105_algamja.png",
-      "pngBytes": 118122
+      "pngBytes": 170531
     },
     {
       "id": "T106",
@@ -1273,9 +1273,9 @@
       "charEmoji": "🌽",
       "caption": "할 수 있다!",
       "gifFile": "gif/corn/16_T106_corn.gif",
-      "gifBytes": 1155534,
+      "gifBytes": 1770829,
       "pngFile": "png/corn/16_T106_corn.png",
-      "pngBytes": 141574
+      "pngBytes": 207640
     },
     {
       "id": "T107",
@@ -1285,9 +1285,9 @@
       "charEmoji": "🌽",
       "caption": "갓생 인정!",
       "gifFile": "gif/corn/17_T107_corn.gif",
-      "gifBytes": 1037377,
+      "gifBytes": 1588427,
       "pngFile": "png/corn/17_T107_corn.png",
-      "pngBytes": 119015
+      "pngBytes": 172582
     },
     {
       "id": "T108",
@@ -1297,9 +1297,9 @@
       "charEmoji": "🌽",
       "caption": "멘탈 챙겨!",
       "gifFile": "gif/corn/18_T108_corn.gif",
-      "gifBytes": 1081793,
+      "gifBytes": 1681240,
       "pngFile": "png/corn/18_T108_corn.png",
-      "pngBytes": 125122
+      "pngBytes": 179539
     },
     {
       "id": "T109",
@@ -1309,9 +1309,9 @@
       "charEmoji": "🌽",
       "caption": "레벨업 축하!",
       "gifFile": "gif/corn/19_T109_corn.gif",
-      "gifBytes": 1073820,
+      "gifBytes": 1639266,
       "pngFile": "png/corn/19_T109_corn.png",
-      "pngBytes": 135277
+      "pngBytes": 195459
     },
     {
       "id": "T110",
@@ -1321,9 +1321,9 @@
       "charEmoji": "🌽",
       "caption": "천재만재네",
       "gifFile": "gif/corn/20_T110_corn.gif",
-      "gifBytes": 1164631,
+      "gifBytes": 1684766,
       "pngFile": "png/corn/20_T110_corn.png",
-      "pngBytes": 130793
+      "pngBytes": 183367
     },
     {
       "id": "T111",
@@ -1333,9 +1333,9 @@
       "charEmoji": "🌰",
       "caption": "좀 치네?",
       "gifFile": "gif/chestnut/16_T111_chestnut.gif",
-      "gifBytes": 1167278,
+      "gifBytes": 1753367,
       "pngFile": "png/chestnut/16_T111_chestnut.png",
-      "pngBytes": 116434
+      "pngBytes": 164055
     },
     {
       "id": "T112",
@@ -1345,9 +1345,9 @@
       "charEmoji": "🌰",
       "caption": "무리는 금물",
       "gifFile": "gif/chestnut/17_T112_chestnut.gif",
-      "gifBytes": 1192629,
+      "gifBytes": 1821223,
       "pngFile": "png/chestnut/17_T112_chestnut.png",
-      "pngBytes": 113750
+      "pngBytes": 162314
     },
     {
       "id": "T113",
@@ -1357,9 +1357,9 @@
       "charEmoji": "🌰",
       "caption": "괜찮아, 임마",
       "gifFile": "gif/chestnut/18_T113_chestnut.gif",
-      "gifBytes": 1097632,
+      "gifBytes": 1796198,
       "pngFile": "png/chestnut/18_T113_chestnut.png",
-      "pngBytes": 113570
+      "pngBytes": 175485
     },
     {
       "id": "T114",
@@ -1369,9 +1369,9 @@
       "charEmoji": "🌰",
       "caption": "너만 믿는다",
       "gifFile": "gif/chestnut/19_T114_chestnut.gif",
-      "gifBytes": 1117942,
+      "gifBytes": 1926122,
       "pngFile": "png/chestnut/19_T114_chestnut.png",
-      "pngBytes": 108554
+      "pngBytes": 166833
     },
     {
       "id": "T115",
@@ -1381,9 +1381,9 @@
       "charEmoji": "🌰",
       "caption": "끝까지 가보자",
       "gifFile": "gif/chestnut/20_T115_chestnut.gif",
-      "gifBytes": 1196606,
+      "gifBytes": 1825090,
       "pngFile": "png/chestnut/20_T115_chestnut.png",
-      "pngBytes": 127139
+      "pngBytes": 183449
     },
     {
       "id": "T116",
@@ -1393,9 +1393,9 @@
       "charEmoji": "🎃",
       "caption": "푹 쉬어도 돼",
       "gifFile": "gif/pumpkin/16_T116_pumpkin.gif",
-      "gifBytes": 1213776,
+      "gifBytes": 1879837,
       "pngFile": "png/pumpkin/16_T116_pumpkin.png",
-      "pngBytes": 131206
+      "pngBytes": 190147
     },
     {
       "id": "T117",
@@ -1405,9 +1405,9 @@
       "charEmoji": "🎃",
       "caption": "넘어져도 괜찮아",
       "gifFile": "gif/pumpkin/17_T117_pumpkin.gif",
-      "gifBytes": 1275088,
+      "gifBytes": 2070134,
       "pngFile": "png/pumpkin/17_T117_pumpkin.png",
-      "pngBytes": 130023
+      "pngBytes": 196489
     },
     {
       "id": "T118",
@@ -1417,9 +1417,9 @@
       "charEmoji": "🎃",
       "caption": "존버는 승리해",
       "gifFile": "gif/pumpkin/18_T118_pumpkin.gif",
-      "gifBytes": 1198007,
+      "gifBytes": 1844970,
       "pngFile": "png/pumpkin/18_T118_pumpkin.png",
-      "pngBytes": 133286
+      "pngBytes": 192598
     },
     {
       "id": "T119",
@@ -1429,9 +1429,9 @@
       "charEmoji": "🎃",
       "caption": "네 잘못 아냐",
       "gifFile": "gif/pumpkin/19_T119_pumpkin.gif",
-      "gifBytes": 1300668,
+      "gifBytes": 1946238,
       "pngFile": "png/pumpkin/19_T119_pumpkin.png",
-      "pngBytes": 135676
+      "pngBytes": 196378
     },
     {
       "id": "T120",
@@ -1441,9 +1441,9 @@
       "charEmoji": "🎃",
       "caption": "오늘의 MVP",
       "gifFile": "gif/pumpkin/20_T120_pumpkin.gif",
-      "gifBytes": 1106227,
+      "gifBytes": 1701249,
       "pngFile": "png/pumpkin/20_T120_pumpkin.png",
-      "pngBytes": 131327
+      "pngBytes": 190610
     },
     {
       "id": "T121",
@@ -1453,9 +1453,9 @@
       "charEmoji": "🥔",
       "caption": "킹받네 진짜",
       "gifFile": "gif/gamja/21_T121_gamja.gif",
-      "gifBytes": 1005067,
+      "gifBytes": 1543670,
       "pngFile": "png/gamja/21_T121_gamja.png",
-      "pngBytes": 107380
+      "pngBytes": 157117
     },
     {
       "id": "T122",
@@ -1465,9 +1465,9 @@
       "charEmoji": "🥔",
       "caption": "억울해 죽음",
       "gifFile": "gif/gamja/22_T122_gamja.gif",
-      "gifBytes": 1070615,
+      "gifBytes": 1632476,
       "pngFile": "png/gamja/22_T122_gamja.png",
-      "pngBytes": 117098
+      "pngBytes": 171039
     },
     {
       "id": "T123",
@@ -1477,9 +1477,9 @@
       "charEmoji": "🥔",
       "caption": "참을 인 3번",
       "gifFile": "gif/gamja/23_T123_gamja.gif",
-      "gifBytes": 998595,
+      "gifBytes": 1438022,
       "pngFile": "png/gamja/23_T123_gamja.png",
-      "pngBytes": 103841
+      "pngBytes": 149087
     },
     {
       "id": "T124",
@@ -1489,9 +1489,9 @@
       "charEmoji": "🥔",
       "caption": "상 엎어버려",
       "gifFile": "gif/gamja/24_T124_gamja.gif",
-      "gifBytes": 1169994,
+      "gifBytes": 1766563,
       "pngFile": "png/gamja/24_T124_gamja.png",
-      "pngBytes": 135690
+      "pngBytes": 198395
     },
     {
       "id": "T125",
@@ -1501,9 +1501,9 @@
       "charEmoji": "🥔",
       "caption": "말을 말자...",
       "gifFile": "gif/gamja/25_T125_gamja.gif",
-      "gifBytes": 943789,
+      "gifBytes": 1401029,
       "pngFile": "png/gamja/25_T125_gamja.png",
-      "pngBytes": 107594
+      "pngBytes": 154937
     },
     {
       "id": "T126",
@@ -1513,9 +1513,9 @@
       "charEmoji": "🍠",
       "caption": "극대노 모드",
       "gifFile": "gif/goguma/21_T126_goguma.gif",
-      "gifBytes": 1156655,
+      "gifBytes": 1708054,
       "pngFile": "png/goguma/21_T126_goguma.png",
-      "pngBytes": 129872
+      "pngBytes": 184334
     },
     {
       "id": "T127",
@@ -1525,9 +1525,9 @@
       "charEmoji": "🍠",
       "caption": "어쩌라고요",
       "gifFile": "gif/goguma/22_T127_goguma.gif",
-      "gifBytes": 907127,
+      "gifBytes": 1348990,
       "pngFile": "png/goguma/22_T127_goguma.png",
-      "pngBytes": 102311
+      "pngBytes": 143623
     },
     {
       "id": "T128",
@@ -1537,9 +1537,9 @@
       "charEmoji": "🍠",
       "caption": "장난 지금 나랑?",
       "gifFile": "gif/goguma/23_T128_goguma.gif",
-      "gifBytes": 924561,
+      "gifBytes": 1500038,
       "pngFile": "png/goguma/23_T128_goguma.png",
-      "pngBytes": 110878
+      "pngBytes": 168558
     },
     {
       "id": "T129",
@@ -1549,9 +1549,9 @@
       "charEmoji": "🍠",
       "caption": "그만 좀 해!",
       "gifFile": "gif/goguma/24_T129_goguma.gif",
-      "gifBytes": 968868,
+      "gifBytes": 1483811,
       "pngFile": "png/goguma/24_T129_goguma.png",
-      "pngBytes": 111457
+      "pngBytes": 163012
     },
     {
       "id": "T130",
@@ -1561,9 +1561,9 @@
       "charEmoji": "🍠",
       "caption": "기분 잡쳤어",
       "gifFile": "gif/goguma/25_T130_goguma.gif",
-      "gifBytes": 989123,
+      "gifBytes": 1477193,
       "pngFile": "png/goguma/25_T130_goguma.png",
-      "pngBytes": 103565
+      "pngBytes": 152614
     },
     {
       "id": "T131",
@@ -1573,9 +1573,9 @@
       "charEmoji": "🌱",
       "caption": "왜 나한테만!",
       "gifFile": "gif/algamja/21_T131_algamja.gif",
-      "gifBytes": 1097518,
+      "gifBytes": 1627697,
       "pngFile": "png/algamja/21_T131_algamja.png",
-      "pngBytes": 122439
+      "pngBytes": 177928
     },
     {
       "id": "T132",
@@ -1585,9 +1585,9 @@
       "charEmoji": "🌱",
       "caption": "씩씩... 화남",
       "gifFile": "gif/algamja/22_T132_algamja.gif",
-      "gifBytes": 1000381,
+      "gifBytes": 1540423,
       "pngFile": "png/algamja/22_T132_algamja.png",
-      "pngBytes": 112323
+      "pngBytes": 163084
     },
     {
       "id": "T133",
@@ -1597,9 +1597,9 @@
       "charEmoji": "🌱",
       "caption": "아 진짜 시러!",
       "gifFile": "gif/algamja/23_T133_algamja.gif",
-      "gifBytes": 1127031,
+      "gifBytes": 1731398,
       "pngFile": "png/algamja/23_T133_algamja.png",
-      "pngBytes": 116521
+      "pngBytes": 170073
     },
     {
       "id": "T134",
@@ -1609,9 +1609,9 @@
       "charEmoji": "🌱",
       "caption": "때찌때찌!",
       "gifFile": "gif/algamja/24_T134_algamja.gif",
-      "gifBytes": 1068443,
+      "gifBytes": 1594252,
       "pngFile": "png/algamja/24_T134_algamja.png",
-      "pngBytes": 109137
+      "pngBytes": 149218
     },
     {
       "id": "T135",
@@ -1621,9 +1621,9 @@
       "charEmoji": "🌱",
       "caption": "속상해잉...",
       "gifFile": "gif/algamja/25_T135_algamja.gif",
-      "gifBytes": 857601,
+      "gifBytes": 1296642,
       "pngFile": "png/algamja/25_T135_algamja.png",
-      "pngBytes": 89771
+      "pngBytes": 131935
     },
     {
       "id": "T136",
@@ -1633,9 +1633,9 @@
       "charEmoji": "🌽",
       "caption": "이건 아니지!!",
       "gifFile": "gif/corn/21_T136_corn.gif",
-      "gifBytes": 1100692,
+      "gifBytes": 1802645,
       "pngFile": "png/corn/21_T136_corn.png",
-      "pngBytes": 128241
+      "pngBytes": 195768
     },
     {
       "id": "T137",
@@ -1645,9 +1645,9 @@
       "charEmoji": "🌽",
       "caption": "정신 차려!",
       "gifFile": "gif/corn/22_T137_corn.gif",
-      "gifBytes": 1110887,
+      "gifBytes": 1648527,
       "pngFile": "png/corn/22_T137_corn.png",
-      "pngBytes": 130545
+      "pngBytes": 186802
     },
     {
       "id": "T138",
@@ -1657,9 +1657,9 @@
       "charEmoji": "🌽",
       "caption": "뚝배기 조심해",
       "gifFile": "gif/corn/23_T138_corn.gif",
-      "gifBytes": 1166496,
+      "gifBytes": 1826044,
       "pngFile": "png/corn/23_T138_corn.png",
-      "pngBytes": 132026
+      "pngBytes": 191133
     },
     {
       "id": "T139",
@@ -1669,9 +1669,9 @@
       "charEmoji": "🌽",
       "caption": "하... 현타온다",
       "gifFile": "gif/corn/24_T139_corn.gif",
-      "gifBytes": 1257878,
+      "gifBytes": 1901981,
       "pngFile": "png/corn/24_T139_corn.png",
-      "pngBytes": 126467
+      "pngBytes": 186423
     },
     {
       "id": "T140",
@@ -1681,9 +1681,9 @@
       "charEmoji": "🌽",
       "caption": "팝콘 튀겨진다",
       "gifFile": "gif/corn/25_T140_corn.gif",
-      "gifBytes": 1137143,
+      "gifBytes": 1696919,
       "pngFile": "png/corn/25_T140_corn.png",
-      "pngBytes": 135223
+      "pngBytes": 197440
     },
     {
       "id": "T141",
@@ -1693,9 +1693,9 @@
       "charEmoji": "🌰",
       "caption": "팩폭 들어간다",
       "gifFile": "gif/chestnut/21_T141_chestnut.gif",
-      "gifBytes": 1169422,
+      "gifBytes": 1997072,
       "pngFile": "png/chestnut/21_T141_chestnut.png",
-      "pngBytes": 117055
+      "pngBytes": 179727
     },
     {
       "id": "T142",
@@ -1705,9 +1705,9 @@
       "charEmoji": "🌰",
       "caption": "어이 상실함",
       "gifFile": "gif/chestnut/22_T142_chestnut.gif",
-      "gifBytes": 1235809,
+      "gifBytes": 1930347,
       "pngFile": "png/chestnut/22_T142_chestnut.png",
-      "pngBytes": 114906
+      "pngBytes": 166990
     },
     {
       "id": "T143",
@@ -1717,9 +1717,9 @@
       "charEmoji": "🌰",
       "caption": "관심 끄세요",
       "gifFile": "gif/chestnut/23_T143_chestnut.gif",
-      "gifBytes": 1137530,
+      "gifBytes": 1803922,
       "pngFile": "png/chestnut/23_T143_chestnut.png",
-      "pngBytes": 113717
+      "pngBytes": 163234
     },
     {
       "id": "T144",
@@ -1729,9 +1729,9 @@
       "charEmoji": "🌰",
       "caption": "그 입 다물라",
       "gifFile": "gif/chestnut/24_T144_chestnut.gif",
-      "gifBytes": 1062538,
+      "gifBytes": 1949974,
       "pngFile": "png/chestnut/24_T144_chestnut.png",
-      "pngBytes": 104277
+      "pngBytes": 173617
     },
     {
       "id": "T145",
@@ -1741,9 +1741,9 @@
       "charEmoji": "🌰",
       "caption": "한숨만 나온다",
       "gifFile": "gif/chestnut/25_T145_chestnut.gif",
-      "gifBytes": 1240053,
+      "gifBytes": 1904733,
       "pngFile": "png/chestnut/25_T145_chestnut.png",
-      "pngBytes": 118397
+      "pngBytes": 173465
     },
     {
       "id": "T146",
@@ -1753,9 +1753,9 @@
       "charEmoji": "🎃",
       "caption": "선을 넘었네",
       "gifFile": "gif/pumpkin/21_T146_pumpkin.gif",
-      "gifBytes": 1096982,
+      "gifBytes": 2131891,
       "pngFile": "png/pumpkin/21_T146_pumpkin.png",
-      "pngBytes": 108109
+      "pngBytes": 186159
     },
     {
       "id": "T147",
@@ -1765,9 +1765,9 @@
       "charEmoji": "🎃",
       "caption": "그만 징징대",
       "gifFile": "gif/pumpkin/22_T147_pumpkin.gif",
-      "gifBytes": 1251339,
+      "gifBytes": 1859939,
       "pngFile": "png/pumpkin/22_T147_pumpkin.png",
-      "pngBytes": 118644
+      "pngBytes": 170722
     },
     {
       "id": "T148",
@@ -1777,9 +1777,9 @@
       "charEmoji": "🎃",
       "caption": "할 말은 많지만",
       "gifFile": "gif/pumpkin/23_T148_pumpkin.gif",
-      "gifBytes": 1300601,
+      "gifBytes": 1946002,
       "pngFile": "png/pumpkin/23_T148_pumpkin.png",
-      "pngBytes": 124326
+      "pngBytes": 181730
     },
     {
       "id": "T149",
@@ -1789,9 +1789,9 @@
       "charEmoji": "🎃",
       "caption": "복수할 거야",
       "gifFile": "gif/pumpkin/24_T149_pumpkin.gif",
-      "gifBytes": 1111318,
+      "gifBytes": 1676417,
       "pngFile": "png/pumpkin/24_T149_pumpkin.png",
-      "pngBytes": 112731
+      "pngBytes": 164065
     },
     {
       "id": "T150",
@@ -1801,9 +1801,9 @@
       "charEmoji": "🎃",
       "caption": "절교 각이다",
       "gifFile": "gif/pumpkin/25_T150_pumpkin.gif",
-      "gifBytes": 1235091,
+      "gifBytes": 1989487,
       "pngFile": "png/pumpkin/25_T150_pumpkin.png",
-      "pngBytes": 123239
+      "pngBytes": 185164
     },
     {
       "id": "T151",
@@ -1813,9 +1813,9 @@
       "charEmoji": "🥔",
       "caption": "배터리 1%",
       "gifFile": "gif/gamja/26_T151_gamja.gif",
-      "gifBytes": 1023004,
+      "gifBytes": 1494129,
       "pngFile": "png/gamja/26_T151_gamja.png",
-      "pngBytes": 114863
+      "pngBytes": 164226
     },
     {
       "id": "T152",
@@ -1825,9 +1825,9 @@
       "charEmoji": "🥔",
       "caption": "이불 밖 위험",
       "gifFile": "gif/gamja/27_T152_gamja.gif",
-      "gifBytes": 1021402,
+      "gifBytes": 1619181,
       "pngFile": "png/gamja/27_T152_gamja.png",
-      "pngBytes": 116159
+      "pngBytes": 177083
     },
     {
       "id": "T153",
@@ -1837,9 +1837,9 @@
       "charEmoji": "🥔",
       "caption": "아무것도 안함",
       "gifFile": "gif/gamja/28_T153_gamja.gif",
-      "gifBytes": 982189,
+      "gifBytes": 1548128,
       "pngFile": "png/gamja/28_T153_gamja.png",
-      "pngBytes": 108142
+      "pngBytes": 159815
     },
     {
       "id": "T154",
@@ -1849,9 +1849,9 @@
       "charEmoji": "🥔",
       "caption": "움직이기 싫어",
       "gifFile": "gif/gamja/29_T154_gamja.gif",
-      "gifBytes": 890300,
+      "gifBytes": 1775104,
       "pngFile": "png/gamja/29_T154_gamja.png",
-      "pngBytes": 98789
+      "pngBytes": 179533
     },
     {
       "id": "T155",
@@ -1861,9 +1861,9 @@
       "charEmoji": "🥔",
       "caption": "씻기 귀찮...",
       "gifFile": "gif/gamja/30_T155_gamja.gif",
-      "gifBytes": 995836,
+      "gifBytes": 1486022,
       "pngFile": "png/gamja/30_T155_gamja.png",
-      "pngBytes": 110939
+      "pngBytes": 164249
     },
     {
       "id": "T156",
@@ -1873,9 +1873,9 @@
       "charEmoji": "🍠",
       "caption": "나가기 싫어잉",
       "gifFile": "gif/goguma/26_T156_goguma.gif",
-      "gifBytes": 1304873,
+      "gifBytes": 2020493,
       "pngFile": "png/goguma/26_T156_goguma.png",
-      "pngBytes": 140989
+      "pngBytes": 203316
     },
     {
       "id": "T157",
@@ -1885,9 +1885,9 @@
       "charEmoji": "🍠",
       "caption": "졸려 죽겠음",
       "gifFile": "gif/goguma/27_T157_goguma.gif",
-      "gifBytes": 935161,
+      "gifBytes": 1401006,
       "pngFile": "png/goguma/27_T157_goguma.png",
-      "pngBytes": 102343
+      "pngBytes": 150470
     },
     {
       "id": "T158",
@@ -1897,9 +1897,9 @@
       "charEmoji": "🍠",
       "caption": "내일로 미룸",
       "gifFile": "gif/goguma/28_T158_goguma.gif",
-      "gifBytes": 959216,
+      "gifBytes": 1447600,
       "pngFile": "png/goguma/28_T158_goguma.png",
-      "pngBytes": 110008
+      "pngBytes": 157113
     },
     {
       "id": "T159",
@@ -1909,9 +1909,9 @@
       "charEmoji": "🍠",
       "caption": "폰만 보는 중",
       "gifFile": "gif/goguma/29_T159_goguma.gif",
-      "gifBytes": 997122,
+      "gifBytes": 1898124,
       "pngFile": "png/goguma/29_T159_goguma.png",
-      "pngBytes": 101513
+      "pngBytes": 174017
     },
     {
       "id": "T160",
@@ -1921,9 +1921,9 @@
       "charEmoji": "🍠",
       "caption": "영혼 가출함",
       "gifFile": "gif/goguma/30_T160_goguma.gif",
-      "gifBytes": 945999,
+      "gifBytes": 1449813,
       "pngFile": "png/goguma/30_T160_goguma.png",
-      "pngBytes": 116606
+      "pngBytes": 173056
     },
     {
       "id": "T161",
@@ -1933,9 +1933,9 @@
       "charEmoji": "🌱",
       "caption": "집이 최고야!",
       "gifFile": "gif/algamja/26_T161_algamja.gif",
-      "gifBytes": 1019837,
+      "gifBytes": 1568135,
       "pngFile": "png/algamja/26_T161_algamja.png",
-      "pngBytes": 117452
+      "pngBytes": 169607
     },
     {
       "id": "T162",
@@ -1945,9 +1945,9 @@
       "charEmoji": "🌱",
       "caption": "다섯분만 더...",
       "gifFile": "gif/algamja/27_T162_algamja.gif",
-      "gifBytes": 1166599,
+      "gifBytes": 1828642,
       "pngFile": "png/algamja/27_T162_algamja.png",
-      "pngBytes": 126414
+      "pngBytes": 185751
     },
     {
       "id": "T163",
@@ -1957,9 +1957,9 @@
       "charEmoji": "🌱",
       "caption": "굴러다니는 중",
       "gifFile": "gif/algamja/28_T163_algamja.gif",
-      "gifBytes": 1148457,
+      "gifBytes": 1820567,
       "pngFile": "png/algamja/28_T163_algamja.png",
-      "pngBytes": 122505
+      "pngBytes": 177072
     },
     {
       "id": "T164",
@@ -1969,9 +1969,9 @@
       "charEmoji": "🌱",
       "caption": "기력 0.1%",
       "gifFile": "gif/algamja/29_T164_algamja.gif",
-      "gifBytes": 938365,
+      "gifBytes": 1861967,
       "pngFile": "png/algamja/29_T164_algamja.png",
-      "pngBytes": 97457
+      "pngBytes": 176478
     },
     {
       "id": "T165",
@@ -1981,9 +1981,9 @@
       "charEmoji": "🌱",
       "caption": "코 자는 중",
       "gifFile": "gif/algamja/30_T165_algamja.gif",
-      "gifBytes": 894043,
+      "gifBytes": 1718695,
       "pngFile": "png/algamja/30_T165_algamja.png",
-      "pngBytes": 97368
+      "pngBytes": 167016
     },
     {
       "id": "T166",
@@ -1993,9 +1993,9 @@
       "charEmoji": "🌽",
       "caption": "집콕 파티다!",
       "gifFile": "gif/corn/26_T166_corn.gif",
-      "gifBytes": 1078136,
+      "gifBytes": 1615794,
       "pngFile": "png/corn/26_T166_corn.png",
-      "pngBytes": 126558
+      "pngBytes": 180890
     },
     {
       "id": "T167",
@@ -2005,9 +2005,9 @@
       "charEmoji": "🌽",
       "caption": "누가 좀 대신",
       "gifFile": "gif/corn/27_T167_corn.gif",
-      "gifBytes": 1057353,
+      "gifBytes": 2090920,
       "pngFile": "png/corn/27_T167_corn.png",
-      "pngBytes": 114546
+      "pngBytes": 208391
     },
     {
       "id": "T168",
@@ -2017,9 +2017,9 @@
       "charEmoji": "🌽",
       "caption": "주말 삭제됨",
       "gifFile": "gif/corn/28_T168_corn.gif",
-      "gifBytes": 1180688,
+      "gifBytes": 1818518,
       "pngFile": "png/corn/28_T168_corn.png",
-      "pngBytes": 145147
+      "pngBytes": 210421
     },
     {
       "id": "T169",
@@ -2029,9 +2029,9 @@
       "charEmoji": "🌽",
       "caption": "눈이 안 떠져",
       "gifFile": "gif/corn/29_T169_corn.gif",
-      "gifBytes": 1100949,
+      "gifBytes": 1646839,
       "pngFile": "png/corn/29_T169_corn.png",
-      "pngBytes": 124951
+      "pngBytes": 178951
     },
     {
       "id": "T170",
@@ -2041,9 +2041,9 @@
       "charEmoji": "🌽",
       "caption": "충전 필요해",
       "gifFile": "gif/corn/30_T170_corn.gif",
-      "gifBytes": 1150965,
+      "gifBytes": 1756414,
       "pngFile": "png/corn/30_T170_corn.png",
-      "pngBytes": 129759
+      "pngBytes": 186371
     },
     {
       "id": "T171",
@@ -2053,9 +2053,9 @@
       "charEmoji": "🌰",
       "caption": "부르지 마셈",
       "gifFile": "gif/chestnut/26_T171_chestnut.gif",
-      "gifBytes": 1169340,
+      "gifBytes": 2018651,
       "pngFile": "png/chestnut/26_T171_chestnut.png",
-      "pngBytes": 120725
+      "pngBytes": 186340
     },
     {
       "id": "T172",
@@ -2065,9 +2065,9 @@
       "charEmoji": "🌰",
       "caption": "이미 누웠음",
       "gifFile": "gif/chestnut/27_T172_chestnut.gif",
-      "gifBytes": 1218795,
+      "gifBytes": 2088482,
       "pngFile": "png/chestnut/27_T172_chestnut.png",
-      "pngBytes": 124581
+      "pngBytes": 196778
     },
     {
       "id": "T173",
@@ -2077,9 +2077,9 @@
       "charEmoji": "🌰",
       "caption": "멍... 때림",
       "gifFile": "gif/chestnut/28_T173_chestnut.gif",
-      "gifBytes": 1119982,
+      "gifBytes": 1689951,
       "pngFile": "png/chestnut/28_T173_chestnut.png",
-      "pngBytes": 103947
+      "pngBytes": 147688
     },
     {
       "id": "T174",
@@ -2089,9 +2089,9 @@
       "charEmoji": "🌰",
       "caption": "비 와서 패스",
       "gifFile": "gif/chestnut/29_T174_chestnut.gif",
-      "gifBytes": 1108063,
+      "gifBytes": 1673904,
       "pngFile": "png/chestnut/29_T174_chestnut.png",
-      "pngBytes": 123927
+      "pngBytes": 179671
     },
     {
       "id": "T175",
@@ -2101,9 +2101,9 @@
       "charEmoji": "🌰",
       "caption": "할 일 산더미",
       "gifFile": "gif/chestnut/30_T175_chestnut.gif",
-      "gifBytes": 1017262,
+      "gifBytes": 1532502,
       "pngFile": "png/chestnut/30_T175_chestnut.png",
-      "pngBytes": 132172
+      "pngBytes": 192708
     },
     {
       "id": "T176",
@@ -2113,9 +2113,9 @@
       "charEmoji": "🎃",
       "caption": "오늘 쉼표 날",
       "gifFile": "gif/pumpkin/26_T176_pumpkin.gif",
-      "gifBytes": 1120898,
+      "gifBytes": 1855491,
       "pngFile": "png/pumpkin/26_T176_pumpkin.png",
-      "pngBytes": 116860
+      "pngBytes": 180199
     },
     {
       "id": "T177",
@@ -2125,9 +2125,9 @@
       "charEmoji": "🎃",
       "caption": "잠깐 눈 감음",
       "gifFile": "gif/pumpkin/27_T177_pumpkin.gif",
-      "gifBytes": 1246723,
+      "gifBytes": 1861099,
       "pngFile": "png/pumpkin/27_T177_pumpkin.png",
-      "pngBytes": 127251
+      "pngBytes": 183151
     },
     {
       "id": "T178",
@@ -2137,9 +2137,9 @@
       "charEmoji": "🎃",
       "caption": "내면의 평화",
       "gifFile": "gif/pumpkin/28_T178_pumpkin.gif",
-      "gifBytes": 1290679,
+      "gifBytes": 1934314,
       "pngFile": "png/pumpkin/28_T178_pumpkin.png",
-      "pngBytes": 124766
+      "pngBytes": 180467
     },
     {
       "id": "T179",
@@ -2149,9 +2149,9 @@
       "charEmoji": "🎃",
       "caption": "겨울잠 모드",
       "gifFile": "gif/pumpkin/29_T179_pumpkin.gif",
-      "gifBytes": 1143477,
+      "gifBytes": 1782562,
       "pngFile": "png/pumpkin/29_T179_pumpkin.png",
-      "pngBytes": 119526
+      "pngBytes": 172267
     },
     {
       "id": "T180",
@@ -2161,9 +2161,9 @@
       "charEmoji": "🎃",
       "caption": "충전 100%!",
       "gifFile": "gif/pumpkin/30_T180_pumpkin.gif",
-      "gifBytes": 1175996,
+      "gifBytes": 2008379,
       "pngFile": "png/pumpkin/30_T180_pumpkin.png",
-      "pngBytes": 123623
+      "pngBytes": 195785
     },
     {
       "id": "T181",
@@ -2173,9 +2173,9 @@
       "charEmoji": "🥔",
       "caption": "오늘 치킨각!",
       "gifFile": "gif/gamja/31_T181_gamja.gif",
-      "gifBytes": 1092309,
+      "gifBytes": 1636561,
       "pngFile": "png/gamja/31_T181_gamja.png",
-      "pngBytes": 113900
+      "pngBytes": 163046
     },
     {
       "id": "T182",
@@ -2185,9 +2185,9 @@
       "charEmoji": "🥔",
       "caption": "다이어트 내일",
       "gifFile": "gif/gamja/32_T182_gamja.gif",
-      "gifBytes": 1015522,
+      "gifBytes": 1591770,
       "pngFile": "png/gamja/32_T182_gamja.png",
-      "pngBytes": 118783
+      "pngBytes": 173632
     },
     {
       "id": "T183",
@@ -2197,9 +2197,9 @@
       "charEmoji": "🥔",
       "caption": "배고파 꼬르륵",
       "gifFile": "gif/gamja/33_T183_gamja.gif",
-      "gifBytes": 1053439,
+      "gifBytes": 1592651,
       "pngFile": "png/gamja/33_T183_gamja.png",
-      "pngBytes": 106669
+      "pngBytes": 150538
     },
     {
       "id": "T184",
@@ -2209,9 +2209,9 @@
       "charEmoji": "🥔",
       "caption": "감튀 시킬래?",
       "gifFile": "gif/gamja/34_T184_gamja.gif",
-      "gifBytes": 1009234,
+      "gifBytes": 1613101,
       "pngFile": "png/gamja/34_T184_gamja.png",
-      "pngBytes": 107541
+      "pngBytes": 157455
     },
     {
       "id": "T185",
@@ -2221,9 +2221,9 @@
       "charEmoji": "🥔",
       "caption": "배불러 꺼억",
       "gifFile": "gif/gamja/35_T185_gamja.gif",
-      "gifBytes": 1039682,
+      "gifBytes": 1584784,
       "pngFile": "png/gamja/35_T185_gamja.png",
-      "pngBytes": 108702
+      "pngBytes": 155102
     },
     {
       "id": "T186",
@@ -2233,9 +2233,9 @@
       "charEmoji": "🍠",
       "caption": "군고구마 타임",
       "gifFile": "gif/goguma/31_T186_goguma.gif",
-      "gifBytes": 944241,
+      "gifBytes": 1400623,
       "pngFile": "png/goguma/31_T186_goguma.png",
-      "pngBytes": 106947
+      "pngBytes": 155512
     },
     {
       "id": "T187",
@@ -2245,9 +2245,9 @@
       "charEmoji": "🍠",
       "caption": "카페인 충전!",
       "gifFile": "gif/goguma/32_T187_goguma.gif",
-      "gifBytes": 900344,
+      "gifBytes": 1386379,
       "pngFile": "png/goguma/32_T187_goguma.png",
-      "pngBytes": 100902
+      "pngBytes": 148456
     },
     {
       "id": "T188",
@@ -2257,9 +2257,9 @@
       "charEmoji": "🍠",
       "caption": "야식 참는 중",
       "gifFile": "gif/goguma/33_T188_goguma.gif",
-      "gifBytes": 851383,
+      "gifBytes": 1280150,
       "pngFile": "png/goguma/33_T188_goguma.png",
-      "pngBytes": 102504
+      "pngBytes": 152765
     },
     {
       "id": "T189",
@@ -2269,9 +2269,9 @@
       "charEmoji": "🍠",
       "caption": "마라탕 땡겨",
       "gifFile": "gif/goguma/34_T189_goguma.gif",
-      "gifBytes": 941350,
+      "gifBytes": 1458517,
       "pngFile": "png/goguma/34_T189_goguma.png",
-      "pngBytes": 117931
+      "pngBytes": 173138
     },
     {
       "id": "T190",
@@ -2281,9 +2281,9 @@
       "charEmoji": "🍠",
       "caption": "디저트 배 따로",
       "gifFile": "gif/goguma/35_T190_goguma.gif",
-      "gifBytes": 925017,
+      "gifBytes": 1399329,
       "pngFile": "png/goguma/35_T190_goguma.png",
-      "pngBytes": 101531
+      "pngBytes": 147216
     },
     {
       "id": "T191",
@@ -2293,9 +2293,9 @@
       "charEmoji": "🌱",
       "caption": "밥 주세용~",
       "gifFile": "gif/algamja/31_T191_algamja.gif",
-      "gifBytes": 1057196,
+      "gifBytes": 1629176,
       "pngFile": "png/algamja/31_T191_algamja.png",
-      "pngBytes": 107406
+      "pngBytes": 156864
     },
     {
       "id": "T192",
@@ -2305,9 +2305,9 @@
       "charEmoji": "🌱",
       "caption": "한 입만!!",
       "gifFile": "gif/algamja/32_T192_algamja.gif",
-      "gifBytes": 1072743,
+      "gifBytes": 1596137,
       "pngFile": "png/algamja/32_T192_algamja.png",
-      "pngBytes": 116245
+      "pngBytes": 167330
     },
     {
       "id": "T193",
@@ -2317,9 +2317,9 @@
       "charEmoji": "🌱",
       "caption": "옴뇸뇸 맛있어",
       "gifFile": "gif/algamja/33_T193_algamja.gif",
-      "gifBytes": 970142,
+      "gifBytes": 1534137,
       "pngFile": "png/algamja/33_T193_algamja.png",
-      "pngBytes": 113643
+      "pngBytes": 168121
     },
     {
       "id": "T194",
@@ -2329,9 +2329,9 @@
       "charEmoji": "🌱",
       "caption": "살 쪘나봐...",
       "gifFile": "gif/algamja/34_T194_algamja.gif",
-      "gifBytes": 981667,
+      "gifBytes": 1471011,
       "pngFile": "png/algamja/34_T194_algamja.png",
-      "pngBytes": 110136
+      "pngBytes": 163098
     },
     {
       "id": "T195",
@@ -2341,9 +2341,9 @@
       "charEmoji": "🌱",
       "caption": "물 마셔야지",
       "gifFile": "gif/algamja/35_T195_algamja.gif",
-      "gifBytes": 1036427,
+      "gifBytes": 1588514,
       "pngFile": "png/algamja/35_T195_algamja.png",
-      "pngBytes": 106812
+      "pngBytes": 155355
     },
     {
       "id": "T196",
@@ -2353,9 +2353,9 @@
       "charEmoji": "🌽",
       "caption": "팝콘 각이네",
       "gifFile": "gif/corn/31_T196_corn.gif",
-      "gifBytes": 1097072,
+      "gifBytes": 1619483,
       "pngFile": "png/corn/31_T196_corn.png",
-      "pngBytes": 143201
+      "pngBytes": 204622
     },
     {
       "id": "T197",
@@ -2365,9 +2365,9 @@
       "charEmoji": "🌽",
       "caption": "라면 물 올려!",
       "gifFile": "gif/corn/32_T197_corn.gif",
-      "gifBytes": 1268670,
+      "gifBytes": 1866580,
       "pngFile": "png/corn/32_T197_corn.png",
-      "pngBytes": 152108
+      "pngBytes": 223521
     },
     {
       "id": "T198",
@@ -2377,9 +2377,9 @@
       "charEmoji": "🌽",
       "caption": "맛집 찾았다!",
       "gifFile": "gif/corn/33_T198_corn.gif",
-      "gifBytes": 1151252,
+      "gifBytes": 1770812,
       "pngFile": "png/corn/33_T198_corn.png",
-      "pngBytes": 131787
+      "pngBytes": 193059
     },
     {
       "id": "T199",
@@ -2389,9 +2389,9 @@
       "charEmoji": "🌽",
       "caption": "JMT 존맛탱!",
       "gifFile": "gif/corn/34_T199_corn.gif",
-      "gifBytes": 1118715,
+      "gifBytes": 1685194,
       "pngFile": "png/corn/34_T199_corn.png",
-      "pngBytes": 142049
+      "pngBytes": 207682
     },
     {
       "id": "T200",
@@ -2401,9 +2401,9 @@
       "charEmoji": "🌽",
       "caption": "배달 오는 중",
       "gifFile": "gif/corn/35_T200_corn.gif",
-      "gifBytes": 1067181,
+      "gifBytes": 1530678,
       "pngFile": "png/corn/35_T200_corn.png",
-      "pngBytes": 125225
+      "pngBytes": 181313
     },
     {
       "id": "T201",
@@ -2413,9 +2413,9 @@
       "charEmoji": "🌰",
       "caption": "밥 먹었냐",
       "gifFile": "gif/chestnut/31_T201_chestnut.gif",
-      "gifBytes": 1163927,
+      "gifBytes": 1737104,
       "pngFile": "png/chestnut/31_T201_chestnut.png",
-      "pngBytes": 115191
+      "pngBytes": 160761
     },
     {
       "id": "T202",
@@ -2425,9 +2425,9 @@
       "charEmoji": "🌰",
       "caption": "칼로리 0임",
       "gifFile": "gif/chestnut/32_T202_chestnut.gif",
-      "gifBytes": 1240865,
+      "gifBytes": 1831042,
       "pngFile": "png/chestnut/32_T202_chestnut.png",
-      "pngBytes": 131507
+      "pngBytes": 185599
     },
     {
       "id": "T203",
@@ -2437,9 +2437,9 @@
       "charEmoji": "🌰",
       "caption": "야식은 죄다",
       "gifFile": "gif/chestnut/33_T203_chestnut.gif",
-      "gifBytes": 1194179,
+      "gifBytes": 1971358,
       "pngFile": "png/chestnut/33_T203_chestnut.png",
-      "pngBytes": 131366
+      "pngBytes": 208074
     },
     {
       "id": "T204",
@@ -2449,9 +2449,9 @@
       "charEmoji": "🌰",
       "caption": "단짠단짠 진리",
       "gifFile": "gif/chestnut/34_T204_chestnut.gif",
-      "gifBytes": 1257326,
+      "gifBytes": 1945236,
       "pngFile": "png/chestnut/34_T204_chestnut.png",
-      "pngBytes": 127000
+      "pngBytes": 183143
     },
     {
       "id": "T205",
@@ -2461,9 +2461,9 @@
       "charEmoji": "🌰",
       "caption": "속 더부룩함",
       "gifFile": "gif/chestnut/35_T205_chestnut.gif",
-      "gifBytes": 1355211,
+      "gifBytes": 2005957,
       "pngFile": "png/chestnut/35_T205_chestnut.png",
-      "pngBytes": 138415
+      "pngBytes": 196563
     },
     {
       "id": "T206",
@@ -2473,9 +2473,9 @@
       "charEmoji": "🎃",
       "caption": "맛있게 먹어!",
       "gifFile": "gif/pumpkin/31_T206_pumpkin.gif",
-      "gifBytes": 1158582,
+      "gifBytes": 1982219,
       "pngFile": "png/pumpkin/31_T206_pumpkin.png",
-      "pngBytes": 126418
+      "pngBytes": 193540
     },
     {
       "id": "T207",
@@ -2485,9 +2485,9 @@
       "charEmoji": "🎃",
       "caption": "건강식 챙겨",
       "gifFile": "gif/pumpkin/32_T207_pumpkin.gif",
-      "gifBytes": 1209867,
+      "gifBytes": 1845051,
       "pngFile": "png/pumpkin/32_T207_pumpkin.png",
-      "pngBytes": 124273
+      "pngBytes": 180144
     },
     {
       "id": "T208",
@@ -2497,9 +2497,9 @@
       "charEmoji": "🎃",
       "caption": "따뜻한 차 한잔",
       "gifFile": "gif/pumpkin/33_T208_pumpkin.gif",
-      "gifBytes": 1191398,
+      "gifBytes": 1919564,
       "pngFile": "png/pumpkin/33_T208_pumpkin.png",
-      "pngBytes": 133154
+      "pngBytes": 196292
     },
     {
       "id": "T209",
@@ -2509,9 +2509,9 @@
       "charEmoji": "🎃",
       "caption": "오늘 내가 쏨!",
       "gifFile": "gif/pumpkin/34_T209_pumpkin.gif",
-      "gifBytes": 1116016,
+      "gifBytes": 1800275,
       "pngFile": "png/pumpkin/34_T209_pumpkin.png",
-      "pngBytes": 134440
+      "pngBytes": 200353
     },
     {
       "id": "T210",
@@ -2521,9 +2521,9 @@
       "charEmoji": "🎃",
       "caption": "과식 금지령",
       "gifFile": "gif/pumpkin/35_T210_pumpkin.gif",
-      "gifBytes": 1287367,
+      "gifBytes": 1898817,
       "pngFile": "png/pumpkin/35_T210_pumpkin.png",
-      "pngBytes": 122399
+      "pngBytes": 177065
     },
     {
       "id": "T211",
@@ -2533,9 +2533,9 @@
       "charEmoji": "🥔",
       "caption": "어쩔티비 저쩔",
       "gifFile": "gif/gamja/36_T211_gamja.gif",
-      "gifBytes": 1043043,
+      "gifBytes": 1638851,
       "pngFile": "png/gamja/36_T211_gamja.png",
-      "pngBytes": 115766
+      "pngBytes": 170166
     },
     {
       "id": "T212",
@@ -2545,9 +2545,9 @@
       "charEmoji": "🥔",
       "caption": "맑눈광 등장",
       "gifFile": "gif/gamja/37_T212_gamja.gif",
-      "gifBytes": 1027349,
+      "gifBytes": 1598649,
       "pngFile": "png/gamja/37_T212_gamja.png",
-      "pngBytes": 97609
+      "pngBytes": 142632
     },
     {
       "id": "T213",
@@ -2557,9 +2557,9 @@
       "charEmoji": "🥔",
       "caption": "럭키감자잖아~",
       "gifFile": "gif/gamja/38_T213_gamja.gif",
-      "gifBytes": 1178050,
+      "gifBytes": 1854783,
       "pngFile": "png/gamja/38_T213_gamja.png",
-      "pngBytes": 124734
+      "pngBytes": 181394
     },
     {
       "id": "T214",
@@ -2569,9 +2569,9 @@
       "charEmoji": "🥔",
       "caption": "중꺾마 가자!",
       "gifFile": "gif/gamja/39_T214_gamja.gif",
-      "gifBytes": 1192675,
+      "gifBytes": 1782307,
       "pngFile": "png/gamja/39_T214_gamja.png",
-      "pngBytes": 129961
+      "pngBytes": 188618
     },
     {
       "id": "T215",
@@ -2581,9 +2581,9 @@
       "charEmoji": "🥔",
       "caption": "왜요 제가 감자?",
       "gifFile": "gif/gamja/40_T215_gamja.gif",
-      "gifBytes": 1033516,
+      "gifBytes": 1586283,
       "pngFile": "png/gamja/40_T215_gamja.png",
-      "pngBytes": 105924
+      "pngBytes": 157175
     },
     {
       "id": "T216",
@@ -2593,9 +2593,9 @@
       "charEmoji": "🍠",
       "caption": "느좋인데 이거?",
       "gifFile": "gif/goguma/36_T216_goguma.gif",
-      "gifBytes": 977150,
+      "gifBytes": 1444063,
       "pngFile": "png/goguma/36_T216_goguma.png",
-      "pngBytes": 103024
+      "pngBytes": 152133
     },
     {
       "id": "T217",
@@ -2605,9 +2605,9 @@
       "charEmoji": "🍠",
       "caption": "완전 사기캐",
       "gifFile": "gif/goguma/37_T217_goguma.gif",
-      "gifBytes": 891850,
+      "gifBytes": 1369061,
       "pngFile": "png/goguma/37_T217_goguma.png",
-      "pngBytes": 104330
+      "pngBytes": 151646
     },
     {
       "id": "T218",
@@ -2617,9 +2617,9 @@
       "charEmoji": "🍠",
       "caption": "갑분싸 실화냐",
       "gifFile": "gif/goguma/38_T218_goguma.gif",
-      "gifBytes": 901958,
+      "gifBytes": 1433566,
       "pngFile": "png/goguma/38_T218_goguma.png",
-      "pngBytes": 104337
+      "pngBytes": 154793
     },
     {
       "id": "T219",
@@ -2629,9 +2629,9 @@
       "charEmoji": "🍠",
       "caption": "너 T발 C야?",
       "gifFile": "gif/goguma/39_T219_goguma.gif",
-      "gifBytes": 927532,
+      "gifBytes": 1349758,
       "pngFile": "png/goguma/39_T219_goguma.png",
-      "pngBytes": 103504
+      "pngBytes": 152451
     },
     {
       "id": "T220",
@@ -2641,9 +2641,9 @@
       "charEmoji": "🍠",
       "caption": "혼절 직전ㅋㅋ",
       "gifFile": "gif/goguma/40_T220_goguma.gif",
-      "gifBytes": 1002818,
+      "gifBytes": 1490100,
       "pngFile": "png/goguma/40_T220_goguma.png",
-      "pngBytes": 114033
+      "pngBytes": 164892
     },
     {
       "id": "T221",
@@ -2653,9 +2653,9 @@
       "charEmoji": "🌱",
       "caption": "내 뇌 정지옴",
       "gifFile": "gif/algamja/36_T221_algamja.gif",
-      "gifBytes": 1006950,
+      "gifBytes": 1586855,
       "pngFile": "png/algamja/36_T221_algamja.png",
-      "pngBytes": 105405
+      "pngBytes": 154516
     },
     {
       "id": "T222",
@@ -2665,9 +2665,9 @@
       "charEmoji": "🌱",
       "caption": "머선129?!",
       "gifFile": "gif/algamja/37_T222_algamja.gif",
-      "gifBytes": 949270,
+      "gifBytes": 1431188,
       "pngFile": "png/algamja/37_T222_algamja.png",
-      "pngBytes": 106385
+      "pngBytes": 155749
     },
     {
       "id": "T223",
@@ -2677,9 +2677,9 @@
       "charEmoji": "🌱",
       "caption": "알빠노...?",
       "gifFile": "gif/algamja/38_T223_algamja.gif",
-      "gifBytes": 930979,
+      "gifBytes": 1362859,
       "pngFile": "png/algamja/38_T223_algamja.png",
-      "pngBytes": 86371
+      "pngBytes": 122503
     },
     {
       "id": "T224",
@@ -2689,9 +2689,9 @@
       "charEmoji": "🌱",
       "caption": "그잡채 인정",
       "gifFile": "gif/algamja/39_T224_algamja.gif",
-      "gifBytes": 1034195,
+      "gifBytes": 1631244,
       "pngFile": "png/algamja/39_T224_algamja.png",
-      "pngBytes": 108194
+      "pngBytes": 155704
     },
     {
       "id": "T225",
@@ -2701,9 +2701,9 @@
       "charEmoji": "🌱",
       "caption": "뉴비 살려줘",
       "gifFile": "gif/algamja/40_T225_algamja.gif",
-      "gifBytes": 1106404,
+      "gifBytes": 1624108,
       "pngFile": "png/algamja/40_T225_algamja.png",
-      "pngBytes": 108537
+      "pngBytes": 156372
     },
     {
       "id": "T226",
@@ -2713,9 +2713,9 @@
       "charEmoji": "🌽",
       "caption": "스불재 터짐",
       "gifFile": "gif/corn/36_T226_corn.gif",
-      "gifBytes": 962791,
+      "gifBytes": 1489088,
       "pngFile": "png/corn/36_T226_corn.png",
-      "pngBytes": 118011
+      "pngBytes": 169574
     },
     {
       "id": "T227",
@@ -2725,9 +2725,9 @@
       "charEmoji": "🌽",
       "caption": "내적 댄스 중",
       "gifFile": "gif/corn/37_T227_corn.gif",
-      "gifBytes": 1069207,
+      "gifBytes": 1637662,
       "pngFile": "png/corn/37_T227_corn.png",
-      "pngBytes": 126030
+      "pngBytes": 184383
     },
     {
       "id": "T228",
@@ -2737,9 +2737,9 @@
       "charEmoji": "🌽",
       "caption": "오히려 좋아!",
       "gifFile": "gif/corn/38_T228_corn.gif",
-      "gifBytes": 1129057,
+      "gifBytes": 1720814,
       "pngFile": "png/corn/38_T228_corn.png",
-      "pngBytes": 130782
+      "pngBytes": 190896
     },
     {
       "id": "T229",
@@ -2749,9 +2749,9 @@
       "charEmoji": "🌽",
       "caption": "스밍/떡상 가자",
       "gifFile": "gif/corn/39_T229_corn.gif",
-      "gifBytes": 1112046,
+      "gifBytes": 1708011,
       "pngFile": "png/corn/39_T229_corn.png",
-      "pngBytes": 131764
+      "pngBytes": 192533
     },
     {
       "id": "T230",
@@ -2761,9 +2761,9 @@
       "charEmoji": "🌽",
       "caption": "스포 금지!!",
       "gifFile": "gif/corn/40_T230_corn.gif",
-      "gifBytes": 1007281,
+      "gifBytes": 1546579,
       "pngFile": "png/corn/40_T230_corn.png",
-      "pngBytes": 120581
+      "pngBytes": 173049
     },
     {
       "id": "T231",
@@ -2773,9 +2773,9 @@
       "charEmoji": "🌰",
       "caption": "긁혔니?ㅋㅋ",
       "gifFile": "gif/chestnut/36_T231_chestnut.gif",
-      "gifBytes": 1173901,
+      "gifBytes": 1851003,
       "pngFile": "png/chestnut/36_T231_chestnut.png",
-      "pngBytes": 116768
+      "pngBytes": 169979
     },
     {
       "id": "T232",
@@ -2785,9 +2785,9 @@
       "charEmoji": "🌰",
       "caption": "그건 니 생각",
       "gifFile": "gif/chestnut/37_T232_chestnut.gif",
-      "gifBytes": 1162859,
+      "gifBytes": 1774206,
       "pngFile": "png/chestnut/37_T232_chestnut.png",
-      "pngBytes": 108318
+      "pngBytes": 156747
     },
     {
       "id": "T233",
@@ -2797,9 +2797,9 @@
       "charEmoji": "🌰",
       "caption": "갓벽 그 자체",
       "gifFile": "gif/chestnut/38_T233_chestnut.gif",
-      "gifBytes": 1255912,
+      "gifBytes": 1879367,
       "pngFile": "png/chestnut/38_T233_chestnut.png",
-      "pngBytes": 122802
+      "pngBytes": 178843
     },
     {
       "id": "T234",
@@ -2809,9 +2809,9 @@
       "charEmoji": "🌰",
       "caption": "무지성 찬성",
       "gifFile": "gif/chestnut/39_T234_chestnut.gif",
-      "gifBytes": 1124379,
+      "gifBytes": 1745765,
       "pngFile": "png/chestnut/39_T234_chestnut.png",
-      "pngBytes": 114251
+      "pngBytes": 161766
     },
     {
       "id": "T235",
@@ -2821,9 +2821,9 @@
       "charEmoji": "🌰",
       "caption": "TMI 주의보",
       "gifFile": "gif/chestnut/40_T235_chestnut.gif",
-      "gifBytes": 1120562,
+      "gifBytes": 1669252,
       "pngFile": "png/chestnut/40_T235_chestnut.png",
-      "pngBytes": 117366
+      "pngBytes": 167814
     },
     {
       "id": "T236",
@@ -2833,9 +2833,9 @@
       "charEmoji": "🎃",
       "caption": "감다살이네~",
       "gifFile": "gif/pumpkin/36_T236_pumpkin.gif",
-      "gifBytes": 1348352,
+      "gifBytes": 2034717,
       "pngFile": "png/pumpkin/36_T236_pumpkin.png",
-      "pngBytes": 129903
+      "pngBytes": 185641
     },
     {
       "id": "T237",
@@ -2845,9 +2845,9 @@
       "charEmoji": "🎃",
       "caption": "감다죽 ㅋㅋ",
       "gifFile": "gif/pumpkin/37_T237_pumpkin.gif",
-      "gifBytes": 1278115,
+      "gifBytes": 1858861,
       "pngFile": "png/pumpkin/37_T237_pumpkin.png",
-      "pngBytes": 126764
+      "pngBytes": 181056
     },
     {
       "id": "T238",
@@ -2857,9 +2857,9 @@
       "charEmoji": "🎃",
       "caption": "이왜진?!",
       "gifFile": "gif/pumpkin/38_T238_pumpkin.gif",
-      "gifBytes": 1302214,
+      "gifBytes": 1877200,
       "pngFile": "png/pumpkin/38_T238_pumpkin.png",
-      "pngBytes": 124161
+      "pngBytes": 170286
     },
     {
       "id": "T239",
@@ -2869,9 +2869,9 @@
       "charEmoji": "🎃",
       "caption": "오뱅알 완료",
       "gifFile": "gif/pumpkin/39_T239_pumpkin.gif",
-      "gifBytes": 1289443,
+      "gifBytes": 1952564,
       "pngFile": "png/pumpkin/39_T239_pumpkin.png",
-      "pngBytes": 121013
+      "pngBytes": 174594
     },
     {
       "id": "T240",
@@ -2881,9 +2881,9 @@
       "charEmoji": "🎃",
       "caption": "폼 떨어졌네",
       "gifFile": "gif/pumpkin/40_T240_pumpkin.gif",
-      "gifBytes": 1311690,
+      "gifBytes": 2018040,
       "pngFile": "png/pumpkin/40_T240_pumpkin.png",
-      "pngBytes": 124421
+      "pngBytes": 178414
     },
     {
       "id": "T241",
@@ -2893,9 +2893,9 @@
       "charEmoji": "🥔",
       "caption": "월급 로그아웃",
       "gifFile": "gif/gamja/41_T241_gamja.gif",
-      "gifBytes": 1062064,
+      "gifBytes": 1592382,
       "pngFile": "png/gamja/41_T241_gamja.png",
-      "pngBytes": 126037
+      "pngBytes": 186798
     },
     {
       "id": "T242",
@@ -2905,9 +2905,9 @@
       "charEmoji": "🥔",
       "caption": "내돈내산 인증",
       "gifFile": "gif/gamja/42_T242_gamja.gif",
-      "gifBytes": 1079101,
+      "gifBytes": 1665677,
       "pngFile": "png/gamja/42_T242_gamja.png",
-      "pngBytes": 120162
+      "pngBytes": 174196
     },
     {
       "id": "T243",
@@ -2917,9 +2917,9 @@
       "charEmoji": "🥔",
       "caption": "통장 잔고 0원",
       "gifFile": "gif/gamja/43_T243_gamja.gif",
-      "gifBytes": 1012081,
+      "gifBytes": 1556833,
       "pngFile": "png/gamja/43_T243_gamja.png",
-      "pngBytes": 109859
+      "pngBytes": 162559
     },
     {
       "id": "T244",
@@ -2929,9 +2929,9 @@
       "charEmoji": "🥔",
       "caption": "소확행 지름",
       "gifFile": "gif/gamja/44_T244_gamja.gif",
-      "gifBytes": 994555,
+      "gifBytes": 1496543,
       "pngFile": "png/gamja/44_T244_gamja.png",
-      "pngBytes": 116258
+      "pngBytes": 168255
     },
     {
       "id": "T245",
@@ -2941,9 +2941,9 @@
       "charEmoji": "🥔",
       "caption": "로또 1등 기원",
       "gifFile": "gif/gamja/45_T245_gamja.gif",
-      "gifBytes": 1048433,
+      "gifBytes": 1553052,
       "pngFile": "png/gamja/45_T245_gamja.png",
-      "pngBytes": 113789
+      "pngBytes": 165505
     },
     {
       "id": "T246",
@@ -2953,9 +2953,9 @@
       "charEmoji": "🍠",
       "caption": "결제 완료~!",
       "gifFile": "gif/goguma/41_T246_goguma.gif",
-      "gifBytes": 968112,
+      "gifBytes": 1505812,
       "pngFile": "png/goguma/41_T246_goguma.png",
-      "pngBytes": 111470
+      "pngBytes": 160905
     },
     {
       "id": "T247",
@@ -2965,9 +2965,9 @@
       "charEmoji": "🍠",
       "caption": "지름신 강림",
       "gifFile": "gif/goguma/42_T247_goguma.gif",
-      "gifBytes": 990161,
+      "gifBytes": 1522711,
       "pngFile": "png/goguma/42_T247_goguma.png",
-      "pngBytes": 111059
+      "pngBytes": 159375
     },
     {
       "id": "T248",
@@ -2977,9 +2977,9 @@
       "charEmoji": "🍠",
       "caption": "특가 득템함",
       "gifFile": "gif/goguma/43_T248_goguma.gif",
-      "gifBytes": 995387,
+      "gifBytes": 1514428,
       "pngFile": "png/goguma/43_T248_goguma.png",
-      "pngBytes": 108175
+      "pngBytes": 157955
     },
     {
       "id": "T249",
@@ -2989,9 +2989,9 @@
       "charEmoji": "🍠",
       "caption": "할부의 노예",
       "gifFile": "gif/goguma/44_T249_goguma.gif",
-      "gifBytes": 1040136,
+      "gifBytes": 1623324,
       "pngFile": "png/goguma/44_T249_goguma.png",
-      "pngBytes": 111853
+      "pngBytes": 161493
     },
     {
       "id": "T250",
@@ -3001,9 +3001,9 @@
       "charEmoji": "🍠",
       "caption": "부자 되세요~",
       "gifFile": "gif/goguma/45_T250_goguma.gif",
-      "gifBytes": 1135710,
+      "gifBytes": 1698395,
       "pngFile": "png/goguma/45_T250_goguma.png",
-      "pngBytes": 139283
+      "pngBytes": 204630
     },
     {
       "id": "T251",
@@ -3013,9 +3013,9 @@
       "charEmoji": "🌱",
       "caption": "과자 사줘잉",
       "gifFile": "gif/algamja/41_T251_algamja.gif",
-      "gifBytes": 1026733,
+      "gifBytes": 1588365,
       "pngFile": "png/algamja/41_T251_algamja.png",
-      "pngBytes": 128590
+      "pngBytes": 189891
     },
     {
       "id": "T252",
@@ -3025,9 +3025,9 @@
       "charEmoji": "🌱",
       "caption": "꽁돈 생겼다!",
       "gifFile": "gif/algamja/42_T252_algamja.gif",
-      "gifBytes": 1028938,
+      "gifBytes": 1640627,
       "pngFile": "png/algamja/42_T252_algamja.png",
-      "pngBytes": 132703
+      "pngBytes": 201355
     },
     {
       "id": "T253",
@@ -3037,9 +3037,9 @@
       "charEmoji": "🌱",
       "caption": "아껴 쓰자...",
       "gifFile": "gif/algamja/43_T253_algamja.gif",
-      "gifBytes": 911077,
+      "gifBytes": 1383840,
       "pngFile": "png/algamja/43_T253_algamja.png",
-      "pngBytes": 106332
+      "pngBytes": 155157
     },
     {
       "id": "T254",
@@ -3049,9 +3049,9 @@
       "charEmoji": "🌱",
       "caption": "살까 말까?",
       "gifFile": "gif/algamja/44_T254_algamja.gif",
-      "gifBytes": 955565,
+      "gifBytes": 1459483,
       "pngFile": "png/algamja/44_T254_algamja.png",
-      "pngBytes": 107120
+      "pngBytes": 155402
     },
     {
       "id": "T255",
@@ -3061,9 +3061,9 @@
       "charEmoji": "🌱",
       "caption": "택배 왔다!!",
       "gifFile": "gif/algamja/45_T255_algamja.gif",
-      "gifBytes": 1031886,
+      "gifBytes": 1694903,
       "pngFile": "png/algamja/45_T255_algamja.png",
-      "pngBytes": 138622
+      "pngBytes": 219445
     },
     {
       "id": "T256",
@@ -3073,9 +3073,9 @@
       "charEmoji": "🌽",
       "caption": "플렉스 해버림",
       "gifFile": "gif/corn/41_T256_corn.gif",
-      "gifBytes": 1155825,
+      "gifBytes": 1788997,
       "pngFile": "png/corn/41_T256_corn.png",
-      "pngBytes": 136873
+      "pngBytes": 198869
     },
     {
       "id": "T257",
@@ -3085,9 +3085,9 @@
       "charEmoji": "🌽",
       "caption": "가성비 갑이네",
       "gifFile": "gif/corn/42_T257_corn.gif",
-      "gifBytes": 1080182,
+      "gifBytes": 1661814,
       "pngFile": "png/corn/42_T257_corn.png",
-      "pngBytes": 120992
+      "pngBytes": 176372
     },
     {
       "id": "T258",
@@ -3097,9 +3097,9 @@
       "charEmoji": "🌽",
       "caption": "공짜 좋아!!",
       "gifFile": "gif/corn/43_T258_corn.gif",
-      "gifBytes": 1065979,
+      "gifBytes": 1615201,
       "pngFile": "png/corn/43_T258_corn.png",
-      "pngBytes": 123863
+      "pngBytes": 179396
     },
     {
       "id": "T259",
@@ -3109,9 +3109,9 @@
       "charEmoji": "🌽",
       "caption": "물가 미쳤네",
       "gifFile": "gif/corn/44_T259_corn.gif",
-      "gifBytes": 977256,
+      "gifBytes": 1532959,
       "pngFile": "png/corn/44_T259_corn.png",
-      "pngBytes": 120066
+      "pngBytes": 174672
     },
     {
       "id": "T260",
@@ -3121,9 +3121,9 @@
       "charEmoji": "🌽",
       "caption": "다음 달의 나",
       "gifFile": "gif/corn/45_T260_corn.gif",
-      "gifBytes": 1033219,
+      "gifBytes": 1603789,
       "pngFile": "png/corn/45_T260_corn.png",
-      "pngBytes": 118648
+      "pngBytes": 171824
     },
     {
       "id": "T261",
@@ -3133,9 +3133,9 @@
       "charEmoji": "🌰",
       "caption": "그거 사지 마",
       "gifFile": "gif/chestnut/41_T261_chestnut.gif",
-      "gifBytes": 1225107,
+      "gifBytes": 1867979,
       "pngFile": "png/chestnut/41_T261_chestnut.png",
-      "pngBytes": 111630
+      "pngBytes": 160855
     },
     {
       "id": "T262",
@@ -3145,9 +3145,9 @@
       "charEmoji": "🌰",
       "caption": "무지출 챌린지",
       "gifFile": "gif/chestnut/42_T262_chestnut.gif",
-      "gifBytes": 1225699,
+      "gifBytes": 1862292,
       "pngFile": "png/chestnut/42_T262_chestnut.png",
-      "pngBytes": 130094
+      "pngBytes": 189308
     },
     {
       "id": "T263",
@@ -3157,9 +3157,9 @@
       "charEmoji": "🌰",
       "caption": "돈이 최고야",
       "gifFile": "gif/chestnut/43_T263_chestnut.gif",
-      "gifBytes": 1127286,
+      "gifBytes": 1713735,
       "pngFile": "png/chestnut/43_T263_chestnut.png",
-      "pngBytes": 125670
+      "pngBytes": 181894
     },
     {
       "id": "T264",
@@ -3169,9 +3169,9 @@
       "charEmoji": "🌰",
       "caption": "또 샀냐?",
       "gifFile": "gif/chestnut/44_T264_chestnut.gif",
-      "gifBytes": 1140043,
+      "gifBytes": 1656203,
       "pngFile": "png/chestnut/44_T264_chestnut.png",
-      "pngBytes": 113156
+      "pngBytes": 155653
     },
     {
       "id": "T265",
@@ -3181,9 +3181,9 @@
       "charEmoji": "🌰",
       "caption": "입금 확인요",
       "gifFile": "gif/chestnut/45_T265_chestnut.gif",
-      "gifBytes": 1254085,
+      "gifBytes": 1871880,
       "pngFile": "png/chestnut/45_T265_chestnut.png",
-      "pngBytes": 123133
+      "pngBytes": 174464
     },
     {
       "id": "T266",
@@ -3193,9 +3193,9 @@
       "charEmoji": "🎃",
       "caption": "사면 0원이야",
       "gifFile": "gif/pumpkin/41_T266_pumpkin.gif",
-      "gifBytes": 1217880,
+      "gifBytes": 1959483,
       "pngFile": "png/pumpkin/41_T266_pumpkin.png",
-      "pngBytes": 121024
+      "pngBytes": 184909
     },
     {
       "id": "T267",
@@ -3205,9 +3205,9 @@
       "charEmoji": "🎃",
       "caption": "적금 만기다!",
       "gifFile": "gif/pumpkin/42_T267_pumpkin.gif",
-      "gifBytes": 1147566,
+      "gifBytes": 1730684,
       "pngFile": "png/pumpkin/42_T267_pumpkin.png",
-      "pngBytes": 133092
+      "pngBytes": 193237
     },
     {
       "id": "T268",
@@ -3217,9 +3217,9 @@
       "charEmoji": "🎃",
       "caption": "노후 준비 중",
       "gifFile": "gif/pumpkin/43_T268_pumpkin.gif",
-      "gifBytes": 1237051,
+      "gifBytes": 1914372,
       "pngFile": "png/pumpkin/43_T268_pumpkin.png",
-      "pngBytes": 124085
+      "pngBytes": 178821
     },
     {
       "id": "T269",
@@ -3229,9 +3229,9 @@
       "charEmoji": "🎃",
       "caption": "세일 종료 1분전",
       "gifFile": "gif/pumpkin/44_T269_pumpkin.gif",
-      "gifBytes": 1171258,
+      "gifBytes": 2093597,
       "pngFile": "png/pumpkin/44_T269_pumpkin.png",
-      "pngBytes": 131917
+      "pngBytes": 224456
     },
     {
       "id": "T270",
@@ -3241,9 +3241,9 @@
       "charEmoji": "🎃",
       "caption": "돈쭐 내줄게",
       "gifFile": "gif/pumpkin/45_T270_pumpkin.gif",
-      "gifBytes": 1300499,
+      "gifBytes": 1958266,
       "pngFile": "png/pumpkin/45_T270_pumpkin.png",
-      "pngBytes": 129886
+      "pngBytes": 183964
     },
     {
       "id": "T271",
@@ -3253,9 +3253,9 @@
       "charEmoji": "🥔",
       "caption": "생일 축하해!",
       "gifFile": "gif/gamja/46_T271_gamja.gif",
-      "gifBytes": 1088897,
+      "gifBytes": 1686440,
       "pngFile": "png/gamja/46_T271_gamja.png",
-      "pngBytes": 126508
+      "pngBytes": 185604
     },
     {
       "id": "T272",
@@ -3265,9 +3265,9 @@
       "charEmoji": "🥔",
       "caption": "새해 복 듬뿍!",
       "gifFile": "gif/gamja/47_T272_gamja.gif",
-      "gifBytes": 1037348,
+      "gifBytes": 1586952,
       "pngFile": "png/gamja/47_T272_gamja.png",
-      "pngBytes": 110359
+      "pngBytes": 161406
     },
     {
       "id": "T273",
@@ -3277,9 +3277,9 @@
       "charEmoji": "🥔",
       "caption": "추석 잘 보내!",
       "gifFile": "gif/gamja/48_T273_gamja.gif",
-      "gifBytes": 1021806,
+      "gifBytes": 1557870,
       "pngFile": "png/gamja/48_T273_gamja.png",
-      "pngBytes": 114901
+      "pngBytes": 168827
     },
     {
       "id": "T274",
@@ -3289,9 +3289,9 @@
       "charEmoji": "🥔",
       "caption": "감기 조심해",
       "gifFile": "gif/gamja/49_T274_gamja.gif",
-      "gifBytes": 1022235,
+      "gifBytes": 1560527,
       "pngFile": "png/gamja/49_T274_gamja.png",
-      "pngBytes": 115690
+      "pngBytes": 166874
     },
     {
       "id": "T275",
@@ -3301,9 +3301,9 @@
       "charEmoji": "🥔",
       "caption": "폭염 살려줘",
       "gifFile": "gif/gamja/50_T275_gamja.gif",
-      "gifBytes": 1020276,
+      "gifBytes": 1548521,
       "pngFile": "png/gamja/50_T275_gamja.png",
-      "pngBytes": 111262
+      "pngBytes": 159306
     },
     {
       "id": "T276",
@@ -3313,9 +3313,9 @@
       "charEmoji": "🍠",
       "caption": "파티 타임!!",
       "gifFile": "gif/goguma/46_T276_goguma.gif",
-      "gifBytes": 803218,
+      "gifBytes": 1265602,
       "pngFile": "png/goguma/46_T276_goguma.png",
-      "pngBytes": 102548
+      "pngBytes": 145475
     },
     {
       "id": "T277",
@@ -3325,9 +3325,9 @@
       "charEmoji": "🍠",
       "caption": "내 계절 왔다!",
       "gifFile": "gif/goguma/47_T277_goguma.gif",
-      "gifBytes": 1053815,
+      "gifBytes": 1625560,
       "pngFile": "png/goguma/47_T277_goguma.png",
-      "pngBytes": 120757
+      "pngBytes": 177217
     },
     {
       "id": "T278",
@@ -3337,9 +3337,9 @@
       "charEmoji": "🍠",
       "caption": "메리 크리스마스",
       "gifFile": "gif/goguma/48_T278_goguma.gif",
-      "gifBytes": 1017942,
+      "gifBytes": 1584877,
       "pngFile": "png/goguma/48_T278_goguma.png",
-      "pngBytes": 114182
+      "pngBytes": 163755
     },
     {
       "id": "T279",
@@ -3349,9 +3349,9 @@
       "charEmoji": "🍠",
       "caption": "봄바람 살랑~",
       "gifFile": "gif/goguma/49_T279_goguma.gif",
-      "gifBytes": 1034877,
+      "gifBytes": 1601866,
       "pngFile": "png/goguma/49_T279_goguma.png",
-      "pngBytes": 111240
+      "pngBytes": 162252
     },
     {
       "id": "T280",
@@ -3361,9 +3361,9 @@
       "charEmoji": "🍠",
       "caption": "수고한 올해!",
       "gifFile": "gif/goguma/50_T280_goguma.gif",
-      "gifBytes": 968681,
+      "gifBytes": 1499172,
       "pngFile": "png/goguma/50_T280_goguma.png",
-      "pngBytes": 111541
+      "pngBytes": 163868
     },
     {
       "id": "T281",
@@ -3373,9 +3373,9 @@
       "charEmoji": "🌱",
       "caption": "HBD 케이크!",
       "gifFile": "gif/algamja/46_T281_algamja.gif",
-      "gifBytes": 1011903,
+      "gifBytes": 1692211,
       "pngFile": "png/algamja/46_T281_algamja.png",
-      "pngBytes": 143719
+      "pngBytes": 224975
     },
     {
       "id": "T282",
@@ -3385,9 +3385,9 @@
       "charEmoji": "🌱",
       "caption": "눈 온다!!",
       "gifFile": "gif/algamja/47_T282_algamja.gif",
-      "gifBytes": 849300,
+      "gifBytes": 1240477,
       "pngFile": "png/algamja/47_T282_algamja.png",
-      "pngBytes": 118361
+      "pngBytes": 169209
     },
     {
       "id": "T283",
@@ -3397,9 +3397,9 @@
       "charEmoji": "🌱",
       "caption": "비 주룩주룩",
       "gifFile": "gif/algamja/48_T283_algamja.gif",
-      "gifBytes": 929865,
+      "gifBytes": 1392803,
       "pngFile": "png/algamja/48_T283_algamja.png",
-      "pngBytes": 117319
+      "pngBytes": 170834
     },
     {
       "id": "T284",
@@ -3409,9 +3409,9 @@
       "charEmoji": "🌱",
       "caption": "추워 꽁꽁",
       "gifFile": "gif/algamja/49_T284_algamja.gif",
-      "gifBytes": 1066875,
+      "gifBytes": 1511444,
       "pngFile": "png/algamja/49_T284_algamja.png",
-      "pngBytes": 124603
+      "pngBytes": 175721
     },
     {
       "id": "T285",
@@ -3421,9 +3421,9 @@
       "charEmoji": "🌱",
       "caption": "소풍 가고파",
       "gifFile": "gif/algamja/50_T285_algamja.gif",
-      "gifBytes": 953628,
+      "gifBytes": 1491943,
       "pngFile": "png/algamja/50_T285_algamja.png",
-      "pngBytes": 127444
+      "pngBytes": 197735
     },
     {
       "id": "T286",
@@ -3433,9 +3433,9 @@
       "charEmoji": "🌽",
       "caption": "축하 폭죽 팡!",
       "gifFile": "gif/corn/46_T286_corn.gif",
-      "gifBytes": 920117,
+      "gifBytes": 1383631,
       "pngFile": "png/corn/46_T286_corn.png",
-      "pngBytes": 117502
+      "pngBytes": 176284
     },
     {
       "id": "T287",
@@ -3445,9 +3445,9 @@
       "charEmoji": "🌽",
       "caption": "바캉스 가자!",
       "gifFile": "gif/corn/47_T287_corn.gif",
-      "gifBytes": 1062735,
+      "gifBytes": 1588424,
       "pngFile": "png/corn/47_T287_corn.png",
-      "pngBytes": 123083
+      "pngBytes": 179105
     },
     {
       "id": "T288",
@@ -3457,9 +3457,9 @@
       "charEmoji": "🌽",
       "caption": "할로윈 스푸키",
       "gifFile": "gif/corn/48_T288_corn.gif",
-      "gifBytes": 943678,
+      "gifBytes": 1468569,
       "pngFile": "png/corn/48_T288_corn.png",
-      "pngBytes": 115531
+      "pngBytes": 168824
     },
     {
       "id": "T289",
@@ -3469,9 +3469,9 @@
       "charEmoji": "🌽",
       "caption": "수능/시험 대박",
       "gifFile": "gif/corn/49_T289_corn.gif",
-      "gifBytes": 1057809,
+      "gifBytes": 1632901,
       "pngFile": "png/corn/49_T289_corn.png",
-      "pngBytes": 129003
+      "pngBytes": 189012
     },
     {
       "id": "T290",
@@ -3481,9 +3481,9 @@
       "charEmoji": "🌽",
       "caption": "건강이 최고!",
       "gifFile": "gif/corn/50_T290_corn.gif",
-      "gifBytes": 1184230,
+      "gifBytes": 1748802,
       "pngFile": "png/corn/50_T290_corn.png",
-      "pngBytes": 132207
+      "pngBytes": 190034
     },
     {
       "id": "T291",
@@ -3493,9 +3493,9 @@
       "charEmoji": "🌰",
       "caption": "생일? 축하한다",
       "gifFile": "gif/chestnut/46_T291_chestnut.gif",
-      "gifBytes": 1219941,
+      "gifBytes": 1890081,
       "pngFile": "png/chestnut/46_T291_chestnut.png",
-      "pngBytes": 131041
+      "pngBytes": 189577
     },
     {
       "id": "T292",
@@ -3505,9 +3505,9 @@
       "charEmoji": "🌰",
       "caption": "더위 조심혀",
       "gifFile": "gif/chestnut/47_T292_chestnut.gif",
-      "gifBytes": 1096355,
+      "gifBytes": 1670563,
       "pngFile": "png/chestnut/47_T292_chestnut.png",
-      "pngBytes": 118366
+      "pngBytes": 168987
     },
     {
       "id": "T293",
@@ -3517,9 +3517,9 @@
       "charEmoji": "🌰",
       "caption": "가을 탄다...",
       "gifFile": "gif/chestnut/48_T293_chestnut.gif",
-      "gifBytes": 1267128,
+      "gifBytes": 1832619,
       "pngFile": "png/chestnut/48_T293_chestnut.png",
-      "pngBytes": 119540
+      "pngBytes": 168476
     },
     {
       "id": "T294",
@@ -3529,9 +3529,9 @@
       "charEmoji": "🌰",
       "caption": "설날 세뱃돈?",
       "gifFile": "gif/chestnut/49_T294_chestnut.gif",
-      "gifBytes": 974503,
+      "gifBytes": 1520849,
       "pngFile": "png/chestnut/49_T294_chestnut.png",
-      "pngBytes": 118745
+      "pngBytes": 174323
     },
     {
       "id": "T295",
@@ -3541,9 +3541,9 @@
       "charEmoji": "🌰",
       "caption": "내년엔 갓생",
       "gifFile": "gif/chestnut/50_T295_chestnut.gif",
-      "gifBytes": 1074691,
+      "gifBytes": 1782989,
       "pngFile": "png/chestnut/50_T295_chestnut.png",
-      "pngBytes": 119229
+      "pngBytes": 183617
     },
     {
       "id": "T296",
@@ -3553,9 +3553,9 @@
       "charEmoji": "🎃",
       "caption": "해피 할로윈!",
       "gifFile": "gif/pumpkin/46_T296_pumpkin.gif",
-      "gifBytes": 1165448,
+      "gifBytes": 1767936,
       "pngFile": "png/pumpkin/46_T296_pumpkin.png",
-      "pngBytes": 138572
+      "pngBytes": 199460
     },
     {
       "id": "T297",
@@ -3565,9 +3565,9 @@
       "charEmoji": "🎃",
       "caption": "따뜻한 겨울",
       "gifFile": "gif/pumpkin/47_T297_pumpkin.gif",
-      "gifBytes": 1227686,
+      "gifBytes": 1839618,
       "pngFile": "png/pumpkin/47_T297_pumpkin.png",
-      "pngBytes": 132673
+      "pngBytes": 189740
     },
     {
       "id": "T298",
@@ -3577,9 +3577,9 @@
       "charEmoji": "🎃",
       "caption": "기념일 축하해",
       "gifFile": "gif/pumpkin/48_T298_pumpkin.gif",
-      "gifBytes": 1280784,
+      "gifBytes": 1979919,
       "pngFile": "png/pumpkin/48_T298_pumpkin.png",
-      "pngBytes": 136771
+      "pngBytes": 200329
     },
     {
       "id": "T299",
@@ -3589,9 +3589,9 @@
       "charEmoji": "🎃",
       "caption": "졸업 축하해!",
       "gifFile": "gif/pumpkin/49_T299_pumpkin.gif",
-      "gifBytes": 1240108,
+      "gifBytes": 1873416,
       "pngFile": "png/pumpkin/49_T299_pumpkin.png",
-      "pngBytes": 139334
+      "pngBytes": 203486
     },
     {
       "id": "T300",
@@ -3601,9 +3601,9 @@
       "charEmoji": "🎃",
       "caption": "올해도 고마워",
       "gifFile": "gif/pumpkin/50_T300_pumpkin.gif",
-      "gifBytes": 1112392,
+      "gifBytes": 1697096,
       "pngFile": "png/pumpkin/50_T300_pumpkin.png",
-      "pngBytes": 120518
+      "pngBytes": 176312
     }
   ]
 }

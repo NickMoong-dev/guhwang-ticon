@@ -1,0 +1,1340 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🥔 구황작물티콘 · 6캐릭터 300종 브랜드 허브</title>
+<meta name="description" content="수미 감자, 꿀고구마, 아기 알감자, 톡톡 옥수수, 까칠 밤톨, 포근 단호박 — 구황작물티콘 300종 공식 브랜드 허브. 텔레그램 10팩, 쓰레드·GIPHY용 투명 GIF/PNG 무료 다운로드.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #3c2415;
+    --ink-soft: #6b5241;
+    --paper: #fffef9;
+    --cream: #fff7dc;
+    --warm: #ffefd0;
+    --mint: #dff6d4;
+    --pink: #ffe1ec;
+    --sky: #dff0ff;
+    --lav: #efe6ff;
+    --accent: #f59e0b;
+    --shadow-sm: 2.5px 2.5px 0 var(--ink);
+    --shadow-md: 4px 4px 0 var(--ink);
+    --shadow-lg: 6px 6px 0 var(--ink);
+    --radius-lg: 26px;
+    --radius-md: 18px;
+  }
+
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    font-family: "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    line-height: 1.55;
+    background:
+      radial-gradient(circle at 12% 10%, rgba(255, 226, 150, 0.55) 0%, transparent 42%),
+      radial-gradient(circle at 88% 18%, rgba(215, 245, 200, 0.55) 0%, transparent 40%),
+      radial-gradient(circle at 78% 82%, rgba(255, 214, 230, 0.5) 0%, transparent 45%),
+      #fdf6e3;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Sticky Nav */
+  .site-nav {
+    position: sticky;
+    top: 10px;
+    z-index: 40;
+    max-width: 1180px;
+    margin: 12px auto 0;
+    padding: 10px 16px;
+    background: rgba(255, 254, 249, 0.94);
+    backdrop-filter: blur(8px);
+    border: 3px solid var(--ink);
+    border-radius: 999px;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brand-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: "Jua", sans-serif;
+    font-size: 20px;
+    color: var(--ink);
+    text-decoration: none;
+    letter-spacing: -0.01em;
+  }
+  .brand-badge {
+    font-size: 11px;
+    font-family: "Noto Sans KR", sans-serif;
+    font-weight: 900;
+    background: #ffe483;
+    border: 2px solid var(--ink);
+    border-radius: 999px;
+    padding: 1px 8px;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .nav-link {
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-family: "Jua", sans-serif;
+    font-size: 14px;
+    color: var(--ink);
+    text-decoration: none;
+    border: 2px solid transparent;
+    transition: all 0.14s ease;
+  }
+  .nav-link:hover {
+    background: var(--cream);
+    border-color: var(--ink);
+  }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    border: 2.5px solid var(--ink);
+    background: #fff;
+    color: var(--ink);
+    font-family: "Jua", sans-serif;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+  .btn:hover { transform: translate(-1.5px, -1.5px); box-shadow: 4px 4px 0 var(--ink); }
+  .btn:active { transform: translate(1px, 1px); box-shadow: 1.5px 1.5px 0 var(--ink); }
+  .btn.is-yellow { background: #ffe483; }
+  .btn.is-pink { background: #ffd6e6; }
+  .btn.is-mint { background: #d6f5dc; }
+  .btn.is-sky { background: #dbeafe; }
+  .btn.is-dark { background: #1e293b; color: #fff; }
+  .btn.is-sm { padding: 5px 11px; font-size: 13px; border-width: 2px; }
+  .btn.is-active { outline: 3px solid #2563eb; outline-offset: 1px; }
+
+  /* Container */
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 20px 14px 72px;
+  }
+
+  .section-card {
+    background: var(--paper);
+    border: 3.5px solid var(--ink);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    padding: 28px 26px;
+    margin-top: 26px;
+    position: relative;
+  }
+  .section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .section-title {
+    margin: 0;
+    font-family: "Jua", sans-serif;
+    font-size: clamp(22px, 3vw, 30px);
+    line-height: 1.2;
+  }
+  .section-sub {
+    margin: 4px 0 0;
+    color: var(--ink-soft);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  /* Hero */
+  .hero-card {
+    margin-top: 18px;
+    background: linear-gradient(135deg, #fffdf4 0%, #fff7db 52%, #eefbe6 100%);
+    overflow: hidden;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 24px;
+    align-items: center;
+  }
+  .hero-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: #fff;
+    border: 2px solid var(--ink);
+    font-size: 13px;
+    font-weight: 800;
+    box-shadow: 2px 2px 0 var(--ink);
+  }
+  .hero-title {
+    margin: 14px 0 10px;
+    font-family: "Jua", sans-serif;
+    font-size: clamp(30px, 4.4vw, 48px);
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+  }
+  .hero-title mark {
+    background: linear-gradient(180deg, transparent 55%, #ffe066 55%);
+    color: inherit;
+    padding: 0 4px;
+  }
+  .hero-desc {
+    margin: 0 0 18px;
+    color: var(--ink-soft);
+    font-size: 15.5px;
+    font-weight: 500;
+  }
+  .hero-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .hero-stats {
+    margin-top: 18px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .stat-chip {
+    background: #fff;
+    border: 2px solid var(--ink);
+    border-radius: 14px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 800;
+  }
+  .hero-stage {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .hero-tile {
+    background: #fff;
+    border: 2.5px solid var(--ink);
+    border-radius: 20px;
+    box-shadow: var(--shadow-sm);
+    padding: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.16s ease;
+  }
+  .hero-tile:hover { transform: translateY(-4px) rotate(-1deg); }
+  .hero-tile video, .hero-tile img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    display: block;
+  }
+  .hero-tile-name {
+    margin-top: 4px;
+    font-family: "Jua", sans-serif;
+    font-size: 13.5px;
+  }
+
+  /* Characters 6-grid */
+  .char-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .char-card {
+    border: 2.8px solid var(--ink);
+    border-radius: 22px;
+    padding: 16px;
+    background: #fff;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.14s ease;
+  }
+  .char-card:hover { transform: translateY(-3px); }
+  .char-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .char-avatar {
+    width: 96px;
+    height: 96px;
+    flex-shrink: 0;
+    border-radius: 18px;
+    border: 2.4px solid var(--ink);
+    background: #fff;
+    padding: 4px;
+    overflow: hidden;
+  }
+  .char-avatar video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  .char-name {
+    margin: 0;
+    font-family: "Jua", sans-serif;
+    font-size: 21px;
+  }
+  .char-tagline {
+    margin: 3px 0 0;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--ink-soft);
+  }
+  .char-bio {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--ink);
+    background: rgba(255, 255, 255, 0.72);
+    border: 1.8px dashed rgba(60, 36, 21, 0.25);
+    border-radius: 12px;
+    padding: 8px 10px;
+  }
+  .char-footer {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .char-quote {
+    font-family: "Jua", sans-serif;
+    font-size: 13px;
+    background: #fff;
+    border: 1.8px solid var(--ink);
+    border-radius: 999px;
+    padding: 3px 10px;
+  }
+
+  /* Gallery Controls */
+  .filter-box {
+    background: var(--cream);
+    border: 2.5px solid var(--ink);
+    border-radius: 20px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .search-bar-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .search-input {
+    flex: 1;
+    min-width: 220px;
+    padding: 10px 15px;
+    border-radius: 999px;
+    border: 2.5px solid var(--ink);
+    background: #fff;
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--ink);
+    outline: none;
+  }
+  .search-input:focus { box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.35); }
+  .pill-row {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .pill-label {
+    font-family: "Jua", sans-serif;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    margin-right: 4px;
+  }
+  .count-badge {
+    font-family: "Jua", sans-serif;
+    font-size: 14px;
+    background: #fff;
+    border: 2px solid var(--ink);
+    border-radius: 999px;
+    padding: 5px 12px;
+  }
+
+  /* Sticker Grid */
+  .sticker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(172px, 1fr));
+    gap: 14px;
+  }
+  .st-card {
+    background: #fff;
+    border: 2.5px solid var(--ink);
+    border-radius: 20px;
+    box-shadow: var(--shadow-sm);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    transition: transform 0.12s ease;
+  }
+  .st-card:hover { transform: translateY(-2px); }
+  .st-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--ink-soft);
+  }
+  .st-char-tag {
+    padding: 1px 7px;
+    border-radius: 999px;
+    border: 1.5px solid var(--ink);
+    color: var(--ink);
+    font-size: 11px;
+  }
+  .st-stage {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    border-radius: 14px;
+    border: 2px solid rgba(60, 36, 21, 0.16);
+    background:
+      linear-gradient(45deg, #f6f2e8 25%, transparent 25%, transparent 75%, #f6f2e8 75%),
+      linear-gradient(45deg, #f6f2e8 25%, #ffffff 25%, #ffffff 75%, #f6f2e8 75%);
+    background-size: 16px 16px;
+    background-position: 0 0, 8px 8px;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .st-stage.is-dark {
+    background:
+      linear-gradient(45deg, #1f2937 25%, transparent 25%, transparent 75%, #1f2937 75%),
+      linear-gradient(45deg, #1f2937 25%, #111827 25%, #111827 75%, #1f2937 75%);
+    background-size: 16px 16px;
+    background-position: 0 0, 8px 8px;
+  }
+  .st-stage video {
+    width: 92%;
+    height: 92%;
+    object-fit: contain;
+    display: block;
+  }
+  .wm-overlay {
+    position: absolute;
+    right: 6px;
+    bottom: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.85);
+    text-shadow:
+      -1px -1px 0 rgba(60, 36, 21, 0.78),
+       1px -1px 0 rgba(60, 36, 21, 0.78),
+      -1px  1px 0 rgba(60, 36, 21, 0.78),
+       1px  1px 0 rgba(60, 36, 21, 0.78);
+    pointer-events: none;
+    user-select: none;
+    letter-spacing: 0.01em;
+  }
+  .st-cap {
+    font-family: "Jua", sans-serif;
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.25;
+    min-height: 20px;
+  }
+  .st-meta {
+    font-size: 11.5px;
+    color: var(--ink-soft);
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .st-dl-row {
+    margin-top: auto;
+    display: flex;
+    gap: 5px;
+  }
+  .dl-chip {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 6px;
+    border-radius: 999px;
+    border: 2px solid var(--ink);
+    font-family: "Jua", sans-serif;
+    font-size: 12.5px;
+    color: var(--ink);
+    text-decoration: none;
+    box-shadow: 1.5px 1.5px 0 var(--ink);
+    transition: transform 0.1s ease;
+  }
+  .dl-chip:hover { transform: translate(-1px, -1px); }
+  .dl-chip.is-gif { background: #ffe483; }
+  .dl-chip.is-png { background: #d6f5dc; }
+
+  .load-more-wrap {
+    margin-top: 20px;
+    text-align: center;
+  }
+  .empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px 16px;
+    font-family: "Jua", sans-serif;
+    font-size: 18px;
+    color: var(--ink-soft);
+  }
+
+  /* Telegram Packs */
+  .pack-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+  }
+  .pack-card {
+    background: #fff;
+    border: 2.5px solid var(--ink);
+    border-radius: 20px;
+    box-shadow: var(--shadow-sm);
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .pack-icon {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    border: 2px solid var(--ink);
+    background: var(--cream);
+    padding: 3px;
+  }
+  .pack-icon video { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .pack-info { flex: 1; min-width: 0; }
+  .pack-title {
+    font-family: "Jua", sans-serif;
+    font-size: 15.5px;
+    line-height: 1.25;
+  }
+  .pack-count {
+    font-size: 12px;
+    color: var(--ink-soft);
+    font-weight: 700;
+    margin: 2px 0 8px;
+  }
+
+  /* Platform / Goods Hub */
+  .hub-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .hub-card {
+    border: 2.8px solid var(--ink);
+    border-radius: 22px;
+    padding: 20px;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .hub-card h3 {
+    margin: 0;
+    font-family: "Jua", sans-serif;
+    font-size: 20px;
+  }
+  .hub-card p {
+    margin: 0;
+    font-size: 13.8px;
+    color: var(--ink-soft);
+  }
+  .hub-card .hub-tag-box {
+    background: rgba(255, 255, 255, 0.8);
+    border: 2px dashed var(--ink);
+    border-radius: 12px;
+    padding: 8px 10px;
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+  .hub-actions {
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 6px;
+  }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(30, 18, 10, 0.58);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-box {
+    width: 100%;
+    max-width: 520px;
+    background: var(--paper);
+    border: 3.5px solid var(--ink);
+    border-radius: 26px;
+    box-shadow: 8px 8px 0 var(--ink);
+    padding: 20px 22px 22px;
+    position: relative;
+  }
+  .modal-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 2.4px solid var(--ink);
+    background: #fff;
+    font-size: 18px;
+    font-weight: 900;
+    cursor: pointer;
+    box-shadow: 2px 2px 0 var(--ink);
+  }
+  .modal-preview {
+    position: relative;
+    width: 240px;
+    height: 240px;
+    margin: 6px auto 12px;
+    border-radius: 20px;
+    border: 2.5px solid var(--ink);
+    background:
+      linear-gradient(45deg, #f6f2e8 25%, transparent 25%, transparent 75%, #f6f2e8 75%),
+      linear-gradient(45deg, #f6f2e8 25%, #ffffff 25%, #ffffff 75%, #f6f2e8 75%);
+    background-size: 18px 18px;
+    background-position: 0 0, 9px 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .modal-preview.is-dark {
+    background:
+      linear-gradient(45deg, #1f2937 25%, transparent 25%, transparent 75%, #1f2937 75%),
+      linear-gradient(45deg, #1f2937 25%, #111827 25%, #111827 75%, #1f2937 75%);
+    background-size: 18px 18px;
+    background-position: 0 0, 9px 9px;
+  }
+  .modal-preview video { width: 92%; height: 92%; object-fit: contain; }
+  .modal-title {
+    margin: 0;
+    text-align: center;
+    font-family: "Jua", sans-serif;
+    font-size: 24px;
+  }
+  .modal-sub {
+    margin: 4px 0 12px;
+    text-align: center;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    font-weight: 600;
+  }
+  .modal-tags {
+    background: var(--cream);
+    border: 2px solid var(--ink);
+    border-radius: 14px;
+    padding: 10px 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    word-break: keep-all;
+  }
+  .modal-btn-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .modal-btn-row .btn { flex: 1; }
+
+  footer {
+    margin-top: 34px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--ink-soft);
+    font-weight: 600;
+  }
+  footer a { color: var(--ink); font-weight: 800; }
+
+  @media (max-width: 960px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .char-grid { grid-template-columns: repeat(2, 1fr); }
+    .hub-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 620px) {
+    .site-nav { border-radius: 22px; padding: 10px 14px; }
+    .section-card { padding: 20px 16px; }
+    .char-grid { grid-template-columns: 1fr; }
+    .sticker-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .hero-stage { gap: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="site-nav" aria-label="메인 메뉴">
+  <a class="brand-logo" href="#top">
+    <span>🥔 구황작물티콘</span>
+    <span class="brand-badge">300종</span>
+  </a>
+  <div class="nav-links">
+    <a class="nav-link" href="#characters">캐릭터 6종</a>
+    <a class="nav-link" href="#gallery">300종 다운로드</a>
+    <a class="nav-link" href="#telegram">텔레그램 10팩</a>
+    <a class="nav-link" href="#links">GIPHY · 굿즈</a>
+    <a class="btn is-yellow is-sm" href="#gallery">🔍 이모지 찾기</a>
+  </div>
+</nav>
+
+<div class="wrap" id="top">
+
+  <!-- HERO -->
+  <section class="section-card hero-card">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-kicker">🌾 손그림 수채화 감성 · 6캐릭터 × 50종</span>
+        <h1 class="hero-title">
+          매일 쓰는 <mark>구황작물티콘</mark><br>
+          300종 공식 브랜드 허브
+        </h1>
+        <p class="hero-desc">
+          수미 감자부터 포근 단호박까지 — 일상·직장·주접·빡침을 다 담은 300가지 움직이는 이모지!
+          텔레그램 10팩 바로 추가하고, 쓰레드·SNS용 투명 <strong>GIF / PNG</strong>도 원클릭으로 받아보세요.
+        </p>
+        <div class="hero-cta-row">
+          <a class="btn is-yellow" href="#gallery">⬇️ 300종 GIF/PNG 받기</a>
+          <a class="btn is-sky" href="#telegram">✈️ 텔레그램 10팩 추가</a>
+          <a class="btn is-pink" href="#links">🛍️ GIPHY · 굿즈 허브</a>
+        </div>
+        <div class="hero-stats">
+          <span class="stat-chip">🥔 캐릭터 6종</span>
+          <span class="stat-chip">✨ 움직이는 300종</span>
+          <span class="stat-chip">📐 512×512 투명 GIF · PNG</span>
+          <span class="stat-chip">✈️ 텔레그램 10팩 배포 중</span>
+        </div>
+      </div>
+
+      <div class="hero-stage" id="heroStage" aria-label="대표 캐릭터 6종 미리보기"></div>
+    </div>
+  </section>
+
+  <!-- 6 CHARACTERS -->
+  <section class="section-card" id="characters">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">🌾 구황작물 6총사 소개</h2>
+        <p class="section-sub">각 캐릭터 카드를 누르면 해당 캐릭터의 50종 이모지만 모아볼 수 있어요.</p>
+      </div>
+    </div>
+    <div class="char-grid" id="charGrid"></div>
+  </section>
+
+  <!-- 300 GALLERY -->
+  <section class="section-card" id="gallery">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">🔍 300종 실시간 검색 · GIF / PNG 다운로드</h2>
+        <p class="section-sub">쓰레드·인스타·블로그·메신저 어디서든 바로 쓰는 512×512 투명 파일입니다. 카드를 클릭하면 크게 보고 GIPHY 추천 태그도 복사할 수 있어요.</p>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <button type="button" class="btn is-sm" id="bgToggleBtn">🌙 다크 배경 확인</button>
+        <span class="count-badge" id="resultCount">전체 300종</span>
+      </div>
+    </div>
+
+    <div class="filter-box">
+      <div class="search-bar-row">
+        <input type="search" id="searchInput" class="search-input" placeholder="대사·감정·캐릭터 검색 (예: 칼퇴, 응애, 치킨, 극대노, 럭키비키, 감자)">
+        <button type="button" class="btn is-sm is-pink" id="bestOnlyBtn">⭐ 베스트만</button>
+        <button type="button" class="btn is-sm" id="resetFilterBtn">↺ 초기화</button>
+      </div>
+      <div class="pill-row" id="charFilterRow">
+        <span class="pill-label">캐릭터:</span>
+      </div>
+      <div class="pill-row" id="themeFilterRow">
+        <span class="pill-label">테마:</span>
+      </div>
+    </div>
+
+    <div class="sticker-grid" id="stickerGrid" aria-live="polite"></div>
+    <div class="load-more-wrap" id="loadMoreWrap" hidden>
+      <button type="button" class="btn is-yellow" id="loadMoreBtn">더 보기</button>
+    </div>
+  </section>
+
+  <!-- TELEGRAM 10 PACKS -->
+  <section class="section-card" id="telegram">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">✈️ 텔레그램 10개 팩 바로 추가하기</h2>
+        <p class="section-sub">작물별 풀팩 6종(각 50개) + 테마 합본팩 4종이 텔레그램에 공식 등록되어 있습니다.</p>
+      </div>
+    </div>
+    <div class="pack-grid" id="telegramPackGrid"></div>
+  </section>
+
+  <!-- GIPHY / THREADS / GOODS / SUPPORT HUB -->
+  <section class="section-card" id="links">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">🔗 GIPHY · 쓰레드 · 굿즈 & 스토어</h2>
+        <p class="section-sub">구황작물티콘을 다양한 플랫폼에서 만나고 응원할 수 있는 공식 링크 모음입니다.</p>
+      </div>
+    </div>
+
+    <div class="hub-grid">
+      <article class="hub-card" style="background:#eff6ff;">
+        <h3>🧵 쓰레드 & GIPHY</h3>
+        <p>쓰레드·인스타그램 댓글/스토리 GIF 검색창에서 아래 키워드로 검색하면 움직이는 구황작물티콘을 바로 붙일 수 있어요.</p>
+        <div class="hub-tag-box">
+          추천 검색어: <code>구황티콘</code> · <code>guhwangticon</code> · <code>수미감자</code>
+        </div>
+        <div class="hub-actions">
+          <a class="btn is-sky is-sm" id="linkGiphy" href="#" target="_blank" rel="noopener">✨ GIPHY 채널</a>
+          <a class="btn is-sm" id="linkThreads" href="#" target="_blank" rel="noopener">🧵 쓰레드 계정</a>
+        </div>
+      </article>
+
+      <article class="hub-card" style="background:#fff7dc;">
+        <h3>🛍️ 굿즈 & 디지털 스토어</h3>
+        <p>스티커팩, 키링, 떡메모지, 고해상도 300종 일괄 다운로드 팩 및 카카오/OGQ 이모티콘으로 구황작물티콘을 소장해 보세요.</p>
+        <div class="hub-tag-box">
+          • 300종 풀팩 ZIP · 굿즈 스토어 · 카카오/OGQ 이모티콘
+        </div>
+        <div class="hub-actions">
+          <a class="btn is-yellow is-sm" id="linkStore" href="#" target="_blank" rel="noopener">🛒 굿즈·스토어</a>
+          <a class="btn is-mint is-sm" id="linkKakao" href="#" target="_blank" rel="noopener">💛 이모티콘 샵</a>
+        </div>
+      </article>
+
+      <article class="hub-card" style="background:#ffeaf2;">
+        <h3>☕ 작가 응원 & 협업 문의</h3>
+        <p>구황작물티콘이 마음에 드셨다면 커피 한 잔으로 다음 시즌 제작을 응원해 주세요! 브랜드 콜라보·외주 문의도 환영합니다.</p>
+        <div class="hub-tag-box">
+          • 시즌 2 신캐릭터 & 신규 모션 제작에 사용됩니다 🥔✨
+        </div>
+        <div class="hub-actions">
+          <a class="btn is-pink is-sm" id="linkSupport" href="#" target="_blank" rel="noopener">☕ 커피 후원하기</a>
+          <a class="btn is-sm" id="linkContact" href="#" target="_blank" rel="noopener">💌 협업 문의</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 nickmoong · 구황작물티콘 (Guhwang-ticon) · 6 Characters · 300 Animated Emojis
+  </footer>
+</div>
+
+<!-- DETAIL MODAL -->
+<div class="modal-backdrop" id="detailModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button type="button" class="modal-close" id="modalCloseBtn" aria-label="닫기">×</button>
+    <div class="modal-preview" id="modalPreview">
+      <video id="modalVideo" autoplay loop muted playsinline></video>
+      <span class="wm-overlay" style="font-size:12px;right:10px;bottom:7px;">nickmoong</span>
+    </div>
+    <h3 class="modal-title" id="modalTitle">안녕하신감!</h3>
+    <p class="modal-sub" id="modalSub">🥔 수미 감자 · 일상·인사·리액션</p>
+    <div class="modal-tags" id="modalTags"></div>
+    <div class="modal-btn-row">
+      <a class="btn is-yellow" id="modalGifBtn" href="#" download>⬇️ .GIF 다운로드</a>
+      <a class="btn is-mint" id="modalPngBtn" href="#" download>⬇️ .PNG 다운로드</a>
+    </div>
+    <div class="modal-btn-row" style="margin-top:8px;">
+      <button type="button" class="btn is-sky is-sm" id="modalCopyTagsBtn">📋 GIPHY 태그 복사</button>
+      <button type="button" class="btn is-sm" id="modalBgBtn">🌙 배경 전환</button>
+    </div>
+  </div>
+</div>
+
+<script type="module">
+  import { TICON_CHARACTERS, TICON_THEMES, TICON_LIST } from './ticon-data.js';
+
+  // =========================================================================
+  // 👇 공식 링크 설정 — 본인 채널/스토어 URL만 채워 넣으면 바로 반영됩니다!
+  // =========================================================================
+  const HUB_LINKS = {
+    giphy: 'https://giphy.com/',           // 예: 'https://giphy.com/channel/guhwangticon'
+    threads: 'https://www.threads.net/',   // 예: 'https://www.threads.net/@your_id'
+    store: '',                             // 예: 스마트스토어 / 마플샵 / Gumroad 링크
+    kakao: '',                             // 예: 카카오 이모티콘 / OGQ 링크
+    support: '',                           // 예: Buy Me a Coffee / 투네이션 / 토스 링크
+    contact: '',                           // 예: 'mailto:hello@example.com' 또는 오픈채팅/DM
+  };
+
+  const CHAR_EN_TAGS = {
+    gamja: 'potato, sumipotato',
+    goguma: 'sweetpotato, goguma',
+    algamja: 'babypotato, potato, cute',
+    corn: 'corn, sweetcorn',
+    chestnut: 'chestnut, cute',
+    pumpkin: 'pumpkin, squash',
+  };
+
+  const THEME_EN_TAGS = {
+    daily: 'hello, ok, reaction, daily',
+    work: 'work, office, tired, offwork',
+    love: 'love, heart, cute, crush',
+    cheer: 'cheer, fighting, goodjob, support',
+    anger: 'angry, mad, rage, annoyed',
+    lazy: 'lazy, sleepy, tired, rest',
+    food: 'food, yummy, hungry, eat',
+    meme: 'meme, funny, lol, joke',
+    flex: 'money, shopping, rich, flex',
+    season: 'party, happy, celebration, birthday',
+  };
+
+  const PAGE_SIZE = 48;
+
+  const state = {
+    char: 'all',
+    theme: 'all',
+    bestOnly: false,
+    query: '',
+    darkBg: false,
+    visibleLimit: PAGE_SIZE,
+    items: [],
+    filtered: [],
+    activeModalItem: null,
+  };
+
+  const heroStage = document.getElementById('heroStage');
+  const charGrid = document.getElementById('charGrid');
+  const charFilterRow = document.getElementById('charFilterRow');
+  const themeFilterRow = document.getElementById('themeFilterRow');
+  const searchInput = document.getElementById('searchInput');
+  const bestOnlyBtn = document.getElementById('bestOnlyBtn');
+  const resetFilterBtn = document.getElementById('resetFilterBtn');
+  const bgToggleBtn = document.getElementById('bgToggleBtn');
+  const resultCount = document.getElementById('resultCount');
+  const stickerGrid = document.getElementById('stickerGrid');
+  const loadMoreWrap = document.getElementById('loadMoreWrap');
+  const loadMoreBtn = document.getElementById('loadMoreBtn');
+  const telegramPackGrid = document.getElementById('telegramPackGrid');
+
+  const detailModal = document.getElementById('detailModal');
+  const modalCloseBtn = document.getElementById('modalCloseBtn');
+  const modalPreview = document.getElementById('modalPreview');
+  const modalVideo = document.getElementById('modalVideo');
+  const modalTitle = document.getElementById('modalTitle');
+  const modalSub = document.getElementById('modalSub');
+  const modalTags = document.getElementById('modalTags');
+  const modalGifBtn = document.getElementById('modalGifBtn');
+  const modalPngBtn = document.getElementById('modalPngBtn');
+  const modalCopyTagsBtn = document.getElementById('modalCopyTagsBtn');
+  const modalBgBtn = document.getElementById('modalBgBtn');
+
+  const videoObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      const v = entry.target;
+      if (entry.isIntersecting) {
+        if (v.dataset.src && !v.getAttribute('src')) {
+          v.src = v.dataset.src;
+        }
+        v.play().catch(() => {});
+      } else {
+        v.pause();
+      }
+    });
+  }, { rootMargin: '220px' });
+
+  function configureHubLink(id, url, fallbackLabel) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (url) {
+      el.href = url;
+    } else {
+      el.href = '#links';
+      el.removeAttribute('target');
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        alert(`${fallbackLabel} 링크는 준비 중입니다!\nbrand.html 상단의 HUB_LINKS에 주소를 입력하면 바로 연결됩니다.`);
+      });
+    }
+  }
+
+  configureHubLink('linkGiphy', HUB_LINKS.giphy, 'GIPHY 채널');
+  configureHubLink('linkThreads', HUB_LINKS.threads, '쓰레드 계정');
+  configureHubLink('linkStore', HUB_LINKS.store, '굿즈·스토어');
+  configureHubLink('linkKakao', HUB_LINKS.kakao, '이모티콘 샵');
+  configureHubLink('linkSupport', HUB_LINKS.support, '커피 후원');
+  configureHubLink('linkContact', HUB_LINKS.contact, '협업 문의');
+
+  function buildGiphyTags(item) {
+    const cleanCap = String(item.caption).replace(/\n/g, ' ').replace(/[^\p{L}\p{N}\s]/gu, '').trim();
+    const kws = String(item.keywords || '').split(/\s+/).filter(Boolean).slice(0, 4);
+    const charEn = CHAR_EN_TAGS[item.char] || '';
+    const themeEn = THEME_EN_TAGS[item.theme] || '';
+    const raw = [
+      '구황티콘',
+      'guhwangticon',
+      item.charName.replace(/\s+/g, ''),
+      cleanCap,
+      ...kws,
+      ...charEn.split(',').map((s) => s.trim()),
+      ...themeEn.split(',').map((s) => s.trim()),
+    ].filter(Boolean);
+    return [...new Set(raw)].slice(0, 12).join(', ');
+  }
+
+  function renderHeroAndCharacters() {
+    heroStage.innerHTML = '';
+    charGrid.innerHTML = '';
+
+    TICON_CHARACTERS.forEach((ch) => {
+      const charItems = state.items.filter((x) => x.char === ch.id);
+      const rep = charItems.find((x) => x.best) || charItems[0];
+      if (!rep) return;
+
+      // Hero tile
+      const tile = document.createElement('div');
+      tile.className = 'hero-tile';
+      tile.style.background = ch.badgeBg;
+      tile.innerHTML = `
+        <video src="${rep.webmHref}" poster="${rep.pngHref}" autoplay loop muted playsinline></video>
+        <div class="hero-tile-name">${ch.emoji} ${ch.name}</div>
+      `;
+      tile.addEventListener('click', () => filterByCharAndScroll(ch.id));
+      heroStage.appendChild(tile);
+
+      // Character showcase card
+      const card = document.createElement('article');
+      card.className = 'char-card';
+      card.style.background = ch.badgeBg;
+      card.innerHTML = `
+        <div class="char-top">
+          <div class="char-avatar">
+            <video data-src="${rep.webmHref}" poster="${rep.pngHref}" loop muted playsinline preload="none"></video>
+          </div>
+          <div>
+            <h3 class="char-name">${ch.emoji} ${ch.name}</h3>
+            <p class="char-tagline">${ch.tagline}</p>
+          </div>
+        </div>
+        <p class="char-bio">${ch.personality}</p>
+        <div class="char-footer">
+          <span class="char-quote">“${String(rep.caption).replace(/\n/g, ' ')}”</span>
+          <button type="button" class="btn is-sm">50종 보기 →</button>
+        </div>
+      `;
+      const vid = card.querySelector('video');
+      videoObserver.observe(vid);
+      card.querySelector('button').addEventListener('click', () => filterByCharAndScroll(ch.id));
+      charGrid.appendChild(card);
+    });
+  }
+
+  function filterByCharAndScroll(charId) {
+    state.char = charId;
+    state.visibleLimit = PAGE_SIZE;
+    renderFilterPills();
+    applyFilters();
+    document.getElementById('gallery').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function renderFilterPills() {
+    charFilterRow.innerHTML = '<span class="pill-label">캐릭터:</span>';
+    const allCharBtn = document.createElement('button');
+    allCharBtn.type = 'button';
+    allCharBtn.className = `btn is-sm${state.char === 'all' ? ' is-yellow is-active' : ''}`;
+    allCharBtn.textContent = `🌈 전체 (${state.items.length})`;
+    allCharBtn.addEventListener('click', () => {
+      state.char = 'all';
+      state.visibleLimit = PAGE_SIZE;
+      renderFilterPills();
+      applyFilters();
+    });
+    charFilterRow.appendChild(allCharBtn);
+
+    TICON_CHARACTERS.forEach((ch) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `btn is-sm${state.char === ch.id ? ' is-yellow is-active' : ''}`;
+      btn.textContent = `${ch.emoji} ${ch.name}`;
+      btn.addEventListener('click', () => {
+        state.char = ch.id;
+        state.visibleLimit = PAGE_SIZE;
+        renderFilterPills();
+        applyFilters();
+      });
+      charFilterRow.appendChild(btn);
+    });
+
+    themeFilterRow.innerHTML = '<span class="pill-label">테마:</span>';
+    const allThemeBtn = document.createElement('button');
+    allThemeBtn.type = 'button';
+    allThemeBtn.className = `btn is-sm${state.theme === 'all' ? ' is-sky is-active' : ''}`;
+    allThemeBtn.textContent = '전체 테마';
+    allThemeBtn.addEventListener('click', () => {
+      state.theme = 'all';
+      state.visibleLimit = PAGE_SIZE;
+      renderFilterPills();
+      applyFilters();
+    });
+    themeFilterRow.appendChild(allThemeBtn);
+
+    TICON_THEMES.forEach((th) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `btn is-sm${state.theme === th.id ? ' is-sky is-active' : ''}`;
+      btn.textContent = `${th.icon} ${th.short}`;
+      btn.addEventListener('click', () => {
+        state.theme = th.id;
+        state.visibleLimit = PAGE_SIZE;
+        renderFilterPills();
+        applyFilters();
+      });
+      themeFilterRow.appendChild(btn);
+    });
+
+    bestOnlyBtn.classList.toggle('is-active', state.bestOnly);
+  }
+
+  function applyFilters() {
+    const q = state.query.trim().toLowerCase();
+    state.filtered = state.items.filter((item) => {
+      if (state.char !== 'all' && item.char !== state.char) return false;
+      if (state.theme !== 'all' && item.theme !== state.theme) return false;
+      if (state.bestOnly && !item.best) return false;
+      if (q) {
+        const hay = `${item.id} ${item.caption} ${item.charName} ${item.themeName} ${item.keywords} ${item.note}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+    resultCount.textContent = `검색 결과 ${state.filtered.length}종`;
+    renderGallery();
+  }
+
+  function renderGallery() {
+    stickerGrid.innerHTML = '';
+    const slice = state.filtered.slice(0, state.visibleLimit);
+
+    if (!slice.length) {
+      stickerGrid.innerHTML = '<div class="empty-state">😅 조건에 맞는 구황작물티콘이 없어요. 검색어를 바꿔보세요!</div>';
+      loadMoreWrap.hidden = true;
+      return;
+    }
+
+    const frag = document.createDocumentFragment();
+    slice.forEach((item) => {
+      const ch = TICON_CHARACTERS.find((c) => c.id === item.char);
+      const card = document.createElement('article');
+      card.className = 'st-card';
+      card.innerHTML = `
+        <div class="st-head">
+          <span>${item.id}${item.best ? ' ⭐' : ''}</span>
+          <span class="st-char-tag" style="background:${ch?.badgeBg || '#fff'}">${item.charEmoji} ${item.charName}</span>
+        </div>
+        <div class="st-stage${state.darkBg ? ' is-dark' : ''}" title="클릭해서 크게 보기">
+          <video data-src="${item.webmHref}" poster="${item.pngHref}" loop muted playsinline preload="none"></video>
+          <span class="wm-overlay">nickmoong</span>
+        </div>
+        <div class="st-cap">${String(item.caption).replace(/\n/g, '<br>')}</div>
+        <div class="st-meta">${item.themeName}</div>
+        <div class="st-dl-row">
+          <a class="dl-chip is-gif" href="${item.gifHref}" download="${item.gifName}">⬇ GIF</a>
+          <a class="dl-chip is-png" href="${item.pngHref}" download="${item.pngName}">⬇ PNG</a>
+        </div>
+      `;
+      const vid = card.querySelector('video');
+      videoObserver.observe(vid);
+      card.querySelector('.st-stage').addEventListener('click', () => openModal(item));
+      frag.appendChild(card);
+    });
+
+    stickerGrid.appendChild(frag);
+
+    const remaining = state.filtered.length - slice.length;
+    if (remaining > 0) {
+      loadMoreWrap.hidden = false;
+      loadMoreBtn.textContent = `더 보기 (${remaining}종 남음)`;
+    } else {
+      loadMoreWrap.hidden = true;
+    }
+  }
+
+  function openModal(item) {
+    state.activeModalItem = item;
+    modalVideo.src = item.webmHref;
+    modalVideo.poster = item.pngHref;
+    modalVideo.play().catch(() => {});
+    modalPreview.classList.toggle('is-dark', state.darkBg);
+    modalTitle.textContent = `${String(item.caption).replace(/\n/g, ' ')}`;
+    modalSub.textContent = `${item.charEmoji} ${item.charName} · ${item.themeName} (${item.id})`;
+    const tags = buildGiphyTags(item);
+    modalTags.innerHTML = `<strong>🏷️ 추천 GIPHY 태그:</strong><br>${tags}`;
+    modalTags.dataset.tags = tags;
+    modalGifBtn.href = item.gifHref;
+    modalGifBtn.download = item.gifName;
+    modalPngBtn.href = item.pngHref;
+    modalPngBtn.download = item.pngName;
+    modalCopyTagsBtn.textContent = '📋 GIPHY 태그 복사';
+    detailModal.hidden = false;
+  }
+
+  function closeModal() {
+    detailModal.hidden = true;
+    modalVideo.pause();
+  }
+
+  modalCloseBtn.addEventListener('click', closeModal);
+  detailModal.addEventListener('click', (e) => {
+    if (e.target === detailModal) closeModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !detailModal.hidden) closeModal();
+  });
+  modalBgBtn.addEventListener('click', () => {
+    modalPreview.classList.toggle('is-dark');
+  });
+  modalCopyTagsBtn.addEventListener('click', async () => {
+    const text = modalTags.dataset.tags || '';
+    try {
+      await navigator.clipboard.writeText(text);
+      modalCopyTagsBtn.textContent = '✅ 태그 복사됨!';
+      setTimeout(() => { modalCopyTagsBtn.textContent = '📋 GIPHY 태그 복사'; }, 1500);
+    } catch {}
+  });
+
+  function renderTelegramPacks(uploadedLinks, tgManifest) {
+    telegramPackGrid.innerHTML = '';
+    const results = uploadedLinks?.results || [];
+    const packMap = new Map((tgManifest?.packs || []).map((p) => [p.id, p]));
+
+    results.forEach((pack) => {
+      const meta = packMap.get(pack.packId);
+      const iconRel = meta?.iconFile ? `./telegram/${meta.iconFile}` : '';
+      const card = document.createElement('article');
+      card.className = 'pack-card';
+      card.innerHTML = `
+        <div class="pack-icon">
+          ${iconRel ? `<video data-src="${iconRel}" loop muted playsinline preload="none"></video>` : ''}
+        </div>
+        <div class="pack-info">
+          <div class="pack-title">${pack.title.replace('구황작물티콘 - ', '')}</div>
+          <div class="pack-count">움직이는 스티커 ${pack.count}종 · 무료 추가</div>
+          <a class="btn is-sky is-sm" href="${pack.url}" target="_blank" rel="noopener">✈️ 텔레그램 추가</a>
+        </div>
+      `;
+      const vid = card.querySelector('video');
+      if (vid) videoObserver.observe(vid);
+      telegramPackGrid.appendChild(card);
+    });
+  }
+
+  searchInput.addEventListener('input', () => {
+    state.query = searchInput.value;
+    state.visibleLimit = PAGE_SIZE;
+    applyFilters();
+  });
+
+  bestOnlyBtn.addEventListener('click', () => {
+    state.bestOnly = !state.bestOnly;
+    state.visibleLimit = PAGE_SIZE;
+    renderFilterPills();
+    applyFilters();
+  });
+
+  resetFilterBtn.addEventListener('click', () => {
+    state.char = 'all';
+    state.theme = 'all';
+    state.bestOnly = false;
+    state.query = '';
+    state.visibleLimit = PAGE_SIZE;
+    searchInput.value = '';
+    renderFilterPills();
+    applyFilters();
+  });
+
+  bgToggleBtn.addEventListener('click', () => {
+    state.darkBg = !state.darkBg;
+    bgToggleBtn.textContent = state.darkBg ? '☀️ 라이트 배경 확인' : '🌙 다크 배경 확인';
+    bgToggleBtn.classList.toggle('is-dark', state.darkBg);
+    document.querySelectorAll('.st-stage').forEach((el) => el.classList.toggle('is-dark', state.darkBg));
+  });
+
+  loadMoreBtn.addEventListener('click', () => {
+    state.visibleLimit += PAGE_SIZE;
+    renderGallery();
+  });
+
+  async function init() {
+    const [tgRes, linksRes] = await Promise.all([
+      fetch('./telegram/telegram_manifest.json', { cache: 'no-store' }),
+      fetch('./telegram/uploaded_links.json', { cache: 'no-store' }).catch(() => null),
+    ]);
+    const tgManifest = await tgRes.json();
+    const uploadedLinks = linksRes && linksRes.ok ? await linksRes.json() : null;
+
+    const dataById = new Map(TICON_LIST.map((x) => [x.id, x]));
+    const themeById = new Map(TICON_THEMES.map((t) => [t.id, t]));
+
+    state.items = (tgManifest.items || []).map((m) => {
+      const baseData = dataById.get(m.id) || {};
+      const srcRel = m.stickerFile || m.emojiFile;
+      const baseName = srcRel.split('/').pop().replace(/\.[^.]+$/, '');
+      const th = themeById.get(m.theme);
+      return {
+        ...m,
+        keywords: baseData.keywords || '',
+        note: baseData.note || '',
+        best: Boolean(baseData.best),
+        themeName: th ? `${th.icon} ${th.short}` : m.themeName,
+        webmHref: `./telegram/${srcRel}`,
+        gifHref: `./threads/gif/${m.char}/${baseName}.gif`,
+        gifName: `${baseName}.gif`,
+        pngHref: `./threads/png/${m.char}/${baseName}.png`,
+        pngName: `${baseName}.png`,
+      };
+    });
+
+    renderHeroAndCharacters();
+    renderFilterPills();
+    applyFilters();
+    renderTelegramPacks(uploadedLinks, tgManifest);
+  }
+
+  init();
+</script>
+</body>
+</html>

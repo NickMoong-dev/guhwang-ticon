@@ -694,8 +694,273 @@
   }
   footer a { color: var(--ink); font-weight: 800; }
 
+  /* Interactive Chat Simulator (Kakao / Telegram) */
+  .sim-grid {
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 20px;
+    align-items: start;
+  }
+  .chat-phone {
+    border: 3px solid var(--ink);
+    border-radius: 26px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    background: #bacee0;
+    transition: background 0.2s ease;
+  }
+  .chat-phone.is-tg { background: #17212b; color: #f1f5f9; }
+  .chat-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 11px 16px;
+    background: rgba(255, 255, 255, 0.86);
+    border-bottom: 2px solid rgba(60, 36, 21, 0.16);
+    font-family: "Jua", sans-serif;
+    font-size: 15.5px;
+    color: var(--ink);
+  }
+  .chat-phone.is-tg .chat-topbar {
+    background: #202b36;
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+    color: #f8fafc;
+  }
+  .chat-messages {
+    padding: 14px 14px 12px;
+    height: 390px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .chat-row {
+    display: flex;
+    flex-direction: column;
+    max-width: 86%;
+    animation: popMsg 0.2s ease-out;
+  }
+  @keyframes popMsg {
+    from { opacity: 0; transform: translateY(8px) scale(0.96); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  .chat-row.in { align-self: flex-start; align-items: flex-start; }
+  .chat-row.out { align-self: flex-end; align-items: flex-end; }
+  .chat-sender {
+    font-size: 11.5px;
+    font-weight: 800;
+    margin-bottom: 3px;
+    color: #334155;
+  }
+  .chat-phone.is-tg .chat-sender { color: #93c5fd; }
+  .chat-bubble {
+    padding: 8px 12px;
+    border-radius: 15px;
+    font-size: 13.5px;
+    font-weight: 700;
+    line-height: 1.45;
+    box-shadow: 0 1.5px 2px rgba(0, 0, 0, 0.12);
+    word-break: keep-all;
+  }
+  .chat-row.in .chat-bubble { background: #ffffff; color: #1f2937; border-top-left-radius: 4px; }
+  .chat-row.out .chat-bubble { background: #fee500; color: #1f2937; border-top-right-radius: 4px; }
+  .chat-phone.is-tg .chat-row.in .chat-bubble { background: #182533; color: #f8fafc; }
+  .chat-phone.is-tg .chat-row.out .chat-bubble { background: #2b5278; color: #ffffff; }
+
+  .chat-sticker-wrap {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+  }
+  .chat-row.out .chat-sticker-wrap { flex-direction: row-reverse; }
+  .chat-sticker-box {
+    position: relative;
+    width: 136px;
+    height: 136px;
+    cursor: pointer;
+    transition: transform 0.14s ease;
+  }
+  .chat-sticker-box:hover { transform: scale(1.04); }
+  .chat-sticker-box video { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .chat-dl-mini {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-bottom: 6px;
+  }
+  .chat-dl-mini a {
+    font-family: "Jua", sans-serif;
+    font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    border: 1.8px solid var(--ink);
+    background: #ffe483;
+    color: var(--ink);
+    text-decoration: none;
+    box-shadow: 1.5px 1.5px 0 var(--ink);
+    white-space: nowrap;
+  }
+  .chat-dl-mini a.is-png { background: #d6f5dc; }
+  .chat-time {
+    font-size: 10.5px;
+    color: rgba(30, 41, 59, 0.72);
+    font-weight: 700;
+  }
+  .chat-phone.is-tg .chat-time { color: rgba(226, 232, 240, 0.65); }
+
+  .chat-picker-bar {
+    background: #fffdf7;
+    border-top: 2px solid rgba(60, 36, 21, 0.18);
+    padding: 10px 12px;
+  }
+  .chat-phone.is-tg .chat-picker-bar {
+    background: #202b36;
+    border-top-color: rgba(255, 255, 255, 0.08);
+  }
+  .chat-picker-label {
+    font-size: 11.5px;
+    font-weight: 800;
+    margin-bottom: 7px;
+    color: var(--ink-soft);
+  }
+  .chat-phone.is-tg .chat-picker-label { color: #94a3b8; }
+  .chat-picker-strip {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+  .picker-btn {
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    border: 2px solid var(--ink);
+    background: #fff;
+    padding: 3px;
+    cursor: pointer;
+    transition: transform 0.12s ease;
+  }
+  .chat-phone.is-tg .picker-btn { background: #17212b; border-color: #3b4f63; }
+  .picker-btn:hover { transform: translateY(-2px) scale(1.05); }
+  .picker-btn img { width: 100%; height: 100%; object-fit: contain; display: block; }
+
+  /* Right Side: Gacha Game & 3-sec Recommender */
+  .play-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .gacha-card {
+    background: linear-gradient(145deg, #fff9db 0%, #ffe8f0 100%);
+    border: 3px solid var(--ink);
+    border-radius: 24px;
+    box-shadow: var(--shadow-md);
+    padding: 18px;
+    text-align: center;
+  }
+  .gacha-card h3 { margin: 0 0 4px; font-family: "Jua", sans-serif; font-size: 21px; }
+  .gacha-card p { margin: 0 0 12px; font-size: 13px; color: var(--ink-soft); font-weight: 600; }
+  .gacha-stage {
+    position: relative;
+    width: 176px;
+    height: 176px;
+    margin: 0 auto 10px;
+    border-radius: 22px;
+    border: 2.8px solid var(--ink);
+    background: #fff;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .gacha-stage.is-shaking { animation: basketShake 0.45s ease-in-out; }
+  @keyframes basketShake {
+    0%, 100% { transform: rotate(0deg) scale(1); }
+    20% { transform: rotate(-7deg) scale(1.04); }
+    40% { transform: rotate(7deg) scale(1.04); }
+    60% { transform: rotate(-5deg) scale(1.02); }
+    80% { transform: rotate(5deg) scale(1.02); }
+  }
+  .gacha-stage video { width: 92%; height: 92%; object-fit: contain; }
+  .rarity-pill {
+    display: inline-block;
+    font-family: "Jua", sans-serif;
+    font-size: 12.5px;
+    padding: 2px 10px;
+    border-radius: 999px;
+    border: 2px solid var(--ink);
+    background: #ffe483;
+    margin-bottom: 6px;
+  }
+  .rarity-pill.ssr { background: #ff99c8; }
+  .rarity-pill.sr { background: #a8e6cf; }
+  .gacha-fortune {
+    font-size: 13.5px;
+    font-weight: 800;
+    background: rgba(255, 255, 255, 0.85);
+    border: 2px dashed var(--ink);
+    border-radius: 12px;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+  }
+  .gacha-actions {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .situ-card {
+    background: #eef8ff;
+    border: 3px solid var(--ink);
+    border-radius: 24px;
+    box-shadow: var(--shadow-md);
+    padding: 16px;
+  }
+  .situ-card h3 { margin: 0 0 8px; font-family: "Jua", sans-serif; font-size: 18px; }
+  .situ-pills {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .situ-results {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .situ-item {
+    background: #fff;
+    border: 2px solid var(--ink);
+    border-radius: 14px;
+    padding: 6px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .situ-item img { width: 100%; aspect-ratio: 1/1; object-fit: contain; cursor: pointer; }
+  .situ-item .situ-cap { font-family: "Jua", sans-serif; font-size: 11.5px; line-height: 1.2; }
+  .situ-item .situ-btns { display: flex; gap: 3px; }
+  .situ-item .situ-btns a, .situ-item .situ-btns button {
+    flex: 1;
+    font-family: "Jua", sans-serif;
+    font-size: 10.5px;
+    padding: 3px 2px;
+    border-radius: 8px;
+    border: 1.5px solid var(--ink);
+    background: #ffe483;
+    color: var(--ink);
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .situ-item .situ-btns button { background: #dbeafe; }
+
   @media (max-width: 960px) {
     .hero-grid { grid-template-columns: 1fr; }
+    .sim-grid { grid-template-columns: 1fr; }
     .char-grid { grid-template-columns: repeat(2, 1fr); }
     .hub-grid { grid-template-columns: 1fr; }
   }
@@ -713,13 +978,14 @@
 <nav class="site-nav" aria-label="메인 메뉴">
   <a class="brand-logo" href="#top">
     <span>🥔 구황작물티콘</span>
-    <span class="brand-badge">300종</span>
+    <span class="brand-badge">318종</span>
   </a>
   <div class="nav-links">
+    <a class="nav-link" href="#chat-demo">💬 채팅방 체험</a>
+    <a class="nav-link" href="#play">🎮 뽑기 게임</a>
     <a class="nav-link" href="#characters">캐릭터 6종</a>
-    <a class="nav-link" href="#gallery">300종 다운로드</a>
+    <a class="nav-link" href="#gallery">318종 다운로드</a>
     <a class="nav-link" href="#telegram">텔레그램 10팩</a>
-    <a class="nav-link" href="#links">GIPHY · 굿즈</a>
     <a class="btn is-yellow is-sm" href="#gallery">🔍 이모지 찾기</a>
   </div>
 </nav>
@@ -730,29 +996,98 @@
   <section class="section-card hero-card">
     <div class="hero-grid">
       <div>
-        <span class="hero-kicker">🌾 손그림 수채화 감성 · 6캐릭터 × 50종</span>
+        <span class="hero-kicker">🌾 시즌 2 겨울·연말 신상 18종 추가 · 총 318종</span>
         <h1 class="hero-title">
           매일 쓰는 <mark>구황작물티콘</mark><br>
-          300종 공식 브랜드 허브
+          실제 채팅방에서 써보세요!
         </h1>
         <p class="hero-desc">
-          수미 감자부터 포근 단호박까지 — 일상·직장·주접·빡침을 다 담은 300가지 움직이는 이모지!
-          텔레그램 10팩 바로 추가하고, 쓰레드·SNS용 투명 <strong>GIF / PNG</strong>도 원클릭으로 받아보세요.
+          수미 감자부터 포근 단호박까지 — 카톡·텔레그램 채팅방에서 어떻게 쓰이는지 직접 눌러보고,
+          마음에 드는 이모지는 <strong>원클릭 GIF / PNG 다운로드</strong>로 바로 챙겨가세요!
         </p>
         <div class="hero-cta-row">
-          <a class="btn is-yellow" href="#gallery">⬇️ 300종 GIF/PNG 받기</a>
-          <a class="btn is-sky" href="#telegram">✈️ 텔레그램 10팩 추가</a>
-          <a class="btn is-pink" href="#links">🛍️ GIPHY · 굿즈 허브</a>
+          <a class="btn is-yellow" href="#chat-demo">💬 채팅방에서 써보기</a>
+          <a class="btn is-pink" href="#play">🎮 오늘의 구황 뽑기</a>
+          <a class="btn is-sky" href="#gallery">⬇️ 318종 GIF/PNG 받기</a>
         </div>
         <div class="hero-stats">
           <span class="stat-chip">🥔 캐릭터 6종</span>
-          <span class="stat-chip">✨ 움직이는 300종</span>
-          <span class="stat-chip">📐 512×512 투명 GIF · PNG</span>
+          <span class="stat-chip">❄️ 시즌 2 신상 18종</span>
+          <span class="stat-chip">✨ 총 318종 움직이는 이모지</span>
           <span class="stat-chip">✈️ 텔레그램 10팩 배포 중</span>
         </div>
       </div>
 
       <div class="hero-stage" id="heroStage" aria-label="대표 캐릭터 6종 미리보기"></div>
+    </div>
+  </section>
+
+  <!-- LIVE CHAT SIMULATOR + PLAYABLE GACHA GAME -->
+  <section class="section-card" id="chat-demo">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">💬 실제 채팅방 체험 & 🎮 구황작물 수확 뽑기</h2>
+        <p class="section-sub">카카오톡·텔레그램 채팅방에서 실제 느낌을 확인하고, 마음에 드는 이모지 옆 <strong>⬇ GIF / PNG</strong> 버튼으로 바로 저장하세요!</p>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;" id="chatAppSwitch">
+        <button type="button" class="btn is-sm is-yellow is-active" data-app="kakao">💛 카카오톡 스타일</button>
+        <button type="button" class="btn is-sm is-dark" data-app="telegram">✈️ 텔레그램 다크모드</button>
+      </div>
+    </div>
+
+    <div class="pill-row" style="margin-bottom:14px;" id="chatScenarioTabs">
+      <span class="pill-label">상황 선택:</span>
+      <button type="button" class="btn is-sm is-sky is-active" data-sc="work">💼 직장인 단톡방</button>
+      <button type="button" class="btn is-sm" data-sc="winter">❄️ 연말·새해 톡</button>
+      <button type="button" class="btn is-sm" data-sc="food">🍗 야식·간식 톡</button>
+      <button type="button" class="btn is-sm" data-sc="cheer">💕 주접·응원 톡</button>
+    </div>
+
+    <div class="sim-grid">
+      <!-- Interactive Chat Phone -->
+      <div class="chat-phone" id="chatPhone">
+        <div class="chat-topbar">
+          <span id="chatRoomTitle">💼 구황 컴퍼니 단톡방 (6)</span>
+          <span style="font-size:12px;opacity:0.75;">이모지 클릭 → 바로 다운로드</span>
+        </div>
+        <div class="chat-messages" id="chatMessages"></div>
+        <div class="chat-picker-bar">
+          <div class="chat-picker-label">👇 아래 이모지를 누르면 채팅방에 직접 보내볼 수 있어요!</div>
+          <div class="chat-picker-strip" id="chatPickerStrip"></div>
+        </div>
+      </div>
+
+      <!-- Right Column: Harvest Gacha Game + 3-sec Situation Recommender -->
+      <div class="play-stack" id="play">
+        <div class="gacha-card">
+          <h3>🎮 오늘의 구황작물 수확 뽑기</h3>
+          <p>바구니를 흔들어 오늘의 행운 구황티콘과 운세를 뽑아보세요!</p>
+          <div class="gacha-stage" id="gachaStage">
+            <video id="gachaVideo" autoplay loop muted playsinline></video>
+            <span class="wm-overlay">nickmoong</span>
+          </div>
+          <div><span class="rarity-pill" id="gachaRarity">✨ 바구니를 흔들어보세요!</span></div>
+          <div class="gacha-fortune" id="gachaFortune">버튼을 누르면 318종 중 오늘의 운세 구황티콘이 등장합니다 🥔</div>
+          <div class="gacha-actions">
+            <button type="button" class="btn is-yellow is-sm" id="gachaPullBtn">🌾 수확 뽑기!</button>
+            <button type="button" class="btn is-sky is-sm" id="gachaSendChatBtn" hidden>💬 채팅방 전송</button>
+            <a class="btn is-pink is-sm" id="gachaGifBtn" href="#" download hidden>⬇ GIF</a>
+            <button type="button" class="btn is-mint is-sm" id="gachaShareBtn" hidden>📋 결과 복사</button>
+          </div>
+        </div>
+
+        <div class="situ-card">
+          <h3>⚡ 3초 상황별 짤 추천기</h3>
+          <div class="situ-pills" id="situPills">
+            <button type="button" class="btn is-sm is-yellow is-active" data-situ="overtime">야근 시킬 때</button>
+            <button type="button" class="btn is-sm" data-situ="lazy">답장 귀찮을 때</button>
+            <button type="button" class="btn is-sm" data-situ="hungry">배고플 때</button>
+            <button type="button" class="btn is-sm" data-situ="newyear">연말·새해 인사</button>
+            <button type="button" class="btn is-sm" data-situ="money">월급·텅장</button>
+          </div>
+          <div class="situ-results" id="situResults"></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -771,12 +1106,12 @@
   <section class="section-card" id="gallery">
     <div class="section-head">
       <div>
-        <h2 class="section-title">🔍 300종 실시간 검색 · GIF / PNG 다운로드</h2>
-        <p class="section-sub">쓰레드·인스타·블로그·메신저 어디서든 바로 쓰는 512×512 투명 파일입니다. 카드를 클릭하면 크게 보고 GIPHY 추천 태그도 복사할 수 있어요.</p>
+        <h2 class="section-title">🔍 318종 실시간 검색 · GIF / PNG 다운로드</h2>
+        <p class="section-sub">시즌 2 신상 18종 + 시즌 1 300종 전체! 쓰레드·카톡·블로그 어디서든 바로 쓰는 투명 파일입니다. 카드를 클릭하면 크게 보고 GIPHY 태그도 복사할 수 있어요.</p>
       </div>
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
         <button type="button" class="btn is-sm" id="bgToggleBtn">🌙 다크 배경 확인</button>
-        <span class="count-badge" id="resultCount">전체 300종</span>
+        <span class="count-badge" id="resultCount">전체 318종</span>
       </div>
     </div>
 
@@ -1371,9 +1706,264 @@
     state.items = [...s2Items, ...baseItems];
 
     renderHeroAndCharacters();
+    initChatAndGames();
     renderFilterPills();
     applyFilters();
     renderTelegramPacks(uploadedLinks, tgManifest);
+  }
+
+  // =========================================================================
+  // 💬 인터랙티브 채팅방 시뮬레이터 + 🎮 수확 뽑기 게임 + ⚡ 3초 짤 추천기
+  // =========================================================================
+  function initChatAndGames() {
+    const byId = new Map(state.items.map((x) => [x.id, x]));
+    const chatPhone = document.getElementById('chatPhone');
+    const chatRoomTitle = document.getElementById('chatRoomTitle');
+    const chatMessages = document.getElementById('chatMessages');
+    const chatPickerStrip = document.getElementById('chatPickerStrip');
+    const chatAppSwitch = document.getElementById('chatAppSwitch');
+    const chatScenarioTabs = document.getElementById('chatScenarioTabs');
+
+    const SCENARIOS = {
+      work: {
+        title: '💼 구황 컴퍼니 단톡방 (6)',
+        msgs: [
+          { side: 'in', sender: '팀장님', text: '다들 오늘 야근 조금만 가능할까요? 😅', time: '오후 5:52' },
+          { side: 'out', itemId: 'S2_18', time: '오후 5:52' },
+          { side: 'in', sender: '수미 감자', text: '저도 오늘은 진짜 칼퇴해야 합니다...', time: '오후 5:53' },
+          { side: 'out', itemId: 'T032', time: '오후 5:53' },
+        ],
+      },
+      winter: {
+        title: '❄️ 연말·새해 구황 모임방 (6)',
+        msgs: [
+          { side: 'in', sender: '꿀고구마', text: '올해 진짜 눈 깜짝할 새 지나갔다!! 다들 수고했어 🎄', time: '오후 9:10' },
+          { side: 'out', itemId: 'S2_01', time: '오후 9:11' },
+          { side: 'in', sender: '아기 알감자', itemId: 'S2_07', time: '오후 9:11' },
+          { side: 'out', itemId: 'S2_11', time: '오후 9:12' },
+        ],
+      },
+      food: {
+        title: '🍗 오늘 야식 뭐 먹지 방 (4)',
+        msgs: [
+          { side: 'in', sender: '톡톡 옥수수', text: '날씨 추운데 오늘 퇴근하고 겨울 간식 털러 갈 사람?', time: '오후 6:15' },
+          { side: 'out', itemId: 'S2_04', time: '오후 6:15' },
+          { side: 'in', sender: '아기 알감자', itemId: 'S2_08', time: '오후 6:16' },
+          { side: 'out', itemId: 'S2_13', time: '오후 6:16' },
+        ],
+      },
+      cheer: {
+        title: '💕 구황 힐링·주접방 (6)',
+        msgs: [
+          { side: 'in', sender: '까칠 밤톨', text: '아 오늘 날씨도 춥고 현타 온다...', time: '오후 8:20' },
+          { side: 'out', itemId: 'S2_17', time: '오후 8:21' },
+          { side: 'in', sender: '아기 알감자', itemId: 'T011', time: '오후 8:21' },
+          { side: 'out', itemId: 'S2_05', time: '오후 8:22' },
+        ],
+      },
+    };
+
+    function appendChatMsg(m) {
+      const row = document.createElement('div');
+      row.className = `chat-row ${m.side}`;
+      if (m.side === 'in' && m.sender) {
+        const s = document.createElement('div');
+        s.className = 'chat-sender';
+        s.textContent = m.sender;
+        row.appendChild(s);
+      }
+      if (m.text) {
+        const b = document.createElement('div');
+        b.className = 'chat-bubble';
+        b.textContent = m.text;
+        row.appendChild(b);
+      }
+      if (m.itemId) {
+        const item = byId.get(m.itemId) || state.items[0];
+        const wrap = document.createElement('div');
+        wrap.className = 'chat-sticker-wrap';
+        wrap.innerHTML = `
+          <div class="chat-sticker-box" title="클릭해서 크게 보기">
+            <video src="${item.webmHref}" poster="${item.pngHref}" autoplay loop muted playsinline></video>
+            <span class="wm-overlay">nickmoong</span>
+          </div>
+          <div class="chat-dl-mini">
+            <a href="${item.gifHref}" download="${item.gifName}">⬇ GIF</a>
+            <a class="is-png" href="${item.pngHref}" download="${item.pngName}">⬇ PNG</a>
+            <span class="chat-time">${m.time || '방금'}</span>
+          </div>
+        `;
+        wrap.querySelector('.chat-sticker-box').addEventListener('click', () => openModal(item));
+        row.appendChild(wrap);
+      } else if (m.time) {
+        const tm = document.createElement('span');
+        tm.className = 'chat-time';
+        tm.textContent = m.time;
+        row.appendChild(tm);
+      }
+      chatMessages.appendChild(row);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function loadScenario(key) {
+      const sc = SCENARIOS[key] || SCENARIOS.work;
+      chatRoomTitle.textContent = sc.title;
+      chatMessages.innerHTML = '';
+      sc.msgs.forEach((m) => appendChatMsg(m));
+    }
+
+    function sendStickerToChat(item) {
+      appendChatMsg({ side: 'out', itemId: item.id, time: '방금' });
+      document.getElementById('chat-demo').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    // Bottom interactive picker strip (Season 2 + best classics)
+    const pickerIds = ['S2_01', 'S2_04', 'S2_07', 'S2_10', 'S2_14', 'S2_18', 'T001', 'T011', 'T032', 'T121', 'T241'];
+    chatPickerStrip.innerHTML = '';
+    pickerIds.forEach((id) => {
+      const it = byId.get(id);
+      if (!it) return;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'picker-btn';
+      btn.title = `${it.caption} 보내기`;
+      btn.innerHTML = `<img src="${it.pngHref}" alt="${it.caption}" loading="lazy">`;
+      btn.addEventListener('click', () => sendStickerToChat(it));
+      chatPickerStrip.appendChild(btn);
+    });
+
+    chatAppSwitch.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-app]');
+      if (!btn) return;
+      const isTg = btn.dataset.app === 'telegram';
+      chatPhone.classList.toggle('is-tg', isTg);
+      chatAppSwitch.querySelectorAll('button').forEach((b) => b.classList.toggle('is-active', b === btn));
+    });
+
+    chatScenarioTabs.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-sc]');
+      if (!btn) return;
+      chatScenarioTabs.querySelectorAll('button').forEach((b) => {
+        b.classList.toggle('is-active', b === btn);
+        b.classList.toggle('is-sky', b === btn);
+      });
+      loadScenario(btn.dataset.sc);
+    });
+
+    loadScenario('work');
+
+    // 🎮 Harvest Gacha Game
+    const gachaStage = document.getElementById('gachaStage');
+    const gachaVideo = document.getElementById('gachaVideo');
+    const gachaRarity = document.getElementById('gachaRarity');
+    const gachaFortune = document.getElementById('gachaFortune');
+    const gachaPullBtn = document.getElementById('gachaPullBtn');
+    const gachaSendChatBtn = document.getElementById('gachaSendChatBtn');
+    const gachaGifBtn = document.getElementById('gachaGifBtn');
+    const gachaShareBtn = document.getElementById('gachaShareBtn');
+
+    const FORTUNES = [
+      '오늘은 칼퇴각이 완벽하게 잡히는 럭키 데이!',
+      '뜻밖의 커피·간식 선물이 들어올 달콤한 운세!',
+      '귀찮은 일은 단호하게 쳐내고 내 시간 지키는 날!',
+      '단톡방에서 오늘 드립력 최상! 분위기 메이커 예약!',
+      '잠시 이불 속 충전이 필요한 날 — 오늘은 나에게 관대하게!',
+      '작은 행운이 톡톡 터지는 날! 로또 한 장 어때요?',
+    ];
+
+    let currentGacha = state.items[0];
+    if (currentGacha) {
+      gachaVideo.src = currentGacha.webmHref;
+      gachaVideo.poster = currentGacha.pngHref;
+    }
+
+    gachaPullBtn.addEventListener('click', () => {
+      gachaStage.classList.remove('is-shaking');
+      void gachaStage.offsetWidth;
+      gachaStage.classList.add('is-shaking');
+
+      const pick = state.items[Math.floor(Math.random() * state.items.length)];
+      currentGacha = pick;
+      const roll = Math.random();
+      const rarity = roll < 0.18
+        ? { label: '🌟 SSR 전설의 구황작물', cls: 'ssr' }
+        : roll < 0.55
+          ? { label: '✨ SR 특급 구황작물', cls: 'sr' }
+          : { label: '🥔 R 포근 구황작물', cls: '' };
+      const fortune = FORTUNES[Math.floor(Math.random() * FORTUNES.length)];
+
+      gachaVideo.src = pick.webmHref;
+      gachaVideo.poster = pick.pngHref;
+      gachaVideo.play().catch(() => {});
+      gachaRarity.className = `rarity-pill ${rarity.cls}`;
+      gachaRarity.textContent = `${rarity.label} · ${pick.charEmoji} ${pick.charName}`;
+      gachaFortune.innerHTML = `<strong>“${String(pick.caption).replace(/\n/g, ' ')}”</strong><br>${fortune}`;
+
+      gachaSendChatBtn.hidden = false;
+      gachaGifBtn.hidden = false;
+      gachaShareBtn.hidden = false;
+      gachaGifBtn.href = pick.gifHref;
+      gachaGifBtn.download = pick.gifName;
+    });
+
+    gachaSendChatBtn.addEventListener('click', () => {
+      if (currentGacha) sendStickerToChat(currentGacha);
+    });
+
+    gachaShareBtn.addEventListener('click', async () => {
+      if (!currentGacha) return;
+      const shareText = `🥔 오늘의 구황작물 뽑기 결과!\n${gachaRarity.textContent}\n「${String(currentGacha.caption).replace(/\n/g, ' ')}」\n\n나도 뽑아보기 👉 https://nickmoong-dev.github.io/guhwang-ticon/#play\n#구황작물티콘 #구황티콘 #nickmoong`;
+      try {
+        await navigator.clipboard.writeText(shareText);
+        gachaShareBtn.textContent = '✅ 복사됨!';
+        setTimeout(() => { gachaShareBtn.textContent = '📋 결과 복사'; }, 1500);
+      } catch {}
+    });
+
+    // ⚡ 3-Second Situation Recommender
+    const situPills = document.getElementById('situPills');
+    const situResults = document.getElementById('situResults');
+    const SITUATIONS = {
+      overtime: ['S2_18', 'S2_14', 'T032'],
+      lazy: ['S2_09', 'S2_16', 'T005'],
+      hungry: ['S2_04', 'S2_08', 'S2_06'],
+      newyear: ['S2_01', 'S2_07', 'S2_10'],
+      money: ['S2_02', 'S2_05', 'T241'],
+    };
+
+    function renderSitu(key) {
+      const ids = SITUATIONS[key] || SITUATIONS.overtime;
+      situResults.innerHTML = '';
+      ids.forEach((id) => {
+        const it = byId.get(id);
+        if (!it) return;
+        const card = document.createElement('div');
+        card.className = 'situ-item';
+        card.innerHTML = `
+          <img src="${it.pngHref}" alt="${it.caption}" title="클릭해서 크게 보기">
+          <div class="situ-cap">${String(it.caption).replace(/\n/g, ' ')}</div>
+          <div class="situ-btns">
+            <a href="${it.gifHref}" download="${it.gifName}">⬇GIF</a>
+            <button type="button" class="situ-send">💬전송</button>
+          </div>
+        `;
+        card.querySelector('img').addEventListener('click', () => openModal(it));
+        card.querySelector('.situ-send').addEventListener('click', () => sendStickerToChat(it));
+        situResults.appendChild(card);
+      });
+    }
+
+    situPills.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-situ]');
+      if (!btn) return;
+      situPills.querySelectorAll('button').forEach((b) => {
+        b.classList.toggle('is-active', b === btn);
+        b.classList.toggle('is-yellow', b === btn);
+      });
+      renderSitu(btn.dataset.situ);
+    });
+
+    renderSitu('overtime');
   }
 
   init();

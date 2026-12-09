@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T16:04:45.130Z",
+  "generatedAt": "2026-12-09T16:59:18.483Z",
   "packId": "s2_winter_trend",
-  "title": "❄️ 구황작물티콘 시즌2 - 연말·새해·겨울 밈 팩",
+  "title": "❄️ 구황작물티콘 시즌2 - 연말·새해·겨울 밈 18종 풀팩",
   "watermark": "nickmoong",
   "items": [
     {
@@ -28,6 +28,50 @@
     },
     {
       "id": "S2_02",
+      "char": "gamja",
+      "caption": "연말정산 가즈아!",
+      "rig": "bounce_sparkle",
+      "unicodeEmoji": "💸",
+      "image": "../illust/T002.png",
+      "tags": [
+        "연말정산",
+        "직장인",
+        "보너스",
+        "13월의월급",
+        "potato",
+        "money",
+        "bonus"
+      ],
+      "base": "02_S2_02_gamja",
+      "webmBytes": 245799,
+      "gifBytes": 1772440,
+      "pngBytes": 165151,
+      "giphyTags": "구황티콘, guhwangticon, 연말정산, 직장인, 보너스, 13월의월급, potato, money, bonus"
+    },
+    {
+      "id": "S2_03",
+      "char": "gamja",
+      "caption": "내일 출근 실화?",
+      "rig": "sleepy_gloom",
+      "unicodeEmoji": "😵",
+      "image": "../illust/T031.png",
+      "tags": [
+        "출근",
+        "월요병",
+        "연휴끝",
+        "직장인",
+        "potato",
+        "work",
+        "tired"
+      ],
+      "base": "03_S2_03_gamja",
+      "webmBytes": 195055,
+      "gifBytes": 1748166,
+      "pngBytes": 166007,
+      "giphyTags": "구황티콘, guhwangticon, 출근, 월요병, 연휴끝, 직장인, potato, work, tired"
+    },
+    {
+      "id": "S2_04",
       "char": "goguma",
       "caption": "군고구마 시즌 온!",
       "rig": "rage_fire",
@@ -42,14 +86,58 @@
         "winter",
         "yummy"
       ],
-      "base": "02_S2_02_goguma",
+      "base": "04_S2_04_goguma",
       "webmBytes": 191791,
       "gifBytes": 1401023,
       "pngBytes": 166458,
       "giphyTags": "구황티콘, guhwangticon, 군고구마, 겨울, 간식, 고구마, sweetpotato, winter, yummy"
     },
     {
-      "id": "S2_03",
+      "id": "S2_05",
+      "char": "goguma",
+      "caption": "새해엔 부자되자",
+      "rig": "jump_confetti",
+      "unicodeEmoji": "💰",
+      "image": "../illust/T009.png",
+      "tags": [
+        "새해",
+        "부자",
+        "로또",
+        "성공",
+        "sweetpotato",
+        "rich",
+        "newyear"
+      ],
+      "base": "05_S2_05_goguma",
+      "webmBytes": 232043,
+      "gifBytes": 1593219,
+      "pngBytes": 161790,
+      "giphyTags": "구황티콘, guhwangticon, 새해, 부자, 로또, 성공, sweetpotato, rich, newyear"
+    },
+    {
+      "id": "S2_06",
+      "char": "goguma",
+      "caption": "따뜻한 아아 주세요",
+      "rig": "dizzy_tilt",
+      "unicodeEmoji": "☕",
+      "image": "../illust/T037.png",
+      "tags": [
+        "얼죽아",
+        "커피",
+        "카페",
+        "아아",
+        "sweetpotato",
+        "coffee",
+        "cafe"
+      ],
+      "base": "06_S2_06_goguma",
+      "webmBytes": 234132,
+      "gifBytes": 1463160,
+      "pngBytes": 161868,
+      "giphyTags": "구황티콘, guhwangticon, 얼죽아, 커피, 카페, 아아, sweetpotato, coffee, cafe"
+    },
+    {
+      "id": "S2_07",
       "char": "algamja",
       "caption": "복 많이 받으세용",
       "rig": "heart_float",
@@ -64,14 +152,190 @@
         "happynewyear",
         "cute"
       ],
-      "base": "03_S2_03_algamja",
+      "base": "07_S2_07_algamja",
       "webmBytes": 199125,
       "gifBytes": 1926934,
       "pngBytes": 170111,
       "giphyTags": "구황티콘, guhwangticon, 새해복, 설날, 신년인사, 귀여운, babypotato, happynewyear, cute"
     },
     {
-      "id": "S2_04",
+      "id": "S2_08",
+      "char": "algamja",
+      "caption": "붕어빵 사주세용",
+      "rig": "bounce_sparkle",
+      "unicodeEmoji": "🐟",
+      "image": "../illust/T013.png",
+      "tags": [
+        "붕어빵",
+        "겨울간식",
+        "애교",
+        "배고파",
+        "babypotato",
+        "snack",
+        "winter"
+      ],
+      "base": "08_S2_08_algamja",
+      "webmBytes": 260818,
+      "gifBytes": 1777752,
+      "pngBytes": 180793,
+      "giphyTags": "구황티콘, guhwangticon, 붕어빵, 겨울간식, 애교, 배고파, babypotato, snack, winter"
+    },
+    {
+      "id": "S2_09",
+      "char": "algamja",
+      "caption": "이불 밖 무서워잉",
+      "rig": "sleepy_gloom",
+      "unicodeEmoji": "🥶",
+      "image": "../illust/T041.png",
+      "tags": [
+        "추워",
+        "한파",
+        "집순이",
+        "이불밖은위험해",
+        "babypotato",
+        "cold",
+        "lazy"
+      ],
+      "base": "09_S2_09_algamja",
+      "webmBytes": 236905,
+      "gifBytes": 2191876,
+      "pngBytes": 192289,
+      "giphyTags": "구황티콘, guhwangticon, 추워, 한파, 집순이, 이불밖은위험해, babypotato, cold, lazy"
+    },
+    {
+      "id": "S2_10",
+      "char": "corn",
+      "caption": "메리 크리스마스!",
+      "rig": "jump_confetti",
+      "unicodeEmoji": "🎄",
+      "image": "../illust/T046.png",
+      "tags": [
+        "크리스마스",
+        "성탄절",
+        "파티",
+        "축하",
+        "corn",
+        "christmas",
+        "party"
+      ],
+      "base": "10_S2_10_corn",
+      "webmBytes": 237320,
+      "gifBytes": 1338460,
+      "pngBytes": 162897,
+      "giphyTags": "구황티콘, guhwangticon, 크리스마스, 성탄절, 파티, 축하, corn, christmas, party"
+    },
+    {
+      "id": "S2_11",
+      "char": "corn",
+      "caption": "2027 폼 미쳤다!",
+      "rig": "dance_notes",
+      "unicodeEmoji": "🔥",
+      "image": "../illust/T016.png",
+      "tags": [
+        "폼미쳤다",
+        "새해",
+        "텐션",
+        "응원",
+        "corn",
+        "awesome",
+        "hype"
+      ],
+      "base": "11_S2_11_corn",
+      "webmBytes": 228217,
+      "gifBytes": 1651560,
+      "pngBytes": 176259,
+      "giphyTags": "구황티콘, guhwangticon, 폼미쳤다, 새해, 텐션, 응원, corn, awesome, hype"
+    },
+    {
+      "id": "S2_12",
+      "char": "corn",
+      "caption": "눈 온다 눈!!",
+      "rig": "bounce_sparkle",
+      "unicodeEmoji": "❄️",
+      "image": "../illust/T018.png",
+      "tags": [
+        "첫눈",
+        "눈",
+        "겨울",
+        "신남",
+        "corn",
+        "snow",
+        "winter"
+      ],
+      "base": "12_S2_12_corn",
+      "webmBytes": 212349,
+      "gifBytes": 1588006,
+      "pngBytes": 168520,
+      "giphyTags": "구황티콘, guhwangticon, 첫눈, 눈, 겨울, 신남, corn, snow, winter"
+    },
+    {
+      "id": "S2_13",
+      "char": "chestnut",
+      "caption": "군밤 하나 드쇼",
+      "rig": "bounce_sparkle",
+      "unicodeEmoji": "🌰",
+      "image": "../illust/T021.png",
+      "tags": [
+        "군밤",
+        "겨울간식",
+        "츤데레",
+        "밤톨",
+        "chestnut",
+        "snack",
+        "cool"
+      ],
+      "base": "13_S2_13_chestnut",
+      "webmBytes": 226064,
+      "gifBytes": 1893772,
+      "pngBytes": 167107,
+      "giphyTags": "구황티콘, guhwangticon, 군밤, 겨울간식, 츤데레, 밤톨, chestnut, snack, cool"
+    },
+    {
+      "id": "S2_14",
+      "char": "chestnut",
+      "caption": "내년엔 칼퇴한다",
+      "rig": "rage_fire",
+      "unicodeEmoji": "💼",
+      "image": "../illust/T052.png",
+      "tags": [
+        "칼퇴",
+        "새해다짐",
+        "직장인",
+        "퇴사",
+        "chestnut",
+        "work",
+        "offwork"
+      ],
+      "base": "14_S2_14_chestnut",
+      "webmBytes": 245238,
+      "gifBytes": 1919249,
+      "pngBytes": 182965,
+      "giphyTags": "구황티콘, guhwangticon, 칼퇴, 새해다짐, 직장인, 퇴사, chestnut, work, offwork"
+    },
+    {
+      "id": "S2_15",
+      "char": "chestnut",
+      "caption": "한 살 더 먹음...",
+      "rig": "sleepy_gloom",
+      "unicodeEmoji": "🎂",
+      "image": "../illust/T051.png",
+      "tags": [
+        "떡국",
+        "나이",
+        "현타",
+        "새해",
+        "chestnut",
+        "age",
+        "sigh"
+      ],
+      "base": "15_S2_15_chestnut",
+      "webmBytes": 201603,
+      "gifBytes": 1827641,
+      "pngBytes": 161408,
+      "giphyTags": "구황티콘, guhwangticon, 떡국, 나이, 현타, 새해, chestnut, age, sigh"
+    },
+    {
+      "id": "S2_16",
       "char": "pumpkin",
       "caption": "이불 밖은 영하권",
       "rig": "sleepy_gloom",
@@ -86,11 +350,55 @@
         "cold",
         "winter"
       ],
-      "base": "04_S2_04_pumpkin",
+      "base": "16_S2_16_pumpkin",
       "webmBytes": 250982,
       "gifBytes": 1890122,
       "pngBytes": 186062,
       "giphyTags": "구황티콘, guhwangticon, 추워, 겨울, 이불밖은위험해, 한파, pumpkin, cold, winter"
+    },
+    {
+      "id": "S2_17",
+      "char": "pumpkin",
+      "caption": "따뜻하게 입어!",
+      "rig": "heart_float",
+      "unicodeEmoji": "🧣",
+      "image": "../illust/T026.png",
+      "tags": [
+        "감기조심",
+        "따뜻하게",
+        "위로",
+        "응원",
+        "pumpkin",
+        "warm",
+        "care"
+      ],
+      "base": "17_S2_17_pumpkin",
+      "webmBytes": 219011,
+      "gifBytes": 2130143,
+      "pngBytes": 170236,
+      "giphyTags": "구황티콘, guhwangticon, 감기조심, 따뜻하게, 위로, 응원, pumpkin, warm, care"
+    },
+    {
+      "id": "S2_18",
+      "char": "pumpkin",
+      "caption": "야근은 단호히 NO",
+      "rig": "rage_fire",
+      "unicodeEmoji": "🙅",
+      "image": "../illust/T027.png",
+      "tags": [
+        "단호박",
+        "거절",
+        "야근",
+        "칼퇴",
+        "pumpkin",
+        "no",
+        "nope"
+      ],
+      "base": "18_S2_18_pumpkin",
+      "webmBytes": 230689,
+      "gifBytes": 2024960,
+      "pngBytes": 191368,
+      "giphyTags": "구황티콘, guhwangticon, 단호박, 거절, 야근, 칼퇴, pumpkin, no, nope"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-12-06T18:58:54.156Z",
+  "uploadedAt": "2026-12-09T17:10:04.107Z",
   "botUsername": "gamjaticonbot",
   "userId": 6950536456,
   "results": [
@@ -92,6 +92,16 @@
       "url": "https://t.me/addstickers/guhwang_10_anger_meme_food_60_st_by_gamjaticonbot",
       "count": 60,
       "status": "replaced"
+    },
+    {
+      "packId": "11_s2_winter_18",
+      "kind": "sticker",
+      "title": "❄️ 구황작물티콘 시즌2 - 연말·새해·겨울 밈 18종 풀팩",
+      "name": "guhwang_11_s2_winter_18_st_by_gamjaticonbot",
+      "url": "https://t.me/addstickers/guhwang_11_s2_winter_18_st_by_gamjaticonbot",
+      "count": 18,
+      "iconFile": "../season2/out/s2_winter_trend/telegram_512/01_S2_01_gamja.webm",
+      "status": "created"
     }
   ]
 }

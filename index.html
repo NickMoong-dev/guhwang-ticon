@@ -985,7 +985,7 @@
     <a class="nav-link" href="#play">🎮 뽑기 게임</a>
     <a class="nav-link" href="#characters">캐릭터 6종</a>
     <a class="nav-link" href="#gallery">318종 다운로드</a>
-    <a class="nav-link" href="#telegram">텔레그램 10팩</a>
+    <a class="nav-link" href="#telegram">텔레그램 11팩</a>
     <a class="btn is-yellow is-sm" href="#gallery">🔍 이모지 찾기</a>
   </div>
 </nav>
@@ -1014,7 +1014,7 @@
           <span class="stat-chip">🥔 캐릭터 6종</span>
           <span class="stat-chip">❄️ 시즌 2 신상 18종</span>
           <span class="stat-chip">✨ 총 318종 움직이는 이모지</span>
-          <span class="stat-chip">✈️ 텔레그램 10팩 배포 중</span>
+          <span class="stat-chip">✈️ 텔레그램 11팩 배포 중</span>
         </div>
       </div>
 
@@ -1135,12 +1135,12 @@
     </div>
   </section>
 
-  <!-- TELEGRAM 10 PACKS -->
+  <!-- TELEGRAM 11 PACKS -->
   <section class="section-card" id="telegram">
     <div class="section-head">
       <div>
-        <h2 class="section-title">✈️ 텔레그램 10개 팩 바로 추가하기</h2>
-        <p class="section-sub">작물별 풀팩 6종(각 50개) + 테마 합본팩 4종이 텔레그램에 공식 등록되어 있습니다.</p>
+        <h2 class="section-title">✈️ 텔레그램 11개 팩 바로 추가하기</h2>
+        <p class="section-sub">작물별 풀팩 6종 + 테마 합본팩 4종 + ❄️ 시즌 2 겨울·새해 신상 18종 팩까지 총 11개 팩이 텔레그램에 공식 등록되어 있습니다.</p>
       </div>
     </div>
     <div class="pack-grid" id="telegramPackGrid"></div>
@@ -1592,7 +1592,9 @@
 
     results.forEach((pack) => {
       const meta = packMap.get(pack.packId);
-      const iconRel = meta?.iconFile ? `./telegram/${meta.iconFile}` : '';
+      const iconRel = pack.iconFile
+        ? (pack.iconFile.startsWith('..') ? pack.iconFile.replace(/^\.\.\//, './') : `./telegram/${pack.iconFile}`)
+        : (meta?.iconFile ? `./telegram/${meta.iconFile}` : '');
       const card = document.createElement('article');
       card.className = 'pack-card';
       card.innerHTML = `

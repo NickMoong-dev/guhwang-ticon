@@ -911,6 +911,107 @@
     flex-wrap: wrap;
     justify-content: center;
   }
+  .gacha-pool-pills {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+  .gacha-tray {
+    margin-top: 12px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 8px;
+    text-align: center;
+  }
+  .gacha-drop {
+    background: #fff;
+    border: 2.2px solid var(--ink);
+    border-radius: 16px;
+    padding: 7px 6px;
+    box-shadow: 2px 2px 0 var(--ink);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    animation: popMsg 0.24s ease-out;
+  }
+  .gacha-drop.is-ssr { background: #fff0f6; border-color: #db2777; }
+  .gacha-drop.is-sr { background: #ecfdf5; border-color: #059669; }
+  .gacha-drop-badge {
+    font-family: "Jua", sans-serif;
+    font-size: 11px;
+    border-radius: 999px;
+    padding: 1px 6px;
+    background: #ffe483;
+    border: 1.5px solid var(--ink);
+    align-self: center;
+  }
+  .gacha-drop.is-ssr .gacha-drop-badge { background: #ff99c8; }
+  .gacha-drop.is-sr .gacha-drop-badge { background: #a8e6cf; }
+  .gacha-drop img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    cursor: pointer;
+    display: block;
+  }
+  .gacha-drop-cap {
+    font-family: "Jua", sans-serif;
+    font-size: 12px;
+    line-height: 1.2;
+  }
+  .gacha-drop-btns {
+    display: flex;
+    gap: 3px;
+    margin-top: auto;
+  }
+  .gacha-drop-btns a, .gacha-drop-btns button {
+    flex: 1;
+    font-family: "Jua", sans-serif;
+    font-size: 10.5px;
+    padding: 3px 2px;
+    border-radius: 8px;
+    border: 1.5px solid var(--ink);
+    background: #ffe483;
+    color: var(--ink);
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .gacha-drop-btns a.is-png { background: #d6f5dc; }
+  .gacha-drop-btns button { background: #dbeafe; }
+
+  .gacha-dex-box {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 2px dashed rgba(60, 36, 21, 0.25);
+    text-align: left;
+  }
+  .gacha-dex-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Jua", sans-serif;
+    font-size: 13.5px;
+    margin-bottom: 6px;
+  }
+  .gacha-dex-strip {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+  .dex-chip {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    border: 2px solid var(--ink);
+    background: #fff;
+    padding: 3px;
+    cursor: pointer;
+  }
+  .dex-chip img { width: 100%; height: 100%; object-fit: contain; display: block; }
 
   .situ-card {
     background: #eef8ff;
@@ -1060,19 +1161,35 @@
       <!-- Right Column: Harvest Gacha Game + 3-sec Situation Recommender -->
       <div class="play-stack" id="play">
         <div class="gacha-card">
-          <h3>🎮 오늘의 구황작물 수확 뽑기</h3>
-          <p>바구니를 흔들어 오늘의 행운 구황티콘과 운세를 뽑아보세요!</p>
+          <h3>🎰 구황작물 이모지 뽑기 머신</h3>
+          <p>1뽑 · 5연뽑으로 랜덤 이모지를 뽑고 바로 GIF / PNG로 받아가세요!</p>
+          <div class="gacha-pool-pills" id="gachaPoolPills">
+            <button type="button" class="btn is-sm is-yellow is-active" data-pool="all">🌈 전체</button>
+            <button type="button" class="btn is-sm" data-pool="s2_winter">❄️ 시즌2</button>
+            <button type="button" class="btn is-sm" data-pool="work">💼 직장</button>
+            <button type="button" class="btn is-sm" data-pool="food">🍗 먹방</button>
+            <button type="button" class="btn is-sm" data-pool="anger">🔥 빡침</button>
+          </div>
           <div class="gacha-stage" id="gachaStage">
             <video id="gachaVideo" autoplay loop muted playsinline></video>
             <span class="wm-overlay">nickmoong</span>
           </div>
-          <div><span class="rarity-pill" id="gachaRarity">✨ 바구니를 흔들어보세요!</span></div>
-          <div class="gacha-fortune" id="gachaFortune">버튼을 누르면 318종 중 오늘의 운세 구황티콘이 등장합니다 🥔</div>
+          <div><span class="rarity-pill" id="gachaRarity">✨ 뽑기 버튼을 눌러보세요!</span></div>
+          <div class="gacha-fortune" id="gachaFortune">1뽑 또는 5연뽑으로 랜덤 구황티콘을 뽑고 바로 다운받을 수 있어요 🥔</div>
           <div class="gacha-actions">
-            <button type="button" class="btn is-yellow is-sm" id="gachaPullBtn">🌾 수확 뽑기!</button>
+            <button type="button" class="btn is-yellow is-sm" id="gachaPullBtn">🎰 1회 뽑기</button>
+            <button type="button" class="btn is-pink is-sm" id="gachaPull5Btn">🎁 5연뽑!</button>
             <button type="button" class="btn is-sky is-sm" id="gachaSendChatBtn" hidden>💬 채팅방 전송</button>
-            <a class="btn is-pink is-sm" id="gachaGifBtn" href="#" download hidden>⬇ GIF</a>
-            <button type="button" class="btn is-mint is-sm" id="gachaShareBtn" hidden>📋 결과 복사</button>
+            <a class="btn is-mint is-sm" id="gachaGifBtn" href="#" download hidden>⬇ GIF</a>
+            <button type="button" class="btn is-sm" id="gachaShareBtn" hidden>📋 결과 복사</button>
+          </div>
+          <div class="gacha-tray" id="gachaTray" hidden></div>
+          <div class="gacha-dex-box" id="gachaDexBox" hidden>
+            <div class="gacha-dex-head">
+              <span>📖 내 수확 도감 (<strong id="gachaDexCount">0</strong> / <span id="gachaDexTotal">318</span>)</span>
+              <span style="font-size:11px;color:var(--ink-soft);">클릭 → 크게 보기 & 다운</span>
+            </div>
+            <div class="gacha-dex-strip" id="gachaDexStrip"></div>
           </div>
         </div>
 
@@ -1854,15 +1971,29 @@
 
     loadScenario('work');
 
-    // 🎮 Harvest Gacha Game
+    // 🎰 Harvest Emoji Gacha Machine (1-pull & 5-pull + Pool + Dex)
+    const gachaPoolPills = document.getElementById('gachaPoolPills');
     const gachaStage = document.getElementById('gachaStage');
     const gachaVideo = document.getElementById('gachaVideo');
     const gachaRarity = document.getElementById('gachaRarity');
     const gachaFortune = document.getElementById('gachaFortune');
     const gachaPullBtn = document.getElementById('gachaPullBtn');
+    const gachaPull5Btn = document.getElementById('gachaPull5Btn');
     const gachaSendChatBtn = document.getElementById('gachaSendChatBtn');
     const gachaGifBtn = document.getElementById('gachaGifBtn');
     const gachaShareBtn = document.getElementById('gachaShareBtn');
+    const gachaTray = document.getElementById('gachaTray');
+    const gachaDexBox = document.getElementById('gachaDexBox');
+    const gachaDexCount = document.getElementById('gachaDexCount');
+    const gachaDexTotal = document.getElementById('gachaDexTotal');
+    const gachaDexStrip = document.getElementById('gachaDexStrip');
+
+    const DEX_KEY = 'guhwang_gacha_dex_v1';
+    const collectedIds = new Set(JSON.parse(localStorage.getItem(DEX_KEY) || '[]'));
+    gachaDexTotal.textContent = String(state.items.length);
+
+    let gachaPool = 'all';
+    let lastPulls = [];
 
     const FORTUNES = [
       '오늘은 칼퇴각이 완벽하게 잡히는 럭키 데이!',
@@ -1879,42 +2010,128 @@
       gachaVideo.poster = currentGacha.pngHref;
     }
 
-    gachaPullBtn.addEventListener('click', () => {
+    function renderDex() {
+      const list = [...collectedIds].map((id) => byId.get(id)).filter(Boolean).reverse();
+      gachaDexCount.textContent = String(list.length);
+      if (!list.length) {
+        gachaDexBox.hidden = true;
+        return;
+      }
+      gachaDexBox.hidden = false;
+      gachaDexStrip.innerHTML = '';
+      list.slice(0, 30).forEach((it) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'dex-chip';
+        btn.title = `${it.caption} (클릭해서 다운로드)`;
+        btn.innerHTML = `<img src="${it.pngHref}" alt="${it.caption}" loading="lazy">`;
+        btn.addEventListener('click', () => openModal(it));
+        gachaDexStrip.appendChild(btn);
+      });
+    }
+
+    function rollRarity() {
+      const r = Math.random();
+      if (r < 0.18) return { tag: 'SSR', label: '🌟 SSR 전설', cls: 'ssr' };
+      if (r < 0.55) return { tag: 'SR', label: '✨ SR 특급', cls: 'sr' };
+      return { tag: 'R', label: '🥔 R 포근', cls: '' };
+    }
+
+    function pullGacha(count) {
       gachaStage.classList.remove('is-shaking');
       void gachaStage.offsetWidth;
       gachaStage.classList.add('is-shaking');
 
-      const pick = state.items[Math.floor(Math.random() * state.items.length)];
-      currentGacha = pick;
-      const roll = Math.random();
-      const rarity = roll < 0.18
-        ? { label: '🌟 SSR 전설의 구황작물', cls: 'ssr' }
-        : roll < 0.55
-          ? { label: '✨ SR 특급 구황작물', cls: 'sr' }
-          : { label: '🥔 R 포근 구황작물', cls: '' };
-      const fortune = FORTUNES[Math.floor(Math.random() * FORTUNES.length)];
+      const candidates = gachaPool === 'all'
+        ? state.items
+        : state.items.filter((x) => x.theme === gachaPool);
+      const pool = candidates.length ? candidates : state.items;
 
-      gachaVideo.src = pick.webmHref;
-      gachaVideo.poster = pick.pngHref;
+      const picks = [];
+      const used = new Set();
+      for (let i = 0; i < count; i++) {
+        let pick = pool[Math.floor(Math.random() * pool.length)];
+        let tries = 0;
+        while (used.has(pick.id) && tries < 10 && pool.length > count) {
+          pick = pool[Math.floor(Math.random() * pool.length)];
+          tries++;
+        }
+        used.add(pick.id);
+        const rarity = rollRarity();
+        picks.push({ item: pick, rarity });
+        collectedIds.add(pick.id);
+      }
+
+      try { localStorage.setItem(DEX_KEY, JSON.stringify([...collectedIds])); } catch {}
+      lastPulls = picks;
+
+      // Spotlight best rarity in main stage
+      const rank = { SSR: 3, SR: 2, R: 1 };
+      const top = [...picks].sort((a, b) => rank[b.rarity.tag] - rank[a.rarity.tag])[0];
+      currentGacha = top.item;
+
+      const fortune = FORTUNES[Math.floor(Math.random() * FORTUNES.length)];
+      gachaVideo.src = top.item.webmHref;
+      gachaVideo.poster = top.item.pngHref;
       gachaVideo.play().catch(() => {});
-      gachaRarity.className = `rarity-pill ${rarity.cls}`;
-      gachaRarity.textContent = `${rarity.label} · ${pick.charEmoji} ${pick.charName}`;
-      gachaFortune.innerHTML = `<strong>“${String(pick.caption).replace(/\n/g, ' ')}”</strong><br>${fortune}`;
+      gachaRarity.className = `rarity-pill ${top.rarity.cls}`;
+      gachaRarity.textContent = `${top.rarity.label} · ${top.item.charEmoji} ${top.item.charName}`;
+      gachaFortune.innerHTML = count > 1
+        ? `<strong>🎉 ${count}연뽑 완료! 대표: “${String(top.item.caption).replace(/\n/g, ' ')}”</strong><br>아래 카드에서 원하는 이모지를 바로 GIF/PNG로 저장하세요!`
+        : `<strong>“${String(top.item.caption).replace(/\n/g, ' ')}”</strong><br>${fortune}`;
 
       gachaSendChatBtn.hidden = false;
       gachaGifBtn.hidden = false;
       gachaShareBtn.hidden = false;
-      gachaGifBtn.href = pick.gifHref;
-      gachaGifBtn.download = pick.gifName;
+      gachaGifBtn.href = top.item.gifHref;
+      gachaGifBtn.download = top.item.gifName;
+
+      // Render pull result cards with instant GIF/PNG download
+      gachaTray.hidden = false;
+      gachaTray.innerHTML = '';
+      picks.forEach(({ item, rarity }) => {
+        const drop = document.createElement('div');
+        drop.className = `gacha-drop${rarity.cls ? ' is-' + rarity.cls : ''}`;
+        drop.innerHTML = `
+          <span class="gacha-drop-badge">${rarity.label}</span>
+          <img src="${item.pngHref}" alt="${item.caption}" title="클릭해서 크게 보기">
+          <div class="gacha-drop-cap">${String(item.caption).replace(/\n/g, ' ')}</div>
+          <div class="gacha-drop-btns">
+            <a href="${item.gifHref}" download="${item.gifName}">⬇GIF</a>
+            <a class="is-png" href="${item.pngHref}" download="${item.pngName}">⬇PNG</a>
+            <button type="button" class="drop-chat">💬</button>
+          </div>
+        `;
+        drop.querySelector('img').addEventListener('click', () => openModal(item));
+        drop.querySelector('.drop-chat').addEventListener('click', () => sendStickerToChat(item));
+        gachaTray.appendChild(drop);
+      });
+
+      renderDex();
+    }
+
+    gachaPoolPills.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-pool]');
+      if (!btn) return;
+      gachaPool = btn.dataset.pool;
+      gachaPoolPills.querySelectorAll('button').forEach((b) => {
+        b.classList.toggle('is-active', b === btn);
+        b.classList.toggle('is-yellow', b === btn);
+      });
     });
+
+    gachaPullBtn.addEventListener('click', () => pullGacha(1));
+    gachaPull5Btn.addEventListener('click', () => pullGacha(5));
+    renderDex();
 
     gachaSendChatBtn.addEventListener('click', () => {
       if (currentGacha) sendStickerToChat(currentGacha);
     });
 
     gachaShareBtn.addEventListener('click', async () => {
-      if (!currentGacha) return;
-      const shareText = `🥔 오늘의 구황작물 뽑기 결과!\n${gachaRarity.textContent}\n「${String(currentGacha.caption).replace(/\n/g, ' ')}」\n\n나도 뽑아보기 👉 https://nickmoong-dev.github.io/guhwang-ticon/#play\n#구황작물티콘 #구황티콘 #nickmoong`;
+      if (!lastPulls.length) return;
+      const lines = lastPulls.map((p) => `${p.rarity.label} 「${String(p.item.caption).replace(/\n/g, ' ')}」`).join('\n');
+      const shareText = `🎰 구황작물 이모지 뽑기 결과! (도감 ${collectedIds.size}/${state.items.length})\n${lines}\n\n나도 뽑아서 무료 다운 👉 https://nickmoong-dev.github.io/guhwang-ticon/#play\n#구황작물티콘 #구황티콘 #nickmoong`;
       try {
         await navigator.clipboard.writeText(shareText);
         gachaShareBtn.textContent = '✅ 복사됨!';

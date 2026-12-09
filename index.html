@@ -1112,6 +1112,20 @@
     });
     themeFilterRow.appendChild(allThemeBtn);
 
+    if (state.items.some((x) => x.theme === 's2_winter')) {
+      const s2Btn = document.createElement('button');
+      s2Btn.type = 'button';
+      s2Btn.className = `btn is-sm is-mint${state.theme === 's2_winter' ? ' is-active' : ''}`;
+      s2Btn.textContent = '❄️ 시즌2 신상';
+      s2Btn.addEventListener('click', () => {
+        state.theme = 's2_winter';
+        state.visibleLimit = PAGE_SIZE;
+        renderFilterPills();
+        applyFilters();
+      });
+      themeFilterRow.appendChild(s2Btn);
+    }
+
     TICON_THEMES.forEach((th) => {
       const btn = document.createElement('button');
       btn.type = 'button';
@@ -1162,7 +1176,7 @@
       card.className = 'st-card';
       card.innerHTML = `
         <div class="st-head">
-          <span>${item.id}${item.best ? ' ⭐' : ''}</span>
+          <span>${item.id}${item.isNew ? ' 🆕' : item.best ? ' ⭐' : ''}</span>
           <span class="st-char-tag" style="background:${ch?.badgeBg || '#fff'}">${item.charEmoji} ${item.charName}</span>
         </div>
         <div class="st-stage${state.darkBg ? ' is-dark' : ''}" title="클릭해서 크게 보기">
@@ -1201,7 +1215,7 @@
     modalPreview.classList.toggle('is-dark', state.darkBg);
     modalTitle.textContent = `${String(item.caption).replace(/\n/g, ' ')}`;
     modalSub.textContent = `${item.charEmoji} ${item.charName} · ${item.themeName} (${item.id})`;
-    const tags = buildGiphyTags(item);
+    const tags = item.giphyTags || buildGiphyTags(item);
     modalTags.innerHTML = `<strong>🏷️ 추천 GIPHY 태그:</strong><br>${tags}`;
     modalTags.dataset.tags = tags;
     modalGifBtn.href = item.gifHref;
@@ -1299,17 +1313,43 @@
   });
 
   async function init() {
-    const [tgRes, linksRes] = await Promise.all([
+    const [tgRes, linksRes, s2Res] = await Promise.all([
       fetch('./telegram/telegram_manifest.json', { cache: 'no-store' }),
       fetch('./telegram/uploaded_links.json', { cache: 'no-store' }).catch(() => null),
+      fetch('./season2/out/s2_winter_trend/manifest.json', { cache: 'no-store' }).catch(() => null),
     ]);
     const tgManifest = await tgRes.json();
     const uploadedLinks = linksRes && linksRes.ok ? await linksRes.json() : null;
+    const s2Manifest = s2Res && s2Res.ok ? await s2Res.json() : null;
 
     const dataById = new Map(TICON_LIST.map((x) => [x.id, x]));
     const themeById = new Map(TICON_THEMES.map((t) => [t.id, t]));
+    const charById = new Map(TICON_CHARACTERS.map((c) => [c.id, c]));
 
-    state.items = (tgManifest.items || []).map((m) => {
+    const s2Items = (s2Manifest?.items || []).map((s) => {
+      const ch = charById.get(s.char) || { name: s.char, emoji: '❄️' };
+      return {
+        id: s.id,
+        char: s.char,
+        charName: ch.name,
+        charEmoji: ch.emoji,
+        theme: 's2_winter',
+        themeName: '❄️ 시즌2 신상',
+        caption: s.caption,
+        keywords: (s.tags || []).join(' '),
+        note: s2Manifest.title || '시즌2 신상',
+        best: true,
+        isNew: true,
+        giphyTags: s.giphyTags || '',
+        webmHref: `./season2/out/s2_winter_trend/telegram_512/${s.base}.webm`,
+        gifHref: `./season2/out/s2_winter_trend/threads_gif/${s.base}.gif`,
+        gifName: `${s.base}.gif`,
+        pngHref: `./season2/out/s2_winter_trend/threads_png/${s.base}.png`,
+        pngName: `${s.base}.png`,
+      };
+    });
+
+    const baseItems = (tgManifest.items || []).map((m) => {
       const baseData = dataById.get(m.id) || {};
       const srcRel = m.stickerFile || m.emojiFile;
       const baseName = srcRel.split('/').pop().replace(/\.[^.]+$/, '');
@@ -1327,6 +1367,8 @@
         pngName: `${baseName}.png`,
       };
     });
+
+    state.items = [...s2Items, ...baseItems];
 
     renderHeroAndCharacters();
     renderFilterPills();

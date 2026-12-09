@@ -1,0 +1,96 @@
+{
+  "generatedAt": "2026-12-09T16:04:45.130Z",
+  "packId": "s2_winter_trend",
+  "title": "❄️ 구황작물티콘 시즌2 - 연말·새해·겨울 밈 팩",
+  "watermark": "nickmoong",
+  "items": [
+    {
+      "id": "S2_01",
+      "char": "gamja",
+      "caption": "올해도 고생했감!",
+      "rig": "jump_confetti",
+      "unicodeEmoji": "🎉",
+      "image": "../illust/T001.png",
+      "tags": [
+        "연말",
+        "수고했어",
+        "새해",
+        "감사",
+        "potato",
+        "newyear",
+        "cheers"
+      ],
+      "base": "01_S2_01_gamja",
+      "webmBytes": 190985,
+      "gifBytes": 1676948,
+      "pngBytes": 155614,
+      "giphyTags": "구황티콘, guhwangticon, 연말, 수고했어, 새해, 감사, potato, newyear, cheers"
+    },
+    {
+      "id": "S2_02",
+      "char": "goguma",
+      "caption": "군고구마 시즌 온!",
+      "rig": "rage_fire",
+      "unicodeEmoji": "🍠",
+      "image": "../illust/T006.png",
+      "tags": [
+        "군고구마",
+        "겨울",
+        "간식",
+        "고구마",
+        "sweetpotato",
+        "winter",
+        "yummy"
+      ],
+      "base": "02_S2_02_goguma",
+      "webmBytes": 191791,
+      "gifBytes": 1401023,
+      "pngBytes": 166458,
+      "giphyTags": "구황티콘, guhwangticon, 군고구마, 겨울, 간식, 고구마, sweetpotato, winter, yummy"
+    },
+    {
+      "id": "S2_03",
+      "char": "algamja",
+      "caption": "복 많이 받으세용",
+      "rig": "heart_float",
+      "unicodeEmoji": "🙇",
+      "image": "../illust/T011.png",
+      "tags": [
+        "새해복",
+        "설날",
+        "신년인사",
+        "귀여운",
+        "babypotato",
+        "happynewyear",
+        "cute"
+      ],
+      "base": "03_S2_03_algamja",
+      "webmBytes": 199125,
+      "gifBytes": 1926934,
+      "pngBytes": 170111,
+      "giphyTags": "구황티콘, guhwangticon, 새해복, 설날, 신년인사, 귀여운, babypotato, happynewyear, cute"
+    },
+    {
+      "id": "S2_04",
+      "char": "pumpkin",
+      "caption": "이불 밖은 영하권",
+      "rig": "sleepy_gloom",
+      "unicodeEmoji": "🥶",
+      "image": "../illust/T176.png",
+      "tags": [
+        "추워",
+        "겨울",
+        "이불밖은위험해",
+        "한파",
+        "pumpkin",
+        "cold",
+        "winter"
+      ],
+      "base": "04_S2_04_pumpkin",
+      "webmBytes": 250982,
+      "gifBytes": 1890122,
+      "pngBytes": 186062,
+      "giphyTags": "구황티콘, guhwangticon, 추워, 겨울, 이불밖은위험해, 한파, pumpkin, cold, winter"
+    }
+  ]
+}
